@@ -515,7 +515,7 @@ def section_taifex(tx, intra, w):
             h.append(f'<div class="big">{last:,.0f}</div>')
             if base:
                 h.append(f'<div>{chg_html(chg, chg / base * 100, "{:,.0f}")} <span class="muted">對日盤結算 {base:,.0f}</span></div>')
-            h.append(f'<div class="muted">開 {vals[0]:,.0f}　高 {max(vals):,.0f}　低 {min(vals):,.0f}</div></div>')
+            h.append(f'<div class="muted">夜盤最高 {max(vals):,.0f}　最低 {min(vals):,.0f}</div></div>')
         elif n:
             chg = n["close"] - base if base else n["chg"]
             pct = (chg / base * 100) if base else 0
