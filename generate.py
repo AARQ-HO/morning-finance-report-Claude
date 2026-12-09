@@ -380,6 +380,84 @@ def fetch_tx_intraday():
     return {"series": pts, "prev": meta.get("previousClose") or meta.get("chartPreviousClose")}
 
 
+
+# ---------------------------------------------------------------- 樂觀指數
+# 台股類股 → 隔夜可參考的美股/商品（台股晚上不交易，用前一晚相關市場推估開盤氣氛）
+SECTORS = [
+    ("半導體", [("^SOX", "費城半導體"), ("TSM", "台積電 ADR"), ("AMD", "超微")]),
+    ("AI 伺服器", [("NVDA", "輝達"), ("SMCI", "美超微"), ("DELL", "戴爾")]),
+    ("記憶體", [("MU", "美光"), ("WDC", "威騰")]),
+    ("蘋果供應鏈", [("AAPL", "蘋果")]),
+    ("電動車", [("TSLA", "特斯拉")]),
+    ("航運", [("ZIM", "以星航運"), ("MATX", "美森")]),
+    ("金融", [("XLF", "美國金融股 ETF")]),
+    ("塑化・油價", [("CL=F", "西德州原油"), ("XLE", "美國能源股 ETF")]),
+    ("鋼鐵・原物料", [("SLX", "鋼鐵 ETF"), ("HG=F", "銅期貨")]),
+]
+
+
+def _clip(v, lo=5, hi=95):
+    return max(lo, min(hi, v))
+
+
+def label(score):
+    if score >= 80:
+        return "很樂觀"
+    if score >= 60:
+        return "偏樂觀"
+    if score > 40:
+        return "中性"
+    if score > 20:
+        return "偏悲觀"
+    return "很悲觀"
+
+
+@safe("sectors")
+def fetch_sectors():
+    out = []
+    for name, syms in SECTORS:
+        comps = []
+        for sym, sname in syms:
+            try:
+                q = quote_daily(sym, sname, "5d")
+                comps.append({"symbol": sym, "name": sname, "pct": q["pct"]})
+            except Exception as ex:  # noqa: BLE001
+                log.append(f"[sectors] {sym}: {ex}")
+        if not comps:
+            continue
+        avg = sum(c["pct"] for c in comps) / len(comps)
+        score = round(_clip(50 + avg * 8))  # 平均漲跌 1% ≈ 8 分，漲跌約 5% 封頂
+        out.append({"name": name, "score": score, "label": label(score), "avg_pct": avg, "drivers": comps})
+    return {"sectors": out}
+
+
+def compute_market_score(tx, intra, weights, us):
+    """台股大盤樂觀指數（0～100，50＝中性）。
+    依據：台指期夜盤對日盤結算漲跌（權重最大）、費半、那斯達克、台積電 ADR。"""
+    parts = []
+    try:
+        base = tx["day"]["settle"] if "error" not in tx and tx.get("day") else None
+        if "error" not in intra and intra.get("series"):
+            base = base or intra.get("prev")
+            last = intra["series"][-1][1]
+            if base:
+                parts.append(("台指期夜盤", (last / base - 1) * 100, 10))
+        elif "error" not in tx and tx.get("night") and base:
+            parts.append(("台指期夜盤", (tx["night"]["close"] / base - 1) * 100, 10))
+    except Exception as ex:  # noqa: BLE001
+        log.append(f"[score] 夜盤: {ex}")
+    if "error" not in us:
+        for r in us["indices"]:
+            if r["symbol"] in ("^SOX", "^IXIC"):
+                parts.append((r["name"], r["pct"], 4))
+    if "error" not in weights and weights.get("adr"):
+        parts.append(("台積電 ADR", weights["adr"]["tsm"]["pct"], 4))
+    if not parts:
+        return {"error": "沒有足夠資料計算"}
+    score = round(_clip(50 + sum(p * w for _, p, w in parts)))
+    return {"score": score, "label": label(score),
+            "components": [{"name": n, "pct": p, "points": round(p * w, 1)} for n, p, w in parts]}
+
 # ---------------------------------------------------------------- 繪圖（純 SVG，不需外部套件）
 _chart_id = 0
 
@@ -622,6 +700,11 @@ svg .ax{fill:var(--muted);font-size:12px}svg .hover{display:none}svg .cross{stro
 #tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--card);padding:3px 8px;border-radius:6px;font-size:.8rem;display:none;z-index:9}
 table{border-collapse:collapse;width:100%}td,th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--muted);font-weight:500;font-size:.85rem}
 #summary{border:2px solid var(--accent)}.headline{font-size:1.05rem;font-weight:600;margin:4px 0}#summary ul{padding-left:18px;margin:4px 0}#summary li{margin:4px 0}
+.opt{margin:6px 0 4px}.optrow{display:grid;grid-template-columns:6.5em 1fr 6.5em;align-items:center;gap:8px;margin-top:8px}
+.optrow.big .optname,.optrow.big .optval{font-weight:700;font-size:1.05rem}.optbar{height:10px;background:var(--line);border-radius:5px;overflow:hidden;position:relative}
+.optbar:after{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:var(--card)}
+.optbar i{display:block;height:100%;border-radius:5px}.optbar i.pos{background:var(--up)}.optbar i.neg{background:var(--down)}.optbar i.mid{background:var(--muted)}
+.optval{text-align:right;font-variant-numeric:tabular-nums}.optwhy{color:var(--muted);font-size:.85rem;margin:2px 0 0}
 footer{color:var(--muted);font-size:.8rem;text-align:center;padding:16px}
 """
 
@@ -633,6 +716,18 @@ JS = """
    document.getElementById('sum-time').textContent=d.generated_at?'（'+d.generated_at+' 整理）':'';
    document.getElementById('sum-head').textContent=d.headline||'';
    const body=document.getElementById('sum-body');body.innerHTML='';
+   const o=d.optimism;if(o&&o.market){const box=document.createElement('div');box.className='opt';
+    const row=(m,big)=>{const r=document.createElement('div');r.className='optrow'+(big?' big':'');
+     const n=document.createElement('div');n.className='optname';n.textContent=m.name||'台股大盤';
+     const bar=document.createElement('div');bar.className='optbar';const f=document.createElement('i');f.style.width=Math.max(2,Math.min(100,m.score))+'%';
+     f.className=m.score>=60?'pos':(m.score<=40?'neg':'mid');bar.appendChild(f);
+     const v=document.createElement('div');v.className='optval';v.textContent=m.score+'　'+(m.label||'');
+     r.append(n,bar,v);box.appendChild(r);
+     if(m.reason){const p=document.createElement('div');p.className='optwhy';p.textContent=m.reason;box.appendChild(p);}};
+    const t=document.createElement('h3');t.textContent='樂觀指數（0～100，50＝中性）';box.appendChild(t);
+    row(Object.assign({name:'台股大盤'},o.market),true);(o.sectors||[]).forEach(x=>row(x,false));
+    if(!(o.sectors||[]).length){const p=document.createElement('div');p.className='optwhy';p.textContent='今天沒有特別突出的類股。';box.appendChild(p);}
+    sec.insertBefore(box,document.getElementById('sum-head'));}
    (d.sections||[]).forEach(s=>{const h=document.createElement('h3');h.textContent=s.title;body.appendChild(h);
     const ul=document.createElement('ul');(s.points||[]).forEach(t=>{const li=document.createElement('li');li.textContent=t;ul.appendChild(li)});body.appendChild(ul)});
   }catch(e){if(tries<20)setTimeout(load,90000);}};
@@ -696,8 +791,9 @@ def _slim(x):
     return x
 
 
-def export_data(today, trump, news, tx, intra, weights, us):
+def export_data(today, trump, news, tx, intra, weights, us, optimism=None):
     data = {"date": today, "generated_at": NOW.strftime("%Y-%m-%d %H:%M"), "timezone": "Asia/Taipei",
+            "optimism": optimism,
             "trump": trump, "tw_news": news, "taifex": tx, "tx_intraday": intra,
             "tw_weights": weights, "us": us, "log": log}
     d = DOCS / "data"
@@ -728,7 +824,10 @@ def main():
         page.replace('href="archive/', 'href="').replace('data-src="summary/', 'data-src="../summary/'),
         encoding="utf-8")
     (DOCS / ".nojekyll").write_text("")
-    export_data(today, trump, news, tx, intra, weights, us)
+    optimism = {"market": compute_market_score(tx, intra, weights, us), "sector_data": fetch_sectors(),
+                "note": "0～100，50 中性；大盤＝台指期夜盤×10＋費半×4＋那指×4＋台積電ADR×4（各為漲跌%）；"
+                        "類股＝相關美股/商品平均漲跌%×8，上下限 5～95"}
+    export_data(today, trump, news, tx, intra, weights, us, optimism)
 
     print("\n".join(log) if log else "所有來源都成功")
     ok = sum("error" not in d for d in (trump, news, tx, weights, us))
