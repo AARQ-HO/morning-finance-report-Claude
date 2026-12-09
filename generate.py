@@ -626,14 +626,17 @@ footer{color:var(--muted);font-size:.8rem;text-align:center;padding:16px}
 """
 
 JS = """
-(async()=>{const sec=document.getElementById('summary');
- try{const r=await fetch(sec.dataset.src+'?t='+Date.now());if(!r.ok)return;const d=await r.json();
-  document.getElementById('sum-time').textContent=d.generated_at?'（'+d.generated_at+' 整理）':'';
-  document.getElementById('sum-head').textContent=d.headline||'';
-  const body=document.getElementById('sum-body');
-  (d.sections||[]).forEach(s=>{const h=document.createElement('h3');h.textContent=s.title;body.appendChild(h);
-   const ul=document.createElement('ul');(s.points||[]).forEach(t=>{const li=document.createElement('li');li.textContent=t;ul.appendChild(li)});body.appendChild(ul)});
-  sec.hidden=false;}catch(e){}})();
+(()=>{const sec=document.getElementById('summary');let tries=0;
+ const load=async()=>{tries++;
+  try{const r=await fetch(sec.dataset.src+'?t='+Date.now(),{cache:'no-store'});
+   if(!r.ok)throw 0;const d=await r.json();
+   document.getElementById('sum-time').textContent=d.generated_at?'（'+d.generated_at+' 整理）':'';
+   document.getElementById('sum-head').textContent=d.headline||'';
+   const body=document.getElementById('sum-body');body.innerHTML='';
+   (d.sections||[]).forEach(s=>{const h=document.createElement('h3');h.textContent=s.title;body.appendChild(h);
+    const ul=document.createElement('ul');(s.points||[]).forEach(t=>{const li=document.createElement('li');li.textContent=t;ul.appendChild(li)});body.appendChild(ul)});
+  }catch(e){if(tries<20)setTimeout(load,90000);}};
+ load();})();
 const tip=document.getElementById('tip');
 document.querySelectorAll('rect.hit').forEach(r=>{
  const pts=JSON.parse(r.dataset.pts),lo=+r.dataset.lo,hi=+r.dataset.hi,[L,R,T,B,W,H]=r.dataset.geo.split(',').map(Number);
@@ -662,8 +665,8 @@ def build_html(sections: str, archive_links: list[str]) -> str:
 <header><h1>早晨財經報告</h1>
 <div class="muted">{NOW:%Y 年 %m 月 %d 日}（週{wd}）・ 產生時間 {NOW:%H:%M}（台北）</div>
 <nav><a href="#summary">今日重點</a><a href="#trump">川普</a><a href="#news">新聞</a><a href="#tx">夜盤・權值股</a><a href="#us">美股</a></nav></header>
-<section id="summary" data-src="summary/{NOW:%Y-%m-%d}.json" hidden><h2>今日重點 <span class="muted" id="sum-time"></span></h2>
-<p id="sum-head" class="headline"></p><div id="sum-body"></div>
+<section id="summary" data-src="summary/{NOW:%Y-%m-%d}.json"><h2>今日重點 <span class="muted" id="sum-time"></span></h2>
+<p id="sum-head" class="headline"><span class="muted" style="font-weight:400">今日重點每天約 7:50 由 Claude 整理好，還沒出來的話稍後重新整理網頁即可。</span></p><div id="sum-body"></div>
 <p class="src">由 Claude 依下方資料整理，僅供參考，不構成投資建議。</p></section>
 {sections}
 <footer>自動產生，資料僅供參考，不構成投資建議。<br>過去報告：{arch or "（尚無）"}</footer>
