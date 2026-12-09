@@ -1,0 +1,664 @@
+"""每日早晨財經報告產生器。
+
+抓取：川普 Truth Social 發文、台灣財經新聞、台指期夜盤、權值股、美股，
+輸出成 docs/index.html（GitHub Pages 會直接顯示），並在 docs/archive/ 留存每日一份。
+每個資料來源各自獨立，任何一個失敗都只會在報告裡註明，不會讓整份報告失敗。
+"""
+from __future__ import annotations
+
+import csv
+import html
+import io
+import json
+import re
+import sys
+import traceback
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+from urllib.parse import quote
+
+import requests
+
+TPE = timezone(timedelta(hours=8))
+NOW = datetime.now(TPE)
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+DOCS = Path(__file__).parent / "docs"
+
+WEIGHT_STOCKS = [  # 代號, 名稱
+    ("2330.TW", "台積電"),
+    ("2317.TW", "鴻海"),
+    ("2454.TW", "聯發科"),
+    ("2308.TW", "台達電"),
+    ("2382.TW", "廣達"),
+]
+US_INDICES = [
+    ("^DJI", "道瓊工業"),
+    ("^GSPC", "標普 500"),
+    ("^IXIC", "那斯達克"),
+    ("^SOX", "費城半導體"),
+]
+US_STOCKS = [
+    ("TSM", "台積電 ADR"),
+    ("NVDA", "輝達"),
+    ("AAPL", "蘋果"),
+]
+
+log: list[str] = []  # 給 Actions 紀錄看的除錯訊息
+
+
+def get(url: str, **kw) -> requests.Response:
+    headers = {**UA, **kw.pop("headers", {})}
+    r = requests.get(url, headers=headers, timeout=25, **kw)
+    r.raise_for_status()
+    return r
+
+
+def safe(name):
+    """包一層：失敗時回傳 {'error': 訊息}，不讓整份報告掛掉。"""
+    def deco(fn):
+        def wrapper(*a, **kw):
+            try:
+                return fn(*a, **kw)
+            except Exception as e:  # noqa: BLE001
+                log.append(f"[{name}] {type(e).__name__}: {e}")
+                traceback.print_exc()
+                return {"error": f"{type(e).__name__}: {e}"}
+        return wrapper
+    return deco
+
+
+# ---------------------------------------------------------------- 翻譯
+def translate_zh(text: str) -> str | None:
+    """用 Google 翻譯的公開端點翻成繁中；失敗就回 None（報告會只顯示原文）。"""
+    if not text.strip():
+        return None
+    try:
+        r = get("https://translate.googleapis.com/translate_a/single",
+                params={"client": "gtx", "sl": "auto", "tl": "zh-TW", "dt": "t", "q": text[:4500]})
+        return "".join(seg[0] for seg in r.json()[0] if seg and seg[0])
+    except Exception as e:  # noqa: BLE001
+        log.append(f"[translate] {e}")
+        return None
+
+
+# ---------------------------------------------------------------- 1. 川普
+def strip_tags(s: str) -> str:
+    s = re.sub(r"<br\s*/?>|</p>", "\n", s or "")
+    s = re.sub(r"<[^>]+>", "", s)
+    return html.unescape(s).strip()
+
+
+@safe("trump")
+def fetch_trump(hours: int = 26):
+    since = NOW - timedelta(hours=hours)
+    r = get("https://www.trumpstruth.org/feed", params={"limit": 60})
+    root = ET.fromstring(r.content)
+    posts = []
+    for item in root.iter("item"):
+        pub = item.findtext("pubDate")
+        try:
+            t = parsedate_to_datetime(pub).astimezone(TPE)
+        except Exception:  # noqa: BLE001
+            continue
+        if t < since:
+            continue
+        desc = strip_tags(item.findtext("description") or "")
+        title = strip_tags(item.findtext("title") or "")
+        text = desc or title
+        link = item.findtext("link") or ""
+        # 純轉貼連結 / 空白貼文也保留，但標示
+        posts.append({"time": t, "text": text, "link": link})
+    posts.sort(key=lambda p: p["time"], reverse=True)
+    for p in posts[:25]:
+        p["zh"] = translate_zh(p["text"]) if len(p["text"]) > 3 else None
+    return {"posts": posts[:25], "total": len(posts)}
+
+
+# ---------------------------------------------------------------- 2. 台灣財經新聞
+def parse_rss(content: bytes, source: str):
+    root = ET.fromstring(content)
+    out = []
+    for item in root.iter("item"):
+        title = strip_tags(item.findtext("title") or "")
+        link = item.findtext("link") or ""
+        pub = item.findtext("pubDate")
+        src = item.findtext("source") or source
+        try:
+            t = parsedate_to_datetime(pub).astimezone(TPE)
+        except Exception:  # noqa: BLE001
+            t = None
+        out.append({"title": title, "link": link, "time": t, "source": src})
+    return out
+
+
+@safe("news")
+def fetch_news(hours: int = 16):
+    since = NOW - timedelta(hours=hours)
+    items, errors = [], []
+
+    # 鉅亨網：台股 / 國際股 / 頭條
+    for cat, label in [("tw_stock", "鉅亨網・台股"), ("headline", "鉅亨網・頭條"), ("wd_stock", "鉅亨網・國際股")]:
+        try:
+            r = get(f"https://api.cnyes.com/media/api/v1/newslist/category/{cat}", params={"limit": 30})
+            for n in r.json()["items"]["data"]:
+                items.append({
+                    "title": n["title"],
+                    "link": f"https://news.cnyes.com/news/id/{n['newsId']}",
+                    "time": datetime.fromtimestamp(n["publishAt"], TPE),
+                    "source": label,
+                })
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"{label}: {e}")
+
+    # 中央社財經、Google 新聞（經濟日報、工商時報等都會出現在這）
+    feeds = [
+        ("https://feeds.feedburner.com/rsscna/finance", "中央社・財經"),
+        ("https://news.google.com/rss/search?q=" + quote("台股 OR 經濟日報 OR 工商時報 when:1d")
+         + "&hl=zh-TW&gl=TW&ceid=TW:zh-Hant", "Google 新聞"),
+        ("https://news.google.com/rss/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRGx6TVdZU0JYcG9MVlJYR2dKVVZ5Z0FQAQ"
+         "?hl=zh-TW&gl=TW&ceid=TW:zh-Hant", "Google 新聞・財經"),
+    ]
+    for url, label in feeds:
+        try:
+            items += parse_rss(get(url).content, label)
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"{label}: {e}")
+
+    if errors:
+        log.append("[news] " + " | ".join(errors))
+
+    # 去重、篩時間
+    seen, result = set(), []
+    for it in sorted(items, key=lambda x: x["time"] or since, reverse=True):
+        if it["time"] and it["time"] < since:
+            continue
+        key = re.sub(r"\W", "", it["title"].split(" - ")[0])[:22]
+        if not key or key in seen:
+            continue
+        seen.add(key)
+        result.append(it)
+
+    groups = {"台股": [], "國際與總經": [], "其他財經": []}
+    for it in result:
+        t = it["title"]
+        if re.search(r"台股|台積|加權|櫃買|外資|投信|自營|法說|營收|上市|上櫃|\d{4}\)|權值|ETF|台指", t):
+            groups["台股"].append(it)
+        elif re.search(r"美股|Fed|聯準會|美國|川普|關稅|美元|日股|陸股|中國|歐洲|油價|黃金|通膨|CPI|利率|降息|升息|國際|日圓|美債", t):
+            groups["國際與總經"].append(it)
+        else:
+            groups["其他財經"].append(it)
+    limits = {"台股": 15, "國際與總經": 12, "其他財經": 8}
+    groups = {k: v[:limits[k]] for k, v in groups.items()}
+    if not any(groups.values()):
+        raise RuntimeError("所有新聞來源都沒抓到資料：" + " | ".join(errors))
+    return {"groups": groups, "errors": errors}
+
+
+# ---------------------------------------------------------------- Yahoo 報價
+def yahoo_chart(symbol: str, rng: str, interval: str):
+    r = get(f"https://query1.finance.yahoo.com/v8/finance/chart/{quote(symbol)}",
+            params={"range": rng, "interval": interval, "includePrePost": "false"})
+    res = r.json()["chart"]["result"][0]
+    meta = res["meta"]
+    ts = res.get("timestamp") or []
+    closes = res["indicators"]["quote"][0].get("close") or []
+    pts = [(datetime.fromtimestamp(t, TPE), c) for t, c in zip(ts, closes) if c is not None]
+    return meta, pts
+
+
+def quote_daily(symbol: str, name: str, rng: str = "1mo"):
+    """日線：最新收盤、漲跌（跟前一個交易日比）、近期走勢。"""
+    meta, pts = yahoo_chart(symbol, rng, "1d")
+    if len(pts) < 2:
+        raise RuntimeError(f"{symbol} 資料不足")
+    last_t, last = pts[-1]
+    prev = pts[-2][1]
+    return {"symbol": symbol, "name": name, "price": last, "prev": prev,
+            "chg": last - prev, "pct": (last / prev - 1) * 100, "date": last_t,
+            "series": pts, "currency": meta.get("currency", "")}
+
+
+def quote_intraday(symbol: str, name: str):
+    """最近一個交易日的 5 分鐘走勢，前一日收盤當基準線。"""
+    meta, pts = yahoo_chart(symbol, "5d", "5m")
+    if not pts:
+        raise RuntimeError(f"{symbol} 沒有盤中資料")
+    last_day = pts[-1][0].astimezone(timezone(timedelta(hours=-5))).date()  # 以美東日期切日
+    day = [p for p in pts if p[0].astimezone(timezone(timedelta(hours=-5))).date() == last_day]
+    before = [p for p in pts if p[0].astimezone(timezone(timedelta(hours=-5))).date() < last_day]
+    prev = before[-1][1] if before else meta.get("chartPreviousClose")
+    last = meta.get("regularMarketPrice") or day[-1][1]
+    return {"symbol": symbol, "name": name, "price": last, "prev": prev,
+            "chg": last - prev, "pct": (last / prev - 1) * 100, "date": day[-1][0], "series": day}
+
+
+@safe("us")
+def fetch_us():
+    idx, stocks, errs = [], [], []
+    for sym, name in US_INDICES:
+        try:
+            idx.append(quote_intraday(sym, name))
+        except Exception as e:  # noqa: BLE001
+            errs.append(f"{name}: {e}")
+            try:
+                idx.append(quote_daily(sym, name))
+            except Exception as e2:  # noqa: BLE001
+                errs.append(f"{name}(日線): {e2}")
+    for sym, name in US_STOCKS:
+        try:
+            stocks.append(quote_daily(sym, name))
+        except Exception as e:  # noqa: BLE001
+            errs.append(f"{name}: {e}")
+    if errs:
+        log.append("[us] " + " | ".join(errs))
+    if not idx:
+        raise RuntimeError(" | ".join(errs))
+    return {"indices": idx, "stocks": stocks, "errors": errs}
+
+
+@safe("weights")
+def fetch_weights():
+    rows, errs = [], []
+    for sym, name in WEIGHT_STOCKS:
+        try:
+            rows.append(quote_daily(sym, name))
+        except Exception as e:  # noqa: BLE001
+            errs.append(f"{name}: {e}")
+    twii = None
+    try:
+        twii = quote_daily("^TWII", "加權指數")
+    except Exception as e:  # noqa: BLE001
+        errs.append(f"加權指數: {e}")
+    adr = None
+    try:
+        tsm = quote_daily("TSM", "台積電 ADR")
+        fx = quote_daily("TWD=X", "美元/台幣", "5d")["price"]
+        tw = next((r for r in rows if r["symbol"] == "2330.TW"), None)
+        adr = {"tsm": tsm, "fx": fx}
+        if tw:
+            per_share = tsm["price"] * fx / 5  # 1 ADR = 5 股
+            adr["equiv"] = per_share
+            adr["premium"] = (per_share / tw["price"] - 1) * 100
+    except Exception as e:  # noqa: BLE001
+        errs.append(f"ADR: {e}")
+    if errs:
+        log.append("[weights] " + " | ".join(errs))
+    if not rows:
+        raise RuntimeError(" | ".join(errs))
+    return {"rows": rows, "twii": twii, "adr": adr, "errors": errs}
+
+
+# ---------------------------------------------------------------- 3. 台指期夜盤
+def _num(s):
+    s = (s or "").strip().replace(",", "")
+    try:
+        return float(s)
+    except ValueError:
+        return None
+
+
+@safe("taifex")
+def fetch_taifex():
+    """期交所「期貨每日交易行情」CSV，取台指期(TX)近月的一般與盤後時段。"""
+    start = (NOW - timedelta(days=20)).strftime("%Y/%m/%d")
+    end = NOW.strftime("%Y/%m/%d")
+    r = requests.post("https://www.taifex.com.tw/cht/3/futDataDown",
+                      data={"down_type": "1", "commodity_id": "TX", "commodity_id2": "",
+                            "queryStartDate": start, "queryEndDate": end},
+                      headers=UA, timeout=30)
+    r.raise_for_status()
+    text = r.content.decode("big5", errors="replace")
+    reader = csv.reader(io.StringIO(text))
+    header = [h.strip() for h in next(reader)]
+    col = {h: i for i, h in enumerate(header)}
+
+    def c(row, name):
+        i = col.get(name)
+        return row[i].strip() if i is not None and i < len(row) else ""
+
+    rows = []
+    for row in reader:
+        if len(row) < 5:
+            continue
+        month = c(row, "到期月份(週別)")
+        if "/" in month or "W" in month.upper():  # 跳過價差與週契約
+            continue
+        rows.append({
+            "date": c(row, "交易日期"), "month": month, "session": c(row, "交易時段"),
+            "open": _num(c(row, "開盤價")), "high": _num(c(row, "最高價")),
+            "low": _num(c(row, "最低價")), "close": _num(c(row, "收盤價")),
+            "chg": _num(c(row, "漲跌價")), "pct": c(row, "漲跌%"),
+            "volume": _num(c(row, "成交量")), "settle": _num(c(row, "結算價")),
+        })
+    if not rows:
+        raise RuntimeError("期交所沒有回傳台指期資料（欄位：" + ",".join(header[:8]) + "）")
+
+    # 每個日期、時段取最近月（月份字串最小者）
+    def nearest(rs):
+        rs = [x for x in rs if x["close"] is not None]
+        return min(rs, key=lambda x: x["month"]) if rs else None
+
+    dates = sorted({x["date"] for x in rows})
+    night = [x for x in rows if "盤後" in x["session"]]
+    day = [x for x in rows if "盤後" not in x["session"]]
+    hist = []
+    for d in dates:
+        n = nearest([x for x in day if x["date"] == d])
+        if n:
+            hist.append((datetime.strptime(d, "%Y/%m/%d").replace(tzinfo=TPE), n["close"]))
+    latest_night = None
+    if night:
+        last_d = max(x["date"] for x in night)
+        latest_night = nearest([x for x in night if x["date"] == last_d])
+        if latest_night:
+            latest_night["trade_date"] = last_d
+    latest_day = nearest([x for x in day if x["date"] == max(x["date"] for x in day)]) if day else None
+    return {"night": latest_night, "day": latest_day, "hist": hist[-15:]}
+
+
+@safe("tx_intraday")
+def fetch_tx_intraday():
+    """台指期近一的盤中走勢（Yahoo 奇摩股市），抓不到就只顯示期交所數字。"""
+    url = ("https://tw.stock.yahoo.com/_td-stock/api/resource/FinanceChartService.ApacLibraCharts;"
+           "symbols=%5B%22WTX%26%22%5D;type=tick?bkt=&device=desktop&lang=zh-Hant-TW&region=TW")
+    data = get(url).json()
+    chart = data[0]["chart"] if isinstance(data, list) else data["chart"]
+    ts = chart["timestamp"]
+    closes = chart["indicators"]["quote"][0]["close"]
+    pts = [(datetime.fromtimestamp(t, TPE), c) for t, c in zip(ts, closes) if c is not None]
+    meta = chart.get("meta", {})
+    if not pts:
+        raise RuntimeError("沒有資料")
+    return {"series": pts, "prev": meta.get("previousClose") or meta.get("chartPreviousClose")}
+
+
+# ---------------------------------------------------------------- 繪圖（純 SVG，不需外部套件）
+_chart_id = 0
+
+
+def svg_line(pts, base=None, fmt="{:,.0f}", time_fmt="%H:%M", height=150):
+    """單一序列折線圖。base = 基準線（前一日收盤），會畫成虛線。"""
+    global _chart_id
+    if not pts or len(pts) < 2:
+        return '<p class="muted">（無走勢資料）</p>'
+    _chart_id += 1
+    W, H, L, R, T, B = 640, height, 8, 64, 10, 22
+    vals = [v for _, v in pts] + ([base] if base else [])
+    lo, hi = min(vals), max(vals)
+    if hi == lo:
+        hi, lo = hi + 1, lo - 1
+    pad = (hi - lo) * 0.08
+    lo, hi = lo - pad, hi + pad
+    n = len(pts)
+
+    def x(i):
+        return L + (W - L - R) * i / (n - 1)
+
+    def y(v):
+        return T + (H - T - B) * (1 - (v - lo) / (hi - lo))
+
+    last = pts[-1][1]
+    up = base is None or last >= base
+    stroke = "var(--up)" if up else "var(--down)"
+    path = " ".join(f"{'M' if i == 0 else 'L'}{x(i):.1f},{y(v):.1f}" for i, (_, v) in enumerate(pts))
+    parts = [f'<svg viewBox="0 0 {W} {H}" class="chart" data-id="{_chart_id}" role="img">']
+    for v in (hi - pad, lo + pad):  # 高低標
+        parts.append(f'<line x1="{L}" x2="{W-R}" y1="{y(v):.1f}" y2="{y(v):.1f}" class="grid"/>'
+                     f'<text x="{W-R+6}" y="{y(v)+4:.1f}" class="ax">{fmt.format(v)}</text>')
+    if base:
+        parts.append(f'<line x1="{L}" x2="{W-R}" y1="{y(base):.1f}" y2="{y(base):.1f}" class="base"/>')
+    parts.append(f'<path d="{path}" fill="none" stroke="{stroke}" stroke-width="2" '
+                 f'stroke-linejoin="round" stroke-linecap="round"/>')
+    parts.append(f'<circle cx="{x(n-1):.1f}" cy="{y(last):.1f}" r="4" fill="{stroke}" '
+                 f'stroke="var(--card)" stroke-width="2"/>')
+    # 時間刻度：頭、中、尾
+    for i in (0, n // 2, n - 1):
+        anchor = "start" if i == 0 else ("end" if i == n - 1 else "middle")
+        parts.append(f'<text x="{x(i):.1f}" y="{H-5}" text-anchor="{anchor}" class="ax">'
+                     f'{pts[i][0].strftime(time_fmt)}</text>')
+    data = [[pts[i][0].strftime(time_fmt), round(v, 2)] for i, (_, v) in enumerate(pts)]
+    parts.append(f'<g class="hover"><line class="cross" y1="{T}" y2="{H-B}"/>'
+                 f'<circle class="dot" r="5"/></g>')
+    parts.append(f'<rect x="{L}" y="0" width="{W-L-R}" height="{H}" fill="transparent" class="hit" '
+                 f'data-pts=\'{json.dumps(data)}\' data-lo="{lo}" data-hi="{hi}" '
+                 f'data-geo="{L},{R},{T},{B},{W},{H}"/>')
+    parts.append("</svg>")
+    return "".join(parts)
+
+
+# ---------------------------------------------------------------- HTML
+def e(s):
+    return html.escape(str(s if s is not None else ""))
+
+
+def chg_html(chg, pct, fmt="{:,.2f}"):
+    if chg is None:
+        return ""
+    if chg > 0:
+        return f'<span class="up">▲ {fmt.format(chg)}（+{pct:.2f}%）</span>'
+    if chg < 0:
+        return f'<span class="down">▼ {fmt.format(abs(chg))}（{pct:.2f}%）</span>'
+    return f'<span class="flat">— 0（0.00%）</span>'
+
+
+def err_box(what, d):
+    return f'<p class="warn">⚠ {e(what)}今天沒抓到：{e(d.get("error"))}</p>'
+
+
+def section_trump(d):
+    h = ['<section id="trump"><h2>① 川普 Truth Social 發文</h2>']
+    if "error" in d:
+        h.append(err_box("川普發文", d))
+    elif not d["posts"]:
+        h.append('<p class="muted">過去 24 小時沒有新發文。</p>')
+    else:
+        h.append(f'<p class="muted">過去約 24 小時共 {d["total"]} 則（翻譯為機器翻譯，僅供參考）</p>')
+        for p in d["posts"]:
+            text = p["text"] or "（只有圖片、影片或連結）"
+            h.append('<article class="post">')
+            h.append(f'<div class="meta">{p["time"].strftime("%m/%d %H:%M")}'
+                     f'{" ・ <a href=\"" + e(p["link"]) + "\" target=\"_blank\" rel=\"noopener\">原文</a>" if p["link"] else ""}</div>')
+            if p.get("zh"):
+                h.append(f'<p class="zh">{e(p["zh"])}</p>')
+            h.append(f'<details{" open" if not p.get("zh") else ""}><summary>英文原文</summary>'
+                     f'<p class="en">{e(text)}</p></details>')
+            h.append("</article>")
+    h.append('<p class="src">來源：trumpstruth.org（Truth Social 發文存檔）</p></section>')
+    return "".join(h)
+
+
+def section_news(d):
+    h = ['<section id="news"><h2>② 台灣財經新聞</h2>']
+    if "error" in d:
+        h.append(err_box("財經新聞", d))
+    else:
+        for g, items in d["groups"].items():
+            if not items:
+                continue
+            h.append(f"<h3>{e(g)}</h3><ul class='news'>")
+            for it in items:
+                t = it["time"].strftime("%H:%M") if it["time"] else ""
+                title = it["title"]
+                h.append(f'<li><a href="{e(it["link"])}" target="_blank" rel="noopener">{e(title)}</a>'
+                         f'<span class="meta"> {e(t)} ・ {e(it["source"])}</span></li>')
+            h.append("</ul>")
+        if d.get("errors"):
+            h.append(f'<p class="muted">部分來源沒抓到：{e("；".join(d["errors"]))}</p>')
+    h.append('<p class="src">來源：鉅亨網、中央社、Google 新聞（經濟日報、工商時報等）</p></section>')
+    return "".join(h)
+
+
+def section_taifex(tx, intra, w):
+    h = ['<section id="tx"><h2>③ 台指期夜盤與權值股</h2>']
+    if "error" in tx:
+        h.append(err_box("台指期夜盤", tx))
+    else:
+        n, dday = tx["night"], tx["day"]
+        if n:
+            base = n.get("settle") if False else (dday["settle"] if dday and dday["settle"] else None)
+            chg = n["close"] - base if base else n["chg"]
+            pct = (chg / base * 100) if base else 0
+            h.append('<div class="hero">')
+            h.append(f'<div class="label">台指期近月（{e(n["month"])}）夜盤收盤</div>')
+            h.append(f'<div class="big">{n["close"]:,.0f}</div>')
+            h.append(f'<div>{chg_html(chg, pct, "{:,.0f}")} <span class="muted">對日盤結算 {base:,.0f}</span></div>' if base else "")
+            h.append(f'<div class="muted">開 {n["open"]:,.0f}　高 {n["high"]:,.0f}　低 {n["low"]:,.0f}'
+                     f'　量 {n["volume"]:,.0f} 口</div></div>')
+        else:
+            h.append('<p class="muted">期交所尚未公布最新夜盤資料。</p>')
+        if "error" not in intra:
+            h.append("<h3>夜盤走勢</h3>")
+            h.append(svg_line(intra["series"], intra.get("prev")))
+            h.append('<p class="muted">虛線＝前一盤收盤價。</p>')
+        else:
+            log.append("[tx_intraday] 改用日線走勢")
+        if tx["hist"]:
+            h.append("<h3>台指期近月：近期日盤收盤</h3>")
+            h.append(svg_line(tx["hist"], time_fmt="%m/%d"))
+
+    # 權值股
+    h.append("<h3>權值股（前一交易日收盤）</h3>")
+    if "error" in w:
+        h.append(err_box("權值股", w))
+    else:
+        h.append('<p class="muted">台股個股晚上不交易，以下是昨天收盤；夜間方向請看上方台指期夜盤與台積電 ADR。</p>')
+        if w.get("twii"):
+            t = w["twii"]
+            h.append(f'<p><b>加權指數</b> {t["price"]:,.2f} {chg_html(t["chg"], t["pct"])}</p>')
+        h.append('<div class="grid2">')
+        for r in w["rows"]:
+            h.append(f'<div class="card"><div class="name">{e(r["name"])} <span class="muted">{e(r["symbol"][:4])}</span></div>'
+                     f'<div class="px">{r["price"]:,.1f}</div><div>{chg_html(r["chg"], r["pct"])}</div>'
+                     f'{svg_line(r["series"], time_fmt="%m/%d", fmt="{:,.0f}", height=110)}</div>')
+        h.append("</div>")
+        a = w.get("adr")
+        if a:
+            tsm = a["tsm"]
+            h.append(f'<p><b>台積電 ADR（TSM）</b> US${tsm["price"]:,.2f} {chg_html(tsm["chg"], tsm["pct"])}')
+            if "equiv" in a:
+                prem = a["premium"]
+                h.append(f'<br><span class="muted">換算台股每股約 {a["equiv"]:,.0f} 元'
+                         f'（匯率 {a["fx"]:.2f}），ADR 溢價 {prem:+.1f}%</span>')
+            h.append("</p>")
+        if w.get("errors"):
+            h.append(f'<p class="muted">部分沒抓到：{e("；".join(w["errors"]))}</p>')
+    h.append('<p class="src">來源：臺灣期貨交易所、Yahoo Finance</p></section>')
+    return "".join(h)
+
+
+def section_us(d):
+    h = ['<section id="us"><h2>④ 美股表現</h2>']
+    if "error" in d:
+        h.append(err_box("美股", d))
+    else:
+        h.append('<div class="grid2">')
+        for r in d["indices"]:
+            fmt = "{:,.0f}"
+            intraday = len(r["series"]) > 30
+            h.append(f'<div class="card"><div class="name">{e(r["name"])}</div>'
+                     f'<div class="px">{r["price"]:,.2f}</div><div>{chg_html(r["chg"], r["pct"])}</div>'
+                     f'{svg_line(r["series"], r["prev"] if intraday else None, fmt=fmt, time_fmt="%H:%M" if intraday else "%m/%d", height=110)}'
+                     f'</div>')
+        h.append("</div>")
+        h.append('<p class="muted">走勢為最近一個交易日（台灣時間），虛線＝前一日收盤。</p>')
+        if d["stocks"]:
+            h.append("<h3>重點個股</h3><table><tr><th>股票</th><th>收盤</th><th>漲跌</th></tr>")
+            for r in d["stocks"]:
+                h.append(f'<tr><td>{e(r["name"])}</td><td>{r["price"]:,.2f}</td><td>{chg_html(r["chg"], r["pct"])}</td></tr>')
+            h.append("</table>")
+    h.append('<p class="src">來源：Yahoo Finance</p></section>')
+    return "".join(h)
+
+
+CSS = """
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#6b7280;--line:#e5e7eb;--up:#d1242f;--down:#1a7f37;--accent:#2563eb}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1218;--card:#181c24;--ink:#e6e8ec;--muted:#9aa3b2;--line:#2a303b;--up:#ff6b6b;--down:#4ac26b;--accent:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
+main{max-width:760px;margin:auto;padding:12px}
+header{padding:16px 4px 4px}h1{font-size:1.4rem;margin:0}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}nav a{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;color:var(--ink);text-decoration:none;font-size:.9rem}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:14px 0}
+h2{font-size:1.15rem;margin:0 0 8px}h3{font-size:1rem;margin:16px 0 6px}
+a{color:var(--accent)}.muted,.meta,.src{color:var(--muted);font-size:.85rem}.src{margin-top:12px;border-top:1px solid var(--line);padding-top:6px}
+.up{color:var(--up);font-weight:600}.down{color:var(--down);font-weight:600}.flat{color:var(--muted)}
+.warn{background:#fff4e5;color:#8a4b00;padding:8px 10px;border-radius:8px}
+@media (prefers-color-scheme:dark){.warn{background:#3a2a10;color:#ffcf8a}}
+.post{border-left:3px solid var(--line);padding:4px 0 4px 10px;margin:10px 0}.post p{margin:4px 0;white-space:pre-wrap}.en{color:var(--muted);font-size:.9rem}
+details summary{cursor:pointer;color:var(--muted);font-size:.85rem}
+ul.news{padding-left:18px;margin:4px 0}ul.news li{margin:6px 0}ul.news a{color:var(--ink);text-decoration:none}ul.news a:hover{text-decoration:underline}
+.hero .big{font-size:2.2rem;font-weight:700;line-height:1.2}.hero .label{color:var(--muted)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.card{border:1px solid var(--line);border-radius:10px;padding:8px 10px}.card .name{font-weight:600}.card .px{font-size:1.3rem;font-weight:700}
+svg.chart{width:100%;height:auto;display:block;margin-top:4px;touch-action:pan-y}
+svg .grid{stroke:var(--line);stroke-width:1}svg .base{stroke:var(--muted);stroke-dasharray:4 4;stroke-width:1}
+svg .ax{fill:var(--muted);font-size:11px}svg .hover{display:none}svg .cross{stroke:var(--muted);stroke-width:1}svg .dot{fill:var(--ink);stroke:var(--card);stroke-width:2}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--card);padding:3px 8px;border-radius:6px;font-size:.8rem;display:none;z-index:9}
+table{border-collapse:collapse;width:100%}td,th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--muted);font-weight:500;font-size:.85rem}
+footer{color:var(--muted);font-size:.8rem;text-align:center;padding:16px}
+"""
+
+JS = """
+const tip=document.getElementById('tip');
+document.querySelectorAll('rect.hit').forEach(r=>{
+ const pts=JSON.parse(r.dataset.pts),lo=+r.dataset.lo,hi=+r.dataset.hi,[L,R,T,B,W,H]=r.dataset.geo.split(',').map(Number);
+ const svg=r.ownerSVGElement,g=svg.querySelector('.hover'),ln=g.querySelector('line'),dot=g.querySelector('circle');
+ const show=ev=>{const p=ev.touches?ev.touches[0]:ev,b=svg.getBoundingClientRect(),sx=(p.clientX-b.left)*W/b.width;
+  let i=Math.round((sx-L)/(W-L-R)*(pts.length-1));i=Math.max(0,Math.min(pts.length-1,i));
+  const x=L+(W-L-R)*i/(pts.length-1),y=T+(H-T-B)*(1-(pts[i][1]-lo)/(hi-lo));
+  g.style.display='block';ln.setAttribute('x1',x);ln.setAttribute('x2',x);dot.setAttribute('cx',x);dot.setAttribute('cy',y);
+  tip.style.display='block';tip.textContent=pts[i][0]+'　'+pts[i][1].toLocaleString();
+  tip.style.left=Math.min(p.clientX+10,innerWidth-140)+'px';tip.style.top=(p.clientY-34)+'px';};
+ const hide=()=>{g.style.display='none';tip.style.display='none'};
+ r.addEventListener('mousemove',show);r.addEventListener('touchmove',show,{passive:true});r.addEventListener('touchstart',show,{passive:true});
+ r.addEventListener('mouseleave',hide);r.addEventListener('touchend',()=>setTimeout(hide,1500));
+});
+"""
+
+
+def build_html(sections: str, archive_links: list[str]) -> str:
+    wd = "一二三四五六日"[NOW.weekday()]
+    arch = "".join(f'<a href="archive/{d}.html">{d}</a> ' for d in archive_links[:14])
+    return f"""<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>早晨財經報告 {NOW:%Y/%m/%d}</title><style>{CSS}</style></head>
+<body><main>
+<header><h1>早晨財經報告</h1>
+<div class="muted">{NOW:%Y 年 %m 月 %d 日}（週{wd}）・ 產生時間 {NOW:%H:%M}（台北）</div>
+<nav><a href="#trump">川普</a><a href="#news">新聞</a><a href="#tx">夜盤・權值股</a><a href="#us">美股</a></nav></header>
+{sections}
+<footer>自動產生，資料僅供參考，不構成投資建議。<br>過去報告：{arch or "（尚無）"}</footer>
+</main><div id="tip"></div><script>{JS}</script></body></html>"""
+
+
+def main():
+    trump = fetch_trump()
+    news = fetch_news()
+    tx = fetch_taifex()
+    intra = fetch_tx_intraday()
+    weights = fetch_weights()
+    us = fetch_us()
+
+    sections = (section_trump(trump) + section_news(news) +
+                section_taifex(tx, intra, weights) + section_us(us))
+
+    arch_dir = DOCS / "archive"
+    arch_dir.mkdir(parents=True, exist_ok=True)
+    today = NOW.strftime("%Y-%m-%d")
+    links = sorted({p.stem for p in arch_dir.glob("*.html")} | {today}, reverse=True)
+    page = build_html(sections, links)
+    (DOCS / "index.html").write_text(page, encoding="utf-8")
+    (arch_dir / f"{today}.html").write_text(page.replace('href="archive/', 'href="'), encoding="utf-8")
+    (DOCS / ".nojekyll").write_text("")
+
+    print("\n".join(log) if log else "所有來源都成功")
+    ok = sum("error" not in d for d in (trump, news, tx, weights, us))
+    print(f"成功 {ok}/5 個區塊")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
