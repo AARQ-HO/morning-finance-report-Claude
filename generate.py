@@ -51,9 +51,14 @@ log: list[str] = []  # 給 Actions 紀錄看的除錯訊息
 
 def get(url: str, **kw) -> requests.Response:
     headers = {**UA, **kw.pop("headers", {})}
-    r = requests.get(url, headers=headers, timeout=25, **kw)
-    r.raise_for_status()
-    return r
+    for attempt in range(2):  # 逾時或連線失敗時重試一次
+        try:
+            r = requests.get(url, headers=headers, timeout=25, **kw)
+            r.raise_for_status()
+            return r
+        except (requests.Timeout, requests.ConnectionError):
+            if attempt:
+                raise
 
 
 def safe(name):
@@ -497,22 +502,35 @@ def section_taifex(tx, intra, w):
         h.append(err_box("台指期夜盤", tx))
     else:
         n, dday = tx["night"], tx["day"]
-        if n:
-            base = n.get("settle") if False else (dday["settle"] if dday and dday["settle"] else None)
+        base = dday["settle"] if dday and dday.get("settle") else None
+        if "error" not in intra and intra["series"]:
+            # 以 Yahoo 盤中資料為主（最即時，涵蓋整段夜盤 15:00–05:00）
+            ser = intra["series"]
+            vals = [v for _, v in ser]
+            base = base or intra.get("prev")
+            last = vals[-1]
+            chg = last - base if base else None
+            h.append('<div class="hero">')
+            h.append(f'<div class="label">台指期近月 夜盤最新（{ser[-1][0]:%m/%d %H:%M}）</div>')
+            h.append(f'<div class="big">{last:,.0f}</div>')
+            if base:
+                h.append(f'<div>{chg_html(chg, chg / base * 100, "{:,.0f}")} <span class="muted">對日盤結算 {base:,.0f}</span></div>')
+            h.append(f'<div class="muted">開 {vals[0]:,.0f}　高 {max(vals):,.0f}　低 {min(vals):,.0f}</div></div>')
+        elif n:
             chg = n["close"] - base if base else n["chg"]
             pct = (chg / base * 100) if base else 0
             h.append('<div class="hero">')
-            h.append(f'<div class="label">台指期近月（{e(n["month"])}）夜盤收盤</div>')
+            h.append(f'<div class="label">台指期近月（{e(n["month"])}）夜盤收盤（期交所，交易日 {e(n.get("trade_date"))}）</div>')
             h.append(f'<div class="big">{n["close"]:,.0f}</div>')
-            h.append(f'<div>{chg_html(chg, pct, "{:,.0f}")} <span class="muted">對日盤結算 {base:,.0f}</span></div>' if base else "")
+            h.append(f'<div>{chg_html(chg, pct, "{:,.0f}")}</div>')
             h.append(f'<div class="muted">開 {n["open"]:,.0f}　高 {n["high"]:,.0f}　低 {n["low"]:,.0f}'
                      f'　量 {n["volume"]:,.0f} 口</div></div>')
         else:
-            h.append('<p class="muted">期交所尚未公布最新夜盤資料。</p>')
+            h.append('<p class="muted">尚未取得最新夜盤資料。</p>')
         if "error" not in intra:
             h.append("<h3>夜盤走勢</h3>")
-            h.append(svg_line(intra["series"], intra.get("prev")))
-            h.append('<p class="muted">虛線＝前一盤收盤價。</p>')
+            h.append(svg_line(intra["series"], base or intra.get("prev")))
+            h.append('<p class="muted">虛線＝日盤結算價。</p>')
         else:
             log.append("[tx_intraday] 改用日線走勢")
         if tx["hist"]:
