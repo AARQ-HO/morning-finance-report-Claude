@@ -384,13 +384,13 @@ def fetch_tx_intraday():
 _chart_id = 0
 
 
-def svg_line(pts, base=None, fmt="{:,.0f}", time_fmt="%H:%M", height=150):
+def svg_line(pts, base=None, fmt="{:,.0f}", time_fmt="%H:%M", height=170, width=420):
     """單一序列折線圖。base = 基準線（前一日收盤），會畫成虛線。"""
     global _chart_id
     if not pts or len(pts) < 2:
         return '<p class="muted">（無走勢資料）</p>'
     _chart_id += 1
-    W, H, L, R, T, B = 640, height, 8, 64, 10, 22
+    W, H, L, R, T, B = width, height, 4, (52 if width >= 400 else 50), 10, 20
     vals = [v for _, v in pts] + ([base] if base else [])
     lo, hi = min(vals), max(vals)
     if hi == lo:
@@ -466,10 +466,16 @@ def section_trump(d):
             h.append('<article class="post">')
             h.append(f'<div class="meta">{p["time"].strftime("%m/%d %H:%M")}'
                      f'{" ・ <a href=\"" + e(p["link"]) + "\" target=\"_blank\" rel=\"noopener\">原文</a>" if p["link"] else ""}</div>')
-            if p.get("zh"):
-                h.append(f'<p class="zh">{e(p["zh"])}</p>')
-            h.append(f'<details{" open" if not p.get("zh") else ""}><summary>英文原文</summary>'
-                     f'<p class="en">{e(text)}</p></details>')
+            zh = p.get("zh") or ""
+            if len(zh) > 110:  # 長文先顯示開頭，點開看全文，手機才不會太長
+                h.append(f'<details class="long"><summary><span class="zh">{e(zh[:100])}…</span>'
+                         f'<span class="more">展開全文</span></summary><p class="zh">{e(zh)}</p>'
+                         f'<p class="en">{e(text)}</p></details>')
+            elif zh:
+                h.append(f'<p class="zh">{e(zh)}</p><details><summary>英文原文</summary>'
+                         f'<p class="en">{e(text)}</p></details>')
+            else:
+                h.append(f'<p class="en">{e(text)}</p>')
             h.append("</article>")
     h.append('<p class="src">來源：trumpstruth.org（Truth Social 發文存檔）</p></section>')
     return "".join(h)
@@ -550,7 +556,7 @@ def section_taifex(tx, intra, w):
         for r in w["rows"]:
             h.append(f'<div class="card"><div class="name">{e(r["name"])} <span class="muted">{e(r["symbol"][:4])}</span></div>'
                      f'<div class="px">{r["price"]:,.1f}</div><div>{chg_html(r["chg"], r["pct"])}</div>'
-                     f'{svg_line(r["series"], time_fmt="%m/%d", fmt="{:,.0f}", height=110)}</div>')
+                     f'{svg_line(r["series"], time_fmt="%m/%d", fmt="{:,.0f}", height=130, width=240)}</div>')
         h.append("</div>")
         a = w.get("adr")
         if a:
@@ -578,7 +584,7 @@ def section_us(d):
             intraday = len(r["series"]) > 30
             h.append(f'<div class="card"><div class="name">{e(r["name"])}</div>'
                      f'<div class="px">{r["price"]:,.2f}</div><div>{chg_html(r["chg"], r["pct"])}</div>'
-                     f'{svg_line(r["series"], r["prev"] if intraday else None, fmt=fmt, time_fmt="%H:%M" if intraday else "%m/%d", height=110)}'
+                     f'{svg_line(r["series"], r["prev"] if intraday else None, fmt=fmt, time_fmt="%H:%M" if intraday else "%m/%d", height=130, width=240)}'
                      f'</div>')
         h.append("</div>")
         h.append('<p class="muted">走勢為最近一個交易日（台灣時間），虛線＝前一日收盤。</p>')
@@ -605,14 +611,14 @@ a{color:var(--accent)}.muted,.meta,.src{color:var(--muted);font-size:.85rem}.src
 .warn{background:#fff4e5;color:#8a4b00;padding:8px 10px;border-radius:8px}
 @media (prefers-color-scheme:dark){.warn{background:#3a2a10;color:#ffcf8a}}
 .post{border-left:3px solid var(--line);padding:4px 0 4px 10px;margin:10px 0}.post p{margin:4px 0;white-space:pre-wrap}.en{color:var(--muted);font-size:.9rem}
-details summary{cursor:pointer;color:var(--muted);font-size:.85rem}
+details summary{cursor:pointer;color:var(--muted);font-size:.85rem}details.long summary{list-style:none;color:var(--ink);font-size:1rem}details.long summary::-webkit-details-marker{display:none}details.long[open] summary{display:none}.more{color:var(--accent);font-size:.85rem;margin-left:6px}.en{white-space:pre-wrap}
 ul.news{padding-left:18px;margin:4px 0}ul.news li{margin:6px 0}ul.news a{color:var(--ink);text-decoration:none}ul.news a:hover{text-decoration:underline}
 .hero .big{font-size:2.2rem;font-weight:700;line-height:1.2}.hero .label{color:var(--muted)}
-.grid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
-.card{border:1px solid var(--line);border-radius:10px;padding:8px 10px}.card .name{font-weight:600}.card .px{font-size:1.3rem;font-weight:700}
+.grid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.card{border:1px solid var(--line);border-radius:10px;padding:8px 10px}.card .name{font-weight:600}.card .px{font-size:1.25rem;font-weight:700}.card{font-size:.9rem}
 svg.chart{width:100%;height:auto;display:block;margin-top:4px;touch-action:pan-y}
 svg .grid{stroke:var(--line);stroke-width:1}svg .base{stroke:var(--muted);stroke-dasharray:4 4;stroke-width:1}
-svg .ax{fill:var(--muted);font-size:11px}svg .hover{display:none}svg .cross{stroke:var(--muted);stroke-width:1}svg .dot{fill:var(--ink);stroke:var(--card);stroke-width:2}
+svg .ax{fill:var(--muted);font-size:12px}svg .hover{display:none}svg .cross{stroke:var(--muted);stroke-width:1}svg .dot{fill:var(--ink);stroke:var(--card);stroke-width:2}
 #tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--card);padding:3px 8px;border-radius:6px;font-size:.8rem;display:none;z-index:9}
 table{border-collapse:collapse;width:100%}td,th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--muted);font-weight:500;font-size:.85rem}
 footer{color:var(--muted);font-size:.8rem;text-align:center;padding:16px}
