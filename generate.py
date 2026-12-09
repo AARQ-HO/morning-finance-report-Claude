@@ -621,10 +621,19 @@ svg .grid{stroke:var(--line);stroke-width:1}svg .base{stroke:var(--muted);stroke
 svg .ax{fill:var(--muted);font-size:12px}svg .hover{display:none}svg .cross{stroke:var(--muted);stroke-width:1}svg .dot{fill:var(--ink);stroke:var(--card);stroke-width:2}
 #tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--card);padding:3px 8px;border-radius:6px;font-size:.8rem;display:none;z-index:9}
 table{border-collapse:collapse;width:100%}td,th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--muted);font-weight:500;font-size:.85rem}
+#summary{border:2px solid var(--accent)}.headline{font-size:1.05rem;font-weight:600;margin:4px 0}#summary ul{padding-left:18px;margin:4px 0}#summary li{margin:4px 0}
 footer{color:var(--muted);font-size:.8rem;text-align:center;padding:16px}
 """
 
 JS = """
+(async()=>{const sec=document.getElementById('summary');
+ try{const r=await fetch(sec.dataset.src+'?t='+Date.now());if(!r.ok)return;const d=await r.json();
+  document.getElementById('sum-time').textContent=d.generated_at?'（'+d.generated_at+' 整理）':'';
+  document.getElementById('sum-head').textContent=d.headline||'';
+  const body=document.getElementById('sum-body');
+  (d.sections||[]).forEach(s=>{const h=document.createElement('h3');h.textContent=s.title;body.appendChild(h);
+   const ul=document.createElement('ul');(s.points||[]).forEach(t=>{const li=document.createElement('li');li.textContent=t;ul.appendChild(li)});body.appendChild(ul)});
+  sec.hidden=false;}catch(e){}})();
 const tip=document.getElementById('tip');
 document.querySelectorAll('rect.hit').forEach(r=>{
  const pts=JSON.parse(r.dataset.pts),lo=+r.dataset.lo,hi=+r.dataset.hi,[L,R,T,B,W,H]=r.dataset.geo.split(',').map(Number);
@@ -652,10 +661,47 @@ def build_html(sections: str, archive_links: list[str]) -> str:
 <body><main>
 <header><h1>早晨財經報告</h1>
 <div class="muted">{NOW:%Y 年 %m 月 %d 日}（週{wd}）・ 產生時間 {NOW:%H:%M}（台北）</div>
-<nav><a href="#trump">川普</a><a href="#news">新聞</a><a href="#tx">夜盤・權值股</a><a href="#us">美股</a></nav></header>
+<nav><a href="#summary">今日重點</a><a href="#trump">川普</a><a href="#news">新聞</a><a href="#tx">夜盤・權值股</a><a href="#us">美股</a></nav></header>
+<section id="summary" data-src="summary/{NOW:%Y-%m-%d}.json" hidden><h2>今日重點 <span class="muted" id="sum-time"></span></h2>
+<p id="sum-head" class="headline"></p><div id="sum-body"></div>
+<p class="src">由 Claude 依下方資料整理，僅供參考，不構成投資建議。</p></section>
 {sections}
 <footer>自動產生，資料僅供參考，不構成投資建議。<br>過去報告：{arch or "（尚無）"}</footer>
 </main><div id="tip"></div><script>{JS}</script></body></html>"""
+
+
+def _slim(x):
+    """轉成給 Claude 讀的精簡 JSON：走勢只留起點、高低與最後一點。"""
+    if isinstance(x, dict):
+        out = {}
+        for k, v in x.items():
+            if k == "series" and isinstance(v, list) and v:
+                vals = [p[1] for p in v]
+                out["trend"] = {"first": [str(v[0][0]), vals[0]], "last": [str(v[-1][0]), vals[-1]],
+                                "high": max(vals), "low": min(vals), "points": len(v)}
+            elif k == "hist" and isinstance(v, list):
+                out[k] = [[str(t)[:10], c] for t, c in v]
+            else:
+                out[k] = _slim(v)
+        return out
+    if isinstance(x, list):
+        return [_slim(i) for i in x]
+    if isinstance(x, datetime):
+        return x.strftime("%Y-%m-%d %H:%M")
+    if isinstance(x, float):
+        return round(x, 2)
+    return x
+
+
+def export_data(today, trump, news, tx, intra, weights, us):
+    data = {"date": today, "generated_at": NOW.strftime("%Y-%m-%d %H:%M"), "timezone": "Asia/Taipei",
+            "trump": trump, "tw_news": news, "taifex": tx, "tx_intraday": intra,
+            "tw_weights": weights, "us": us, "log": log}
+    d = DOCS / "data"
+    d.mkdir(parents=True, exist_ok=True)
+    txt = json.dumps(_slim(data), ensure_ascii=False, indent=1)
+    (d / "latest.json").write_text(txt, encoding="utf-8")
+    (d / f"{today}.json").write_text(txt, encoding="utf-8")
 
 
 def main():
@@ -675,8 +721,11 @@ def main():
     links = sorted({p.stem for p in arch_dir.glob("*.html")} | {today}, reverse=True)
     page = build_html(sections, links)
     (DOCS / "index.html").write_text(page, encoding="utf-8")
-    (arch_dir / f"{today}.html").write_text(page.replace('href="archive/', 'href="'), encoding="utf-8")
+    (arch_dir / f"{today}.html").write_text(
+        page.replace('href="archive/', 'href="').replace('data-src="summary/', 'data-src="../summary/'),
+        encoding="utf-8")
     (DOCS / ".nojekyll").write_text("")
+    export_data(today, trump, news, tx, intra, weights, us)
 
     print("\n".join(log) if log else "所有來源都成功")
     ok = sum("error" not in d for d in (trump, news, tx, weights, us))
