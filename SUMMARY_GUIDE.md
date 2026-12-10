@@ -2,8 +2,7 @@
 
 ## 流程
 1. `git pull`，讀 `docs/data/latest.json`。確認裡面的 `date` 是今天（台北時間）。
-   - 如果還不是今天（GitHub 排程偶爾會晚），每 2 分鐘 `git pull` 一次，最多等 20 分鐘。
-   - 等到還是沒有，就用 GitHub API 觸發 `daily.yml` 的 workflow_dispatch，再等 5 分鐘。仍然沒有就放棄，不要寫重點。
+   - 如果不是今天：**立刻**用 GitHub API 觸發 `daily.yml` 的 workflow_dispatch（`gh api -X POST repos/AARQ-HO/morning-finance-report-Claude/actions/workflows/daily.yml/dispatches -f ref=main`），然後每 1 分鐘 `git pull` 一次，最多等 10 分鐘。仍然沒有就放棄，不要寫重點，回報卡在哪裡。
 2. 如果 `docs/summary/<date>.json` 已經存在：沒有 `optimism` 欄位，或 data.json 的 `generated_at` 比它新，就整份重寫；否則不用動。
 3. 依下面的格式寫 `docs/summary/<date>.json`（`<date>` = data.json 的 `date`）。
 4. commit（訊息：`今日重點 <date>`）並 push 到 main。網頁會自動在最上方顯示。
