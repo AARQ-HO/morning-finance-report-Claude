@@ -1,0 +1,908 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10 08:04",
+ "timezone": "Asia/Taipei",
+ "optimism": {
+  "market": {
+   "score": 95,
+   "label": "很樂觀",
+   "components": [
+    {
+     "name": "台指期夜盤",
+     "pct": 2.77,
+     "points": 27.7
+    },
+    {
+     "name": "那斯達克",
+     "pct": 0.18,
+     "points": 0.7
+    },
+    {
+     "name": "費城半導體",
+     "pct": 3.34,
+     "points": 13.4
+    },
+    {
+     "name": "台積電 ADR",
+     "pct": 1.12,
+     "points": 4.5
+    }
+   ]
+  },
+  "sector_data": {
+   "sectors": [
+    {
+     "name": "半導體",
+     "score": 74,
+     "label": "偏樂觀",
+     "avg_pct": 2.98,
+     "drivers": [
+      {
+       "symbol": "^SOX",
+       "name": "費城半導體",
+       "pct": 3.29
+      },
+      {
+       "symbol": "TSM",
+       "name": "台積電 ADR",
+       "pct": 1.12
+      },
+      {
+       "symbol": "AMD",
+       "name": "超微",
+       "pct": 4.51
+      }
+     ]
+    },
+    {
+     "name": "AI 伺服器",
+     "score": 84,
+     "label": "很樂觀",
+     "avg_pct": 4.21,
+     "drivers": [
+      {
+       "symbol": "NVDA",
+       "name": "輝達",
+       "pct": 2.28
+      },
+      {
+       "symbol": "SMCI",
+       "name": "美超微",
+       "pct": 6.85
+      },
+      {
+       "symbol": "DELL",
+       "name": "戴爾",
+       "pct": 3.51
+      }
+     ]
+    },
+    {
+     "name": "記憶體",
+     "score": 95,
+     "label": "很樂觀",
+     "avg_pct": 8.34,
+     "drivers": [
+      {
+       "symbol": "MU",
+       "name": "美光",
+       "pct": 11.11
+      },
+      {
+       "symbol": "WDC",
+       "name": "威騰",
+       "pct": 5.56
+      }
+     ]
+    },
+    {
+     "name": "蘋果供應鏈",
+     "score": 46,
+     "label": "中性",
+     "avg_pct": -0.5,
+     "drivers": [
+      {
+       "symbol": "AAPL",
+       "name": "蘋果",
+       "pct": -0.5
+      }
+     ]
+    },
+    {
+     "name": "電動車",
+     "score": 16,
+     "label": "很悲觀",
+     "avg_pct": -4.3,
+     "drivers": [
+      {
+       "symbol": "TSLA",
+       "name": "特斯拉",
+       "pct": -4.3
+      }
+     ]
+    },
+    {
+     "name": "航運",
+     "score": 55,
+     "label": "中性",
+     "avg_pct": 0.6,
+     "drivers": [
+      {
+       "symbol": "ZIM",
+       "name": "以星航運",
+       "pct": 0.49
+      },
+      {
+       "symbol": "MATX",
+       "name": "美森",
+       "pct": 0.71
+      }
+     ]
+    },
+    {
+     "name": "金融",
+     "score": 48,
+     "label": "中性",
+     "avg_pct": -0.3,
+     "drivers": [
+      {
+       "symbol": "XLF",
+       "name": "美國金融股 ETF",
+       "pct": -0.3
+      }
+     ]
+    },
+    {
+     "name": "塑化・油價",
+     "score": 51,
+     "label": "中性",
+     "avg_pct": 0.14,
+     "drivers": [
+      {
+       "symbol": "CL=F",
+       "name": "西德州原油",
+       "pct": 0.02
+      },
+      {
+       "symbol": "XLE",
+       "name": "美國能源股 ETF",
+       "pct": 0.26
+      }
+     ]
+    },
+    {
+     "name": "鋼鐵・原物料",
+     "score": 66,
+     "label": "偏樂觀",
+     "avg_pct": 1.99,
+     "drivers": [
+      {
+       "symbol": "SLX",
+       "name": "鋼鐵 ETF",
+       "pct": 0.74
+      },
+      {
+       "symbol": "HG=F",
+       "name": "銅期貨",
+       "pct": 3.24
+      }
+     ]
+    }
+   ]
+  },
+  "note": "0～100，50 中性；大盤＝台指期夜盤×10＋費半×4＋那指×4＋台積電ADR×4（各為漲跌%）；類股＝相關美股/商品平均漲跌%×8，上下限 5～95"
+ },
+ "trump": {
+  "posts": [
+   {
+    "time": "2026-12-10 07:58",
+    "text": "We’re in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit. But we can’t do that because Iran can never have a Nuclear Weapon, and they won’t! President DJT",
+    "link": "https://www.trumpstruth.org/statuses/43920",
+    "zh": "我們正在贏得與伊朗的戰爭，民主黨人要求我們撤軍並退出。但我們不能這樣做，因為伊朗永遠不可能擁有核武器，他們也不會！總裁DJT"
+   },
+   {
+    "time": "2026-12-10 05:21",
+    "text": "The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America. Rather than raising Rates, they should lower them, with all of that tremendous amount of monetary differential being used to pay down debt — Our Interest Costs would be lowered, and our Economy would soar. The amount of this differential is massive. Instead, the Fed says, “The Economy is really strong, let’s kill it.” They’ve got the Inflation “yips,” and don’t realize that SUCCESS does not cause Inflation, STUPIDITY does. LET OUR COUNTRY GROW LIKE NEVER BEFORE! We should pay the lowest Interest Rate in the World, because we keep most of these countries solvent, and even bring them to an elite status. With one swipe of my pen, ending their dependency on us, they would be elite no longer. LOWER INTEREST RATES! President DONALD J. TRUMP",
+    "link": "https://www.trumpstruth.org/statuses/43919",
+    "zh": "聯準會正在盡一切可能扼殺美國歷史上潛在的最偉大經濟體。他們不應該提高利率，而應該降低利率，將所有巨大的貨幣差額用於償還債務——我們的利息成本將會降低，我們的經濟將會飆升。這種差異的數量是巨大的。相反，美聯儲表示：“經濟真的很強勁，我們就消滅它吧。”他們對通貨膨脹感到“哎呀”，卻沒有意識到成功不會導致通貨膨脹，愚蠢才會導致通貨膨脹。讓我們的國家實現前所未有的發展！我們應該支付世界上最低的利率，因為我們讓這些國家中的大多數都有償付能力，甚至使它們達到精英地位。我大筆一揮，結束了他們對我們的依賴，他們就不再是菁英了。降低利率！唐納德·J·特朗普總統"
+   },
+   {
+    "time": "2026-12-10 01:40",
+    "text": "“99% APPROVAL RATING IN THE REPUBLICAN PARTY!” Thank you. President DONALD J. TRUMP",
+    "link": "https://www.trumpstruth.org/statuses/43918",
+    "zh": "「共和黨的支持率高達 99%！」謝謝。唐納德·J·特朗普總統"
+   },
+   {
+    "time": "2026-12-09 21:47",
+    "text": "It is my Great Honor to endorse America First Patriot, Gabe Firment, who is running to represent the wonderful people of Louisiana's 5th Congressional District!\nA Highly Respected State Representative, Small Business Owner, and Civic Leader, prior to running for Congress, Gabe has dedicated his life to serving his Community. As your next Congressman, Gabe will fight tirelessly to Grow our Economy, Champion our Farmers and American Agriculture, Cut Taxes and Regulations, Unleash American Energy DOMINANCE, Promote MADE IN THE U.S.A., Keep our Border SECURE, Stop Migrant Crime, Strengthen our Military/Veterans, Advance Election Integrity, and Defend our always under siege Second Amendment.\nGabe’s opponent, Pat Moore, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, the Transgender Mutilization of your Children, and wants to take away your guns. Pat Moore is Reckless, Radical, and Dangerous!\nGabe Firment has my Complete and Total Endorsement to be the next Representative from Louisiana's 5th Congressional District. THIS SATURDAY, DECEMBER 12th, GET OUT AND VOTE FOR GABE FIRMENT — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP",
+    "link": "https://www.trumpstruth.org/statuses/43917",
+    "zh": "我非常榮幸地支持美國第一愛國者加布·菲爾門特（Gabe Firment），他正在競選代表路易斯安那州第五國會選區的優秀人民！\n作為一位備受尊敬的州代表、小企業主和公民領袖，在競選國會議員之前，加布一生致力於為社區服務。作為下一任國會議員，加布將不懈地努力發展我們的經濟，捍衛我們的農民和美國農業，削減稅收和法規，釋放美國能源主導地位，促進美國製造，保持我們的邊境安全，制止移民犯罪，加強我們的軍隊/退伍軍人，推進選舉誠信，並捍衛我們始終受到圍困的第二修正案。\n加布的對手帕特·摩爾是一位激進的左翼民主黨人，反對小費不徵稅、加班不徵稅和社會安全不徵稅。她想要大幅增稅、開放邊界、男性參與女子運動、對你的孩子進行變性殘害，並且想要拿走你的槍。派特·摩爾魯莽、激進、危險！\n我完全同意加布·菲爾門特 (Gabe Firment) 擔任路易斯安那州第五國會選區的下一任代表。 12 月 12 日這個星期六，出去投票給 GABE FIRMENT——他永遠不會讓你失望！唐納德·J·特朗普總統"
+   },
+   {
+    "time": "2026-12-09 21:45",
+    "text": "It is my Great Honor to endorse MAGA Warrior, Blake Miguez, who is running to represent the tremendous people of Louisiana's 6th Congressional District!\nA Seventh Generation Louisianian, and very popular State Senator, Blake has dedicated his life to serving his Community. As your next Congressman, Blake will work tirelessly to Champion our Amazing Farmers and Ranchers, Grow our Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Unleash American Energy DOMINANCE, Keep our Border SECURE, Stop Migrant Crime, Ensure LAW AND ORDER, Support our Brave Military, Veterans, and Law Enforcement, Safeguard our Elections, and Protect our always under siege Second Amendment.\nBlake’s opponent, Chauna Banks, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, the Transgender Mutilization of your Children, and wants to take away your Guns. Chauna Banks is Reckless, Radical, and Dangerous!\nBlake Miguez has my Complete and Total Endorsement to be the next Representative from Louisiana's 6th Congressional District. THIS SATURDAY, DECEMBER 12th, GET OUT AND VOTE FOR BLAKE MIGUEZ — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP\nhttps://swampthevoteusa.com/louisiana-06/",
+    "link": "https://www.trumpstruth.org/statuses/43916",
+    "zh": "我非常榮幸地支持 MAGA 戰士布萊克·米格斯 (Blake Miguez)，他正在競選代表路易斯安那州第六國會選區的廣大人民！\n布萊克是第七代路易斯安那人，也是非常受歡迎的州參議員，他一生致力於為社區服務。作為下一任國會議員，布萊克將不懈努力，支持我們了不起的農民和牧場主，發展我們的經濟，削減稅收和法規，促進美國製造，釋放美國能源主導地位，保持我們的邊境安全，制止移民犯罪，確保法律和秩序，支持我們勇敢的軍隊、退伍​​軍人和執法部門，保障我們的選舉，並保護我們始終處於圍困狀態的第二修正案。\n布萊克的對手喬納·班克斯是一位激進的左翼民主黨人，反對小費不徵稅、加班不徵稅和社會保障不徵稅。她想要大幅增稅、開放邊界、男性參與女性運動、對你的孩子進行變性殘害，並想要拿走你的槍。喬納·班克斯魯莽、激進、危險！\n我完全支持布萊克·米格斯成為路易斯安那州第六國會選區的下一任代表。這個星期六，12 月 12 日，出去投票給布萊克·米格斯——他永遠不會讓你失望！唐納德·J·特朗普總統\nhttps://swampthevoteusa.com/louisiana-06/"
+   },
+   {
+    "time": "2026-12-09 08:48",
+    "text": "Steven Cheung, a man who has contributed so much Talent and Good to the Trump Administration, will be leaving Public Service at the end of the month in order to pursue what will be, without question, a very successful career in the Private Sector. Steven is highly talented, and will be greatly missed but, will always be nearby when the Trump Administration asks for advice on subjects big and small. Steven Cheung is, quite simply, outstanding! President DONALD J. TRUMP\nView image",
+    "link": "https://www.trumpstruth.org/statuses/43915",
+    "zh": "張史蒂文·張（Steven Cheung）為川普政府貢獻瞭如此多的才華和善意，他將於本月底離開公共服務部門，毫無疑問，他將在私營部門追求非常成功的職業生涯。史蒂文非常有才華，人們會非常懷念他，但當川普政府就大大小小的問題尋求建議時，他總是會在附近。很簡單，張棣文太出色了！唐納德·J·特朗普總統\n看圖片"
+   },
+   {
+    "time": "2026-12-09 08:47",
+    "text": "Matt Brasseaux, my White House Political Director, is one of the brightest political minds in the Country, and has done a tremendous job serving in my Administration. Matt was great for me in the 2024 Presidential Race when we won in record numbers, obtaining seven out of seven Swing States, 86% of American Counties, 2700 to 525, the first Republican in decades to win the Popular Vote, by a lot, the Electoral College, 312 to 226, and every County in America shifting to the right, the first time that has ever happened. Matt brought tremendous talent, loyalty, and dedication to the fight to, MAKE AMERICA GREAT AGAIN! He has worked tirelessly to advance our America First agenda, strengthen our Republican Party, and help deliver the historic results that the American People voted for. Matt is a true Political WARRIOR who never wavered, always delivered, and has represented our Administration with tremendous distinction. Matt: Thank you for your outstanding service to our Country! President DONALD J. TRUMP",
+    "link": "https://www.trumpstruth.org/statuses/43914",
+    "zh": "我的白宮政治主任馬特·布拉索 (Matt Brasseaux) 是美國最聰明的政治頭腦之一，在我的政府中做出了巨大的貢獻。馬特在 2024 年總統競選中對我來說非常重要，當時我們以創紀錄的數字獲勝，贏得了七個搖擺州中的七個，獲得了美國 86% 的縣（2700 比 525），是幾十年來第一個贏得普普的共和黨人，以很大優勢贏得了選舉團，以 312 比每個縣都向右移動，並且贏得普西縣有史以來第一次。馬特為「讓美國再次偉大」的鬥爭帶來了巨大的才華、忠誠和奉獻精神！他孜孜不倦地努力推進我們的「美國優先」議程，加強我們的共和黨，並幫助實現美國人民投票支持的歷史性成果。馬特是一位真正的政治戰士，他從不動搖，總是言出必行，並以巨大的傑出表現代表了我們的政府。馬特：感謝您為我們國家所做的傑出服務！唐納德·J·特朗普總統"
+   },
+   {
+    "time": "2026-12-09 08:26",
+    "text": "To Members of the Federal Reserve Board:\nThese Numbers are not sustainable for the United States of America. We are the Country that grants and permits Success to all of those who pay a far lower Interest Rate than the U.S. It’s ridiculous, and very unfair! With the swipe of my pen, they would all be out of business. Their surpluses would disappear. The United States should pay the Lowest Interest Rate of any Country in the World, which used to be the case. Every time we announce good numbers, and create Wealth, that Wealth is immediately taken away with an increase in the Rate. It should be the opposite. When we do well, we become a better Credit, and the Rates should go down, not up. That alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt. Under present day Policy, our Success is immediately nullified. There is no Inflation and, even if there is, we shouldn’t stifle our Growth. GDP of 4.3% is good to many, but not to me. We should have a GDP of 20, and even 25%, and low Interest Rates will let us do that. We will be the Financial Wonder of the World, again, and that’s what we should be striving for. Every point of Interest costs 660 Billion Dollars, so 2, 3, or 4 points of Interest Rate cost is the difference between Liquidity and Disaster — and Disaster should not be an option. Thank you for your attention to this matter! President DONALD J. TRUMP\nView image",
+    "link": "https://www.trumpstruth.org/statuses/43913",
+    "zh": "致聯準會理事會成員：\n這些數字對於美利堅合眾國來說是不可持續的。我們是一個向所有支付比美國低得多的利率的人授予和允許成功的國家，這太荒謬了，而且非常不公平！我大筆一揮，他們都倒閉了。他們的盈餘將會消失。美國應該支付世界上任何國家中最低的利率，過去就是這樣。每當我們宣布好的數字並創造財富時，這些財富就會立即隨著利率的增加而消失。應該是相反的。當我們做得好時，我們就會成為更好的信用，利率應該會下降，而不是上升。僅此一項就可以讓我們獲得大量盈餘，用於快速償還我們 40 兆美元的債務。根據現行政策，我們的成功立即失效。不存在通貨膨脹，即使存在，我們也不應該抑制我們的成長。 4.3%的GDP對很多人來說是好事，但對我來說卻不是。我們的 GDP 應該達到 20%，甚至 25%，而低利率可以讓我們做到這一點。我們將再次成為世界金融奇蹟，這就是我們應該努力的目標。每個利息點的成本為 6,600 億美元，因此 2、3 或 4 個點的利率成本就是流動性和災難之間的差異，而災難不應該是一種選擇。感謝您對此事的關注！唐納德·J·特朗普總統\n看圖片"
+   }
+  ],
+  "total": 8
+ },
+ "tw_news": {
+  "groups": {
+   "台股": [
+    {
+     "title": "營收速報 - 2026年12月10日台股大型公司11月營收一覽（新增108家） - 鉅亨網",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Tc1FrbFg4OXc1cWhoVGUtek8zV29uck92NWd0OVh6VUxWUWtZNWtSb2lRVXFsd3gyNUlkUzgxdjBfWXRXbU9WMWFwMGZ6YzA?oc=5",
+     "time": "2026-12-10 07:55",
+     "source": "鉅亨網"
+    },
+    {
+     "title": "台股要狂漲了！輝達財報壓線上繳 台指期夜盤漲1071點 - 自由時報",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0RUhacnB1ZTBoZEl3ZkVEWERidnR4QUJGaUhfSWxENXdYN3hVcUdqWlZVXzA4T3VaZkFWbWhfVExBRjBnV0YtdlU0ZTJjdXlWSHBwMW04SGo?oc=5",
+     "time": "2026-12-10 07:54",
+     "source": "自由時報"
+    },
+    {
+     "title": "博通上修全年AI營收展望至1,250億美元",
+     "link": "https://news.cnyes.com/news/id/6687602",
+     "time": "2026-12-10 07:30",
+     "source": "鉅亨網・國際股"
+    },
+    {
+     "title": "台積電今天除息「每股配7元」 影響台股55.53點 - Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQdFFJZlRFZXVVbE0ybW9WcmdnYzZWNjJPZ091UG1DdGRaODhhTHZpeEc4RW1hUlB1Q2ozd2JhYTJsbUZSLWhXYzdQMVVLS3BxNVhLQmN5T24zanFqbkRhZWdSc2ZKSnFYTTVqcVdCUGV6a3NBcm9QQjQ0MUUwNkdzc19RX2NZSklha056dTNXdnVGUGRBQU9lS0lmYm1SV2tFWXdrLWFlTmpHV29UNG9IVFJTQTBSODNYS0FmQ1ExSElXUkZpMjJ4RzJoaUVNQ2M4LXRnQThXYWU5cGJ0MVlkSVR2dVduNVUzUWNIZG9QTHJUdXlyV1ZIR28weGhFMl92aGdFVlBVdTFtVWNoam5qUHhmNjd4NTgzNUdYTTFR?oc=5",
+     "time": "2026-12-10 07:26",
+     "source": "Yahoo新聞"
+    },
+    {
+     "title": "台積電今有1動作！影響台股55.53點 - 東森新聞",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1yS0QzeTJ1c2dwOENiUV9PRlctd3JxckJZY3BRSFlQQUdrRzhDcTQzd0gzUnNzRU5tXzRjYVFYejRiM0hxT2d2ZzF4cWRPMUh2aTFETS0xUQ?oc=5",
+     "time": "2026-12-10 07:26",
+     "source": "東森新聞"
+    },
+    {
+     "title": "AI科技股回檔是危機還是轉機？低基期股浮現機會 10檔台股值得關注 - Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMinwNBVV95cUxPcUFWd0tYNXVwZGVBM3ZNMFMxWEl0TDVhTHNYLUN6RmJxVlBVQmlhUGRYVWRkanhTRkNHNHNKeVM5YjVqODNCU2FHajlUaGZWZkNHX2E1Um83NjZ4N0lVdEc5LUJLOVdZX3JlcmYxRWwtY3RyTExuWEdlQjBvZkdVWTJrWm9GWjlfWHNGX0xYZUhSRGpxZWpxWEFmbk1PUkhlbVdESG1Ic2c5T2ZQWEZvVkNDeDZnWGhPbThVaHFyaWxESU8zSG1VcFlQX0tfUS00d1lJazZLdk44TXhaMGNHTGJ1aEtGUF9pb28xdXBOOUtibFVYLVNib3d6X010d3RQMVViTV9kdUdSSGdCbDNlNWNBaklFUXBVRTB2UEoxa2Y0YnhhZHNRN3RYUjVZbHQtRFdjSHZ6ZHNRc3FHWGdqR2hySzU4RTlaRVV1aDV4M0Z0TnZCU0hwM0ZPV24xN1ByNGtGMmxVOXhJSENCQnJkYmc1WG9wdXh4T2dXeG9OQ2pVNXVwS3JJQXlVdEloMTNXTTVwbTFTQl9Fb2VoY2pj?oc=5",
+     "time": "2026-12-10 07:12",
+     "source": "Yahoo新聞"
+    },
+    {
+     "title": "快新聞／台股今開盤穩了？台指期夜盤狂飆1071點 台積電期貨漲41點 - 民視財經網",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aMGRSZlFVUXdZUUVvUVFBTHB1bU10Zi1LRTdzUzByMmZFZVFzMGxiaGtQOWoxZGVLbTdJSUNQdWdQMVdyNE9KNDFxeFpZQXpfSk4zNEd0ZTg3M3RBM19mMFgybUVUQQ?oc=5",
+     "time": "2026-12-10 07:03",
+     "source": "民視財經網"
+    },
+    {
+     "title": "台股夜盤暴力大漲800點！專家：大反彈領頭羊是它 - Yahoo股市",
+     "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNRy1MWlpaM1VtRVBfUjY4bEY0N1ZPYTl1TDZGd25nRV8yejc4dnZPUTdQSUpzT1NjTkhQWExycVU1RUhOSi1qUXZFSDdHVW5DRVc5WFA2cjY5a2dsWVdaczFSdjViS1BlZlBNNXVlNENpaGM0MzNva3RqaUpQSTdHUVdTcmlzc3ZSS01PcnplUDQzY19OMGVEWUM2V1VZUm5VMGEtcFRxQjctS1ZMZ05EQVhMWFlNRXJxM0RtOEhIeFZ1SXdXdzdpNXF0RzlCQkNReF81ZC1OOWVJMU5NY1NyTDctYzRvd0FYMkRJcWljOU1kSFZGN05YSk5ubFVRVmpvYVE0eUg4dk1CTkdUbTdDUHk2UFpEWlFSZmtzQ0F6NGVlUzZhM2VZNXhFZDFFYWViay1LbndQNEo4XzZDY0NhQUZNSUlndw?oc=5",
+     "time": "2026-12-10 06:22",
+     "source": "Yahoo股市"
+    },
+    {
+     "title": "台股等4檔今處置！它6天狂漲近45%列2分撮合 抓去關到16日 - Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNUkFWRDJqZ2JpUWVJTUEyaTQ1SXVPRDYyZFgzMERiazhSdWh0LW45R2FOWllfUmJ3bnhQNE4tcWduQTY1S1dkWnFVM1lkQm1sTWVta1RNbGtYLUw4SzlJa1NuS0g1NmkzbE5jNG1LT3VNeHE2WFVQUE9GVGFxM0hvOElvWXRPdkNKN2pySkdHMUltaUl2TWVSWHBTWGV4WWRydmtnU2lZVDRsVktMTjNYbmtqdHZFeGVkLVlrTWhvRTc3cmR2R3d6N2N4YUZNaVRvZExOU2dEYmQ2NEtoQlk5SFp0OTZnS1AtOXBBeEFnaExtQlJfWUxDSkRFLUs2Nlg3SVM5MmV2S2FxdUpMNlQ3M0w3ZmctS1FUR25aMU55SldkU1RTYkg2bWg4Zi1yVDZPZ2JkQ2lIOS04MTdZbVU3RGpRWVFkRkNBR2JzQnIwcGY3SHdCOFctSnlURnU?oc=5",
+     "time": "2026-12-10 05:50",
+     "source": "Yahoo新聞"
+    },
+    {
+     "title": "台股劇烈震盪資金急尋避風港！台中水湳指標案逆勢去化逾5成 | 房市情報 | 商情 - 經濟日報",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHV1JXNE1WaUEyQmNGZ2k4SHpVS0RHcjNGeUtaZy10VDNXckpFdDVtSE90Z1p3X0traHNlNGtfYmhJM25lTW5VWjdSWjZvUndHQWdyeGJ3cTR2UQ?oc=5",
+     "time": "2026-12-10 05:49",
+     "source": "經濟日報"
+    },
+    {
+     "title": "Fed會議前市場觀望 台股欲振乏力下跌343點 - 自由財經",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yM2JjVXdpWXRqa24tOFFhdXY1NXlKa051VjFZR0ZEREpfakNzRzdKRkhROW5NQ3pMaUJuSVE4Z25NU0hIMU91d0V5eWhURHhRMHdERVZMUzRxQnfSAVtBVV95cUxNcjNiY1V3aVl0amtuLThRYXV2NTV5SmtOdVYxWUdGRERKX2pDc0c3SkZIUTluTUN6TGlCbklROGduTVNISDFPdXdFeXloVER4UTB3REVWTFM0cUJ3?oc=5",
+     "time": "2026-12-10 05:30",
+     "source": "自由財經"
+    },
+    {
+     "title": "〈台股盤前要聞〉台積電除息開盤預計蒸發逾55點、台達電11月營收719.59億元創同期高 - 鉅亨網",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56VjRxWldfMVNRbkFaYzJCMTRmSzRGZmthYi1jbXp3LU5hUVpKTDFleUhyOUZNT2p5MHJ5T1VVSTFWVnhSTWgwbWsxNDh5VGs?oc=5",
+     "time": "2026-12-10 05:11",
+     "source": "鉅亨網"
+    },
+    {
+     "title": "中信投信：明年台股聚焦四大方向，兼顧成長與防禦 - 新聞 - MoneyDJ",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT3BWZE96Y2sxTkVFQU5WNlZwR0VES0NSSmR0WEZhX2tmaFhRNUdsTi1zWF9lUHlGWGFjZGtzcTNoZ05qTHBybXlva2xabHczVkUwd0tYbkYzckVFcEd4WU80cXdMcGY4VVJsaEtrSExnUjMyUGIyTVg5VGFLa3FKRmRLTGdla3BYZk9JQ2ZfUURXUQ?oc=5",
+     "time": "2026-12-10 05:05",
+     "source": "MoneyDJ"
+    },
+    {
+     "title": "台股「超級星期四」來了 五變數牽動年底行情 - UDN",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CUDd3cG5DbF9vTnNHb0Q5bHZhU2xWRExPOHluT2hSa1d3RUpUN2hFcEFnVkY3Rmp2UXJqM2xScXpBc2YtM0IyUklpeUZhMi1o0gFWQVVfeXFMTk1jdGdTbFVJRVl4T0Mxa2k5ZHBtTkY2OEtrVm1zd1hzSlJzWkFjZFFkWlU1N3dFdWRlMTl1OUNLSC1ucmZMNVpQSXhUSWduNWhraThER0E?oc=5",
+     "time": "2026-12-10 04:19",
+     "source": "UDN"
+    },
+    {
+     "title": "經濟日報社論／台積在美擴廠 台灣更需產業戰略 - UDN",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lcmhMYjZzYXpCVF9ybi1zcllnRnRYaERfd3R4SHlMX1pBYWd1emxrRXV6TGNnbDZodDBmQzNic3dDR2R4ZTNfa0VyRHB5Um5P0gFWQVVfeXFMTVFCcGJ5YjZpNkxWb1haSmRCc3A2REVtd3JQWlF6bzhROVp0Uk50UGYyYzZtcVhmd19iR1JCZU5LLWtJcHktbk5iZlQzNzJ2V3k2UTNwS3c?oc=5",
+     "time": "2026-12-10 04:16",
+     "source": "UDN"
+    }
+   ],
+   "國際與總經": [
+    {
+     "title": "聯準會升息1碼點陣圖估2027年再升2碼",
+     "link": "https://news.cnyes.com/news/id/6687603",
+     "time": "2026-12-10 07:30",
+     "source": "鉅亨網・國際股"
+    },
+    {
+     "title": "【袁志峰專欄】美國加息0.25厘符合預期",
+     "link": "https://news.cnyes.com/news/id/6687368",
+     "time": "2026-12-10 07:30",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "中國車廠進逼澳洲皮卡市場！比亞迪Shark狂賣逾3.5萬輛 福特、豐田腹背受敵",
+     "link": "https://news.cnyes.com/news/id/6687579",
+     "time": "2026-12-10 07:30",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "連在美生產也禁！美眾院一致通過封殺中國車到2042年 參院倒數兩週定生死",
+     "link": "https://news.cnyes.com/news/id/6687562",
+     "time": "2026-12-10 07:00",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "日元套利交易大平倉？日本投資人年內狂賣4.4兆海外債 日銀升息恐掀美債風暴",
+     "link": "https://news.cnyes.com/news/id/6687563",
+     "time": "2026-12-10 06:50",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "川普怒轟Fed「扼殺經濟」！再喊降息：美國應享全球最低利率",
+     "link": "https://news.cnyes.com/news/id/6687550",
+     "time": "2026-12-10 06:40",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "〈貴金屬盤後〉Fed華許發言比點陣圖鴿派 金價上漲逾2% - 鉅亨網",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnWnJwME5YZkxyVFFvOWJyRkxKTWpIWE9fRnFCckFQb181emVlTXJrX2g2NURxbkV0MG5admZ0cF9oSjZSSWpmZkhoc3FMbms?oc=5",
+     "time": "2026-12-10 06:34",
+     "source": "鉅亨網"
+    },
+    {
+     "title": "美股收盤／聯準會升息1碼標普500收復跌幅",
+     "link": "https://news.cnyes.com/news/id/6687585",
+     "time": "2026-12-10 06:30",
+     "source": "鉅亨網・國際股"
+    },
+    {
+     "title": "Fed決策不是重頭戲？今晚CPI恐改寫明年升息路徑",
+     "link": "https://news.cnyes.com/news/id/6687485",
+     "time": "2026-12-10 06:20",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "輝達已補交延遲季報！盤後漲逾2% 黃仁勳基本年薪砍至1美元",
+     "link": "https://news.cnyes.com/news/id/6687560",
+     "time": "2026-12-10 06:09",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "〈美股盤後〉Fed鷹派升息！美股尾盤收復跌幅 費半漲逾3% 美光飆11% - 鉅亨網",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQUmlxQW44cDE2cW9QT0ZKaHBiR196LU1pd09sUFhEZVZ1WFFXNV9MeUZkQV9NQ1B2UnJKMkxwdEpUUi1LQ3I5aFdqRW9Sa0k?oc=5",
+     "time": "2026-12-10 05:47",
+     "source": "鉅亨網"
+    },
+    {
+     "title": "美石油庫存增緩解供應疑慮　國際油價持穩",
+     "link": "https://www.cna.com.tw/news/afe/202612100015.aspx",
+     "time": "2026-12-10 05:39",
+     "source": "中央社・財經"
+    }
+   ],
+   "其他財經": [
+    {
+     "title": "記憶體漲超90%逼谷歌優化！安卓18 Beta 1提前上線　老舊小記憶體機型續命",
+     "link": "https://news.cnyes.com/news/id/6686694",
+     "time": "2026-12-10 08:00",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "輝達證實新雲業者募資不順建置進度延後",
+     "link": "https://news.cnyes.com/news/id/6687615",
+     "time": "2026-12-10 08:00",
+     "source": "鉅亨網・國際股"
+    },
+    {
+     "title": "微軟警告：AI開始用人類看不懂的「神經語言」相互溝通",
+     "link": "https://news.cnyes.com/news/id/6685544",
+     "time": "2026-12-10 07:50",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "特斯拉、SpaceX合併暫停但仍有轉圜空間！兩家公司股價將如何反應？",
+     "link": "https://news.cnyes.com/news/id/6685403",
+     "time": "2026-12-10 07:40",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "微軟跌近4%創2月來最慘單日 分析師點出背後原因",
+     "link": "https://news.cnyes.com/news/id/6687547",
+     "time": "2026-12-10 07:20",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "比特幣買家恐成賣家？高盛：微策略持幣溢價近乎歸零、發股買幣已無增厚效應",
+     "link": "https://news.cnyes.com/news/id/6685465",
+     "time": "2026-12-10 07:10",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "愛山林與宏匯四度合作 聯手開發中油中崙加油站址1242坪基地都更案",
+     "link": "https://news.cnyes.com/news/id/6687593",
+     "time": "2026-12-10 07:08",
+     "source": "鉅亨網・台股"
+    },
+    {
+     "title": "輝達揭台灣出貨涉出口管制風險 單一客戶交易恐面臨「重大」罰款",
+     "link": "https://news.cnyes.com/news/id/6687589",
+     "time": "2026-12-10 07:04",
+     "source": "鉅亨網・頭條"
+    }
+   ]
+  },
+  "errors": []
+ },
+ "taifex": {
+  "night": {
+   "date": "2026/12/10",
+   "month": "202612",
+   "session": "盤後",
+   "open": 38669.0,
+   "high": 39702.0,
+   "low": 38527.0,
+   "close": 39695.0,
+   "chg": 1071.0,
+   "pct": "2.77%",
+   "volume": 48538.0,
+   "settle": null,
+   "trade_date": "2026/12/10"
+  },
+  "day": {
+   "date": "2026/12/09",
+   "month": "202612",
+   "session": "一般",
+   "open": 38880.0,
+   "high": 38981.0,
+   "low": 38281.0,
+   "close": 38633.0,
+   "chg": -410.0,
+   "pct": "-1.05%",
+   "volume": 62100.0,
+   "settle": 38624.0
+  },
+  "hist": [
+   [
+    "2026-11-20",
+    35875.0
+   ],
+   [
+    "2026-11-23",
+    36576.0
+   ],
+   [
+    "2026-11-24",
+    40324.0
+   ],
+   [
+    "2026-11-25",
+    38062.0
+   ],
+   [
+    "2026-11-26",
+    39455.0
+   ],
+   [
+    "2026-11-27",
+    39363.0
+   ],
+   [
+    "2026-11-30",
+    41282.0
+   ],
+   [
+    "2026-12-01",
+    41542.0
+   ],
+   [
+    "2026-12-02",
+    41159.0
+   ],
+   [
+    "2026-12-03",
+    41999.0
+   ],
+   [
+    "2026-12-04",
+    40690.0
+   ],
+   [
+    "2026-12-07",
+    38887.0
+   ],
+   [
+    "2026-12-08",
+    39069.0
+   ],
+   [
+    "2026-12-09",
+    38633.0
+   ]
+  ]
+ },
+ "tx_intraday": {
+  "trend": {
+   "first": [
+    "2026-12-09 15:01:00+08:00",
+    38633
+   ],
+   "last": [
+    "2026-12-10 05:00:00+08:00",
+    39695
+   ],
+   "high": 39695,
+   "low": 38537,
+   "points": 838
+  },
+  "prev": 38624
+ },
+ "tw_weights": {
+  "rows": [
+   {
+    "symbol": "2330.TW",
+    "name": "台積電",
+    "price": 2120.0,
+    "prev": 2130.0,
+    "chg": -10.0,
+    "pct": -0.47,
+    "date": "2026-12-09 09:00",
+    "trend": {
+     "first": [
+      "2026-11-09 09:00:00+08:00",
+      2235.0
+     ],
+     "last": [
+      "2026-12-09 09:00:00+08:00",
+      2120.0
+     ],
+     "high": 2395.0,
+     "low": 2000.0,
+     "points": 23
+    },
+    "currency": "TWD"
+   },
+   {
+    "symbol": "2317.TW",
+    "name": "鴻海",
+    "price": 215.5,
+    "prev": 217.0,
+    "chg": -1.5,
+    "pct": -0.69,
+    "date": "2026-12-09 09:00",
+    "trend": {
+     "first": [
+      "2026-11-09 09:00:00+08:00",
+      239.0
+     ],
+     "last": [
+      "2026-12-09 09:00:00+08:00",
+      215.5
+     ],
+     "high": 242.0,
+     "low": 206.0,
+     "points": 23
+    },
+    "currency": "TWD"
+   },
+   {
+    "symbol": "2454.TW",
+    "name": "聯發科",
+    "price": 3605.0,
+    "prev": 3775.0,
+    "chg": -170.0,
+    "pct": -4.5,
+    "date": "2026-12-09 09:00",
+    "trend": {
+     "first": [
+      "2026-11-09 09:00:00+08:00",
+      3725.0
+     ],
+     "last": [
+      "2026-12-09 09:00:00+08:00",
+      3605.0
+     ],
+     "high": 4160.0,
+     "low": 3350.0,
+     "points": 23
+    },
+    "currency": "TWD"
+   },
+   {
+    "symbol": "2308.TW",
+    "name": "台達電",
+    "price": 1040.0,
+    "prev": 1075.0,
+    "chg": -35.0,
+    "pct": -3.26,
+    "date": "2026-12-09 09:00",
+    "trend": {
+     "first": [
+      "2026-11-09 09:00:00+08:00",
+      1160.0
+     ],
+     "last": [
+      "2026-12-09 09:00:00+08:00",
+      1040.0
+     ],
+     "high": 1295.0,
+     "low": 900.0,
+     "points": 23
+    },
+    "currency": "TWD"
+   },
+   {
+    "symbol": "2382.TW",
+    "name": "廣達",
+    "price": 268.5,
+    "prev": 266.5,
+    "chg": 2.0,
+    "pct": 0.75,
+    "date": "2026-12-09 09:00",
+    "trend": {
+     "first": [
+      "2026-11-09 09:00:00+08:00",
+      296.5
+     ],
+     "last": [
+      "2026-12-09 09:00:00+08:00",
+      268.5
+     ],
+     "high": 298.5,
+     "low": 252.0,
+     "points": 23
+    },
+    "currency": "TWD"
+   }
+  ],
+  "twii": {
+   "symbol": "^TWII",
+   "name": "加權指數",
+   "price": 38976.81,
+   "prev": 38886.28,
+   "chg": 90.53,
+   "pct": 0.23,
+   "date": "2026-12-08 09:00",
+   "trend": {
+    "first": [
+     "2026-11-09 09:00:00+08:00",
+     41661.69921875
+    ],
+    "last": [
+     "2026-12-08 09:00:00+08:00",
+     38976.80859375
+    ],
+    "high": 44257.1484375,
+    "low": 36033.2890625,
+    "points": 22
+   },
+   "currency": "TWD"
+  },
+  "adr": {
+   "tsm": {
+    "symbol": "TSM",
+    "name": "台積電 ADR",
+    "price": 341.43,
+    "prev": 337.64,
+    "chg": 3.79,
+    "pct": 1.12,
+    "date": "2026-12-09 22:30",
+    "trend": {
+     "first": [
+      "2026-11-10 22:30:00+08:00",
+      396.4800109863281
+     ],
+     "last": [
+      "2026-12-09 22:30:00+08:00",
+      341.42999267578125
+     ],
+     "high": 413.3500061035156,
+     "low": 318.7099914550781,
+     "points": 21
+    },
+    "currency": "USD"
+   },
+   "fx": 32.96,
+   "equiv": 2250.75,
+   "premium": 6.17
+  },
+  "errors": []
+ },
+ "us": {
+  "indices": [
+   {
+    "symbol": "^DJI",
+    "name": "道瓊工業",
+    "price": 50735.17,
+    "prev": 50736.21,
+    "chg": -1.04,
+    "pct": -0.0,
+    "date": "2026-12-10 05:00",
+    "trend": {
+     "first": [
+      "2026-12-09 22:30:00+08:00",
+      50697.8203125
+     ],
+     "last": [
+      "2026-12-10 05:00:00+08:00",
+      50735.171875
+     ],
+     "high": 50937.71875,
+     "low": 50251.94921875,
+     "points": 79
+    }
+   },
+   {
+    "symbol": "^GSPC",
+    "name": "標普 500",
+    "price": 7258.07,
+    "prev": 7256.78,
+    "chg": 1.29,
+    "pct": 0.02,
+    "date": "2026-12-10 05:00",
+    "trend": {
+     "first": [
+      "2026-12-09 22:30:00+08:00",
+      7253.39990234375
+     ],
+     "last": [
+      "2026-12-10 05:00:00+08:00",
+      7258.06982421875
+     ],
+     "high": 7285.509765625,
+     "low": 7174.18994140625,
+     "points": 79
+    }
+   },
+   {
+    "symbol": "^IXIC",
+    "name": "那斯達克",
+    "price": 24063.38,
+    "prev": 24019.49,
+    "chg": 43.89,
+    "pct": 0.18,
+    "date": "2026-12-10 05:00",
+    "trend": {
+     "first": [
+      "2026-12-09 22:30:00+08:00",
+      24018.09375
+     ],
+     "last": [
+      "2026-12-10 05:00:00+08:00",
+      24063.3828125
+     ],
+     "high": 24153.521484375,
+     "low": 23753.15234375,
+     "points": 79
+    }
+   },
+   {
+    "symbol": "^SOX",
+    "name": "費城半導體",
+    "price": 9228.15,
+    "prev": 8929.5,
+    "chg": 298.65,
+    "pct": 3.34,
+    "date": "2026-12-10 05:00",
+    "trend": {
+     "first": [
+      "2026-12-09 22:30:00+08:00",
+      9040.0732421875
+     ],
+     "last": [
+      "2026-12-10 05:00:00+08:00",
+      9228.14453125
+     ],
+     "high": 9230.265625,
+     "low": 8922.5009765625,
+     "points": 79
+    }
+   }
+  ],
+  "stocks": [
+   {
+    "symbol": "TSM",
+    "name": "台積電 ADR",
+    "price": 341.43,
+    "prev": 337.64,
+    "chg": 3.79,
+    "pct": 1.12,
+    "date": "2026-12-09 22:30",
+    "trend": {
+     "first": [
+      "2026-11-10 22:30:00+08:00",
+      396.4800109863281
+     ],
+     "last": [
+      "2026-12-09 22:30:00+08:00",
+      341.42999267578125
+     ],
+     "high": 413.3500061035156,
+     "low": 318.7099914550781,
+     "points": 21
+    },
+    "currency": "USD"
+   },
+   {
+    "symbol": "NVDA",
+    "name": "輝達",
+    "price": 132.82,
+    "prev": 129.86,
+    "chg": 2.96,
+    "pct": 2.28,
+    "date": "2026-12-09 22:30",
+    "trend": {
+     "first": [
+      "2026-11-10 22:30:00+08:00",
+      168.88999938964844
+     ],
+     "last": [
+      "2026-12-09 22:30:00+08:00",
+      132.82000732421875
+     ],
+     "high": 173.72999572753906,
+     "low": 125.52999877929688,
+     "points": 21
+    },
+    "currency": "USD"
+   },
+   {
+    "symbol": "AAPL",
+    "name": "蘋果",
+    "price": 352.27,
+    "prev": 354.05,
+    "chg": -1.78,
+    "pct": -0.5,
+    "date": "2026-12-09 22:30",
+    "trend": {
+     "first": [
+      "2026-11-10 22:30:00+08:00",
+      348.510009765625
+     ],
+     "last": [
+      "2026-12-09 22:30:00+08:00",
+      352.2699890136719
+     ],
+     "high": 358.5400085449219,
+     "low": 342.55999755859375,
+     "points": 21
+    },
+    "currency": "USD"
+   }
+  ],
+  "errors": []
+ },
+ "log": []
+}
