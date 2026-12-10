@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
  "mode": "close",
- "generated_at": "2026-12-10 14:34",
+ "generated_at": "2026-12-10 14:36",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
@@ -47,9 +47,9 @@
    "symbol": "^TWII",
    "name": "加權指數",
    "price": 38880.12,
-   "prev": 38976.8,
-   "chg": -96.68,
-   "pct": -0.25,
+   "prev": 38633.29,
+   "chg": 246.83,
+   "pct": 0.64,
    "date": "2026-12-10 13:30",
    "trend": {
     "first": [
@@ -72,9 +72,9 @@
     "symbol": "2330.TW",
     "name": "台積電",
     "price": 2110.0,
-    "prev": 2113.0,
-    "chg": -3.0,
-    "pct": -0.14,
+    "prev": 2120.0,
+    "chg": -10.0,
+    "pct": -0.47,
     "date": "2026-12-10 13:30",
     "trend": {
      "first": [
@@ -267,13 +267,13 @@
    },
    {
     "name": "半導體",
-    "avg_pct": 1.14,
+    "avg_pct": 1.03,
     "members": [
      {
       "symbol": "2330.TW",
       "name": "台積電",
       "price": 2110.0,
-      "pct": -0.14
+      "pct": -0.47
      },
      {
       "symbol": "2303.TW",
@@ -437,6 +437,12 @@
   "groups": {
    "台股": [
     {
+     "title": "台股漲246.83點 - 經濟日報",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tanJjZXpMb094Nm10ZDlVU09NaWU2dUpUTlk2aXh2NElETU9RaWl0ZFRYODhvMUFveDRMM19UTXV2Z1lSSnQwZTdSTTk0dmNERXMxdW16Zk85UdIBX0FVX3lxTE9WUlNwM1YtODFSY0lDNkp5VFlhM0FHLUY2NjNiejdhOEhBTzlrS09FQVhDSDNKY2RlcUkzQ09FbWpncXdXa3ZKME5TWW0zcWVqcXU4UGE1QVBzcjJLeVRN?oc=5",
+     "time": "2026-12-10 14:33",
+     "source": "經濟日報"
+    },
+    {
      "title": "台股反彈247點！郭哲榮喊年底「做空太傻」 再點名10檔潛力股- 證券 - 工商時報",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9USVpLaHNlVlNyODBuRDZPWWItdnZjU1gtcWlZSl8yZWJybmZnaXJPZ2haN3JPRGltTkppNjVTYjltYlZ0TWV1bmtjSXNjMFNVbmZxT0MxSmdvaEFNNmtr?oc=5",
      "time": "2026-12-10 14:31",
@@ -447,12 +453,6 @@
      "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPT3kzZnVOYmxJYlJKY3ltclpXbkJRaHlzUW9jUS1zdkhfRWMxOVhyMVkyWTNzZmRUNUlsV243Vk1LLTVnMVNZMG1udWQwcUhuWVFWZ014YUpzRHBTZEFQbTdHS1lNT2ViZkNiZjM5eGg3VEkxY29jZ0pmSmlLWTU3UFU3anRfNzFFVUpOWE1RYVRSSGNEeTIwR2xiZzlGVUdWMi01Nk5KaXFPRjZ6TjRRdjJJb1M1N1ZmT2FtbEhPR2k1RWYtZnBCQ3JOd3luc3A5WTF6S1MwdDRiOXZCUUF0SWNwS0M4TWlVdkVnRGdZZkFZX2tWSlRGTlVFR1JoNV9rMkZTS2R0a2k2UTBnVnQ0WklsSW53RzE3QkZvTW11WWVzMnZJeFB6WWEwSFBBaEFmMnpKV09wSHE4d0tYT2d0MFlaRmxiSk9VeFVZU0tCbmxfa2lEX1REN3gwcGxCVzlCZThLUW9BN2hySFZoTE5vYjRHbWl4cnFjWU0yaFF5SzlnSWVwdTNJaXJwMlRTWS1QUzZlc2FybjFFY21sNUlQNzNhZjhuUQ?oc=5",
      "time": "2026-12-10 14:25",
      "source": "Yahoo股市"
-    },
-    {
-     "title": "台股漲246.83點 - 經濟日報",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJTkVIRmowLVJzRnBNMkotV2xhekZ3REZBamNnSDVqNFNjZXZFMHVtYkswUFd5TWVCU1k4VlFqNDhLcWZfSTFydi1aNWJrb3ZOdEszRnRSdncxdFFlaTlxbFB2Y2JFVzJrU1ZNdFl4aWVwTXM3bjhUSC1sb9IBX0FVX3lxTE9WUlNwM1YtODFSY0lDNkp5VFlhM0FHLUY2NjNiejdhOEhBTzlrS09FQVhDSDNKY2RlcUkzQ09FbWpncXdXa3ZKME5TWW0zcWVqcXU4UGE1QVBzcjJLeVRN?oc=5",
-     "time": "2026-12-10 14:24",
-     "source": "經濟日報"
     },
     {
      "title": "台股今天開高走低，難道是黃仁勳只值1美元害的？",
