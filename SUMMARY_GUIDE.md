@@ -15,8 +15,8 @@
 # 早報
 
 ## 流程
-1. `git pull`，讀該份報告的資料檔。確認裡面的 `date` 是今天（台北時間）。
-   - 如果不是今天：**立刻**用 GitHub API 觸發 `daily.yml` 的 workflow_dispatch（上面的指令（帶 mode）），然後每 1 分鐘 `git pull` 一次，最多等 10 分鐘。仍然沒有就放棄，不要寫重點，回報卡在哪裡。
+1. **一開始就先觸發抓資料**（GitHub 的自動排程常被跳過，不要等它）：記下現在台北時間，執行上面的觸發指令（帶 mode），然後每 1 分鐘 `git pull` 一次，直到該份資料檔的 `date` 是今天、而且 `generated_at` 不早於你觸發前 2 分鐘。最多等 10 分鐘；等不到就用資料檔裡現有的今天資料（若有），都沒有就放棄並回報。
+   - 觸發後如果 `docs/data/market-closed.json` 變成今天，表示休市，直接結束。
 2. 如果要寫的重點檔已經存在：沒有 `optimism` 欄位，或 data.json 的 `generated_at` 比它新，就整份重寫；否則不用動。
 3. 依格式寫重點檔（`<date>` = 資料檔的 `date`）。
 4. commit（訊息：`重點 <date> <報告種類>`），`git pull --rebase` 後 push 到 main。網頁會自動在最上方顯示。

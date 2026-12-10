@@ -481,7 +481,15 @@ def tw_quote(symbol: str, name: str):
         raise RuntimeError(f"{symbol} 沒有今日資料")
     if pts[-1][0].date() != NOW.date():
         raise RuntimeError(f"{symbol} 最新資料是 {pts[-1][0]:%m/%d}，今天可能休市")
-    prev = meta.get("chartPreviousClose") or meta.get("previousClose")
+    # 昨收用日線找「今天之前最後一根」的收盤；Yahoo 的 chartPreviousClose 收盤後常會錯成前兩天
+    prev = None
+    try:
+        _, days = yahoo_chart(symbol, "10d", "1d")
+        before = [c for t, c in days if t.date() < NOW.date()]
+        prev = before[-1] if before else None
+    except Exception as ex:  # noqa: BLE001
+        log.append(f"[tw_quote] {symbol} 日線: {ex}")
+    prev = prev or meta.get("previousClose") or meta.get("chartPreviousClose")
     last = meta.get("regularMarketPrice") or pts[-1][1]
     return {"symbol": symbol, "name": name, "price": last, "prev": prev, "chg": last - prev,
             "pct": (last / prev - 1) * 100, "date": pts[-1][0], "series": pts,
