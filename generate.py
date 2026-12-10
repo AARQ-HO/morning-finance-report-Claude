@@ -921,7 +921,7 @@ document.querySelectorAll('rect.hit').forEach(r=>{
 MODES = {  # 代號: (標題, 預計重點時間, 摘要檔後綴)
     "morning": ("早報", "7:50", ""),
     "midday": ("盤中報告", "10:35", "-midday"),
-    "close": ("收盤總結", "14:35", "-close"),
+    "close": ("收盤總結", "15:35", "-close"),
 }
 
 
