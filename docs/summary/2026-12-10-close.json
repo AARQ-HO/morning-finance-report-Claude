@@ -7,7 +7,7 @@
     "sectors": [
       {"name": "記憶體", "morning_score": 95, "morning_label": "很樂觀", "actual": "+1.57%", "verdict": "符合預期"},
       {"name": "AI 伺服器", "morning_score": 80, "morning_label": "很樂觀", "actual": "+0.56%", "verdict": "比預期差"},
-      {"name": "半導體", "morning_score": 74, "morning_label": "偏樂觀", "actual": "+1.14%", "verdict": "符合預期"},
+      {"name": "半導體", "morning_score": 74, "morning_label": "偏樂觀", "actual": "+1.03%", "verdict": "符合預期"},
       {"name": "鋼鐵・原物料", "morning_score": 66, "morning_label": "偏樂觀", "actual": "+0.32%", "verdict": "符合預期"},
       {"name": "塑化・油價", "morning_score": 51, "morning_label": "中性", "actual": "+2.28%", "verdict": "比預期好"},
       {"name": "電動車", "morning_score": 16, "morning_label": "很悲觀", "actual": "+2.89%", "verdict": "比預期好"}
@@ -22,7 +22,7 @@
     ]},
     {"title": "強弱類股", "points": [
       "最強是電動車 +2.89%（和大 +7.35%）和塑化・油價 +2.28%（南亞 +3.35%、台塑化 +2.83%）。",
-      "記憶體 +1.57%（南亞科 +3.34%），比盤中 +3.22% 縮水；半導體 +1.14%（聯電 +1.85%、日月光 +1.71%）。",
+      "記憶體 +1.57%（南亞科 +3.34%），比盤中 +3.22% 縮水；半導體 +1.03%（聯電 +1.85%、日月光 +1.71%）。",
       "最弱是航運 -1.17%（長榮 -1.33%、陽明 -1.21%）和蘋果供應鏈 -0.42%（鴻海 -1.16%）。"
     ]},
     {"title": "三大法人", "points": [
