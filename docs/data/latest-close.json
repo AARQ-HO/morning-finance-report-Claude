@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
  "mode": "close",
- "generated_at": "2026-12-10 15:35",
+ "generated_at": "2026-12-10 15:37",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
@@ -424,18 +424,24 @@
     39008
    ],
    "last": [
-    "2026-12-10 15:36:00+08:00",
-    39064
+    "2026-12-10 15:38:00+08:00",
+    39080
    ],
    "high": 39125,
    "low": 39008,
-   "points": 36
+   "points": 38
   },
   "prev": 38968
  },
  "tw_news": {
   "groups": {
    "台股": [
+    {
+     "title": "瀚亞估2027年台股獲利成長29% AI供應鏈、亞洲市場成投資焦點",
+     "link": "https://news.cnyes.com/news/id/6688214",
+     "time": "2026-12-10 15:36",
+     "source": "鉅亨網・台股"
+    },
     {
      "title": "台股終場漲246點收38880點瀚亞投信：校正回歸後可望再創新高- 上市櫃 - 旺得富理財網",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VdFBWQXNpNkVfWEdueUNxc0FfUUU3T1UzdUdYQkQ1c0oyUXh5Uzh4U0ZPWThrVzhBUXNzSU1STWJmOE5rTDBzNlhIV3RObWQ1NldhWFA0bHlpV241cEc0R3AwYlVZcXAxS2c?oc=5",
@@ -447,12 +453,6 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kcDZhakNhXzRhSkdkX2FZWnI3XzlkTzE3VVRpT3gwYUVTVlF0MEJ0d2RraDU0cVZremh4Y0dfX091X1hYMUt4YmE3Z0ZtUGRBcW43NnRyVzJjeVJyM1ZF?oc=5",
      "time": "2026-12-10 15:26",
      "source": "工商時報"
-    },
-    {
-     "title": "美升息台股照漲246點！哲哲揭「輝達財報藏台灣大商機」點名10檔潛力股 - 三立新聞",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FTWZHdDdNc0htVjNtWnFxdEw4VzlyWUJYNW43Y2RzLTQ4Nm9Xd0x2V3ByeklNcmZVdUhkMk9ySlQ1N3RpZkVLSjJ6cw?oc=5",
-     "time": "2026-12-10 15:22",
-     "source": "三立新聞"
     },
     {
      "title": "台股今天開高走低，難道是黃仁勳只值1美元害的？ - Yahoo股市",
