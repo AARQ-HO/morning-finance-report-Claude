@@ -1,12 +1,26 @@
-name: 每日早晨財經報告
+name: 每日財經報告
 
 on:
   schedule:
-    # 台北時間每天 07:13 與 07:37 各跑一次（UTC 23:13 / 23:37）。
-    # GitHub 排程在整點、半點最擁擠，常延遲或整個被跳過，所以避開並跑兩次當備援。
-    - cron: "13 23 * * *"
-    - cron: "37 23 * * *"
-  workflow_dispatch: {}
+    # 時間都是 UTC（台北 = UTC+8）。避開整點、半點（GitHub 排程最擁擠時常被跳過），每份跑兩次當備援。
+    # 早報：台北週一～五 07:13、07:37
+    - cron: "13 23 * * 0-4"
+    - cron: "37 23 * * 0-4"
+    # 盤中報告：台北週一～五 10:07、10:21
+    - cron: "7 2 * * 1-5"
+    - cron: "21 2 * * 1-5"
+    # 收盤總結：台北週一～五 14:13、14:24，15:17 再補一次三大法人
+    - cron: "13 6 * * 1-5"
+    - cron: "24 6 * * 1-5"
+    - cron: "17 7 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "報告種類（留空＝依時間自動判斷）"
+        required: false
+        default: ""
+        type: choice
+        options: ["", "morning", "midday", "close"]
 
 permissions:
   contents: write
@@ -25,11 +39,14 @@ jobs:
           python-version: "3.12"
       - run: pip install requests
       - name: 產生報告
+        env:
+          REPORT_MODE: ${{ inputs.mode }}
         run: python generate.py
       - name: 存檔到庫
         run: |
           git config user.name "morning-report-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs
-          git commit -m "報告 $(TZ=Asia/Taipei date +%Y-%m-%d)" || echo "沒有變更"
-          git push
+          git commit -m "報告 $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')" || exit 0
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && exit 0; sleep 5; done
+          exit 1

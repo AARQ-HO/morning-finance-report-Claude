@@ -10,6 +10,7 @@ import csv
 import html
 import io
 import json
+import os
 import re
 import sys
 import traceback
@@ -458,6 +459,155 @@ def compute_market_score(tx, intra, weights, us):
     return {"score": score, "label": label(score),
             "components": [{"name": n, "pct": p, "points": round(p * w, 1)} for n, p, w in parts]}
 
+
+# ---------------------------------------------------------------- 台股盤中 / 收盤
+TW_SECTORS = [  # 名稱需與 SECTORS 相同，方便跟早上樂觀指數比較
+    ("半導體", [("2330.TW", "台積電"), ("2303.TW", "聯電"), ("3711.TW", "日月光")]),
+    ("AI 伺服器", [("2382.TW", "廣達"), ("3231.TW", "緯創"), ("6669.TW", "緯穎"), ("2356.TW", "英業達")]),
+    ("記憶體", [("2408.TW", "南亞科"), ("2344.TW", "華邦電"), ("2337.TW", "旺宏")]),
+    ("蘋果供應鏈", [("2317.TW", "鴻海"), ("4938.TW", "和碩"), ("3008.TW", "大立光")]),
+    ("電動車", [("2201.TW", "裕隆"), ("1536.TW", "和大"), ("2308.TW", "台達電")]),
+    ("航運", [("2603.TW", "長榮"), ("2609.TW", "陽明"), ("2615.TW", "萬海")]),
+    ("金融", [("2881.TW", "富邦金"), ("2882.TW", "國泰金"), ("2891.TW", "中信金")]),
+    ("塑化・油價", [("1301.TW", "台塑"), ("1303.TW", "南亞"), ("6505.TW", "台塑化")]),
+    ("鋼鐵・原物料", [("2002.TW", "中鋼"), ("2027.TW", "大成鋼"), ("1605.TW", "華新")]),
+]
+
+
+def tw_quote(symbol: str, name: str):
+    """台股當日 5 分鐘走勢；回傳最新價、對昨收漲跌。最後一筆不是今天就丟錯（休市）。"""
+    meta, pts = yahoo_chart(symbol, "1d", "5m")
+    if not pts:
+        raise RuntimeError(f"{symbol} 沒有今日資料")
+    if pts[-1][0].date() != NOW.date():
+        raise RuntimeError(f"{symbol} 最新資料是 {pts[-1][0]:%m/%d}，今天可能休市")
+    prev = meta.get("chartPreviousClose") or meta.get("previousClose")
+    last = meta.get("regularMarketPrice") or pts[-1][1]
+    return {"symbol": symbol, "name": name, "price": last, "prev": prev, "chg": last - prev,
+            "pct": (last / prev - 1) * 100, "date": pts[-1][0], "series": pts,
+            "high": max(v for _, v in pts), "low": min(v for _, v in pts)}
+
+
+@safe("tw_market")
+def fetch_tw_market():
+    twii = tw_quote("^TWII", "加權指數")
+    rows, errs = [], []
+    for sym, name in WEIGHT_STOCKS:
+        try:
+            rows.append(tw_quote(sym, name))
+        except Exception as ex:  # noqa: BLE001
+            errs.append(f"{name}: {ex}")
+    if errs:
+        log.append("[tw_market] " + " | ".join(errs))
+    return {"twii": twii, "rows": rows, "errors": errs}
+
+
+@safe("tw_sectors")
+def fetch_tw_sectors():
+    out = []
+    for name, syms in TW_SECTORS:
+        comps = []
+        for sym, sname in syms:
+            try:
+                q = tw_quote(sym, sname)
+                comps.append({"symbol": sym, "name": sname, "price": q["price"], "pct": q["pct"]})
+            except Exception as ex:  # noqa: BLE001
+                log.append(f"[tw_sectors] {sym}: {ex}")
+        if comps:
+            out.append({"name": name, "avg_pct": sum(c["pct"] for c in comps) / len(comps), "members": comps})
+    out.sort(key=lambda x: x["avg_pct"], reverse=True)
+    return {"sectors": out}
+
+
+@safe("institutional")
+def fetch_institutional():
+    """證交所三大法人買賣金額（約 14:30～15:00 公布）。"""
+    r = get("https://www.twse.com.tw/rwd/zh/fund/BFI82U",
+            params={"type": "day", "dayDate": NOW.strftime("%Y%m%d"), "response": "json"})
+    j = r.json()
+    if j.get("stat") != "OK" or not j.get("data"):
+        raise RuntimeError("證交所尚未公布今日三大法人資料（通常 15:00 前後）")
+    rows = []
+    for row in j["data"]:
+        rows.append({"name": row[0], "buy": _num(row[1]), "sell": _num(row[2]), "net": _num(row[3])})
+    return {"rows": rows}
+
+
+def market_closed_today() -> str | None:
+    """週末或證交所休市日回傳原因字串，否則 None。"""
+    if NOW.weekday() >= 5:
+        return "週末"
+    for y in {NOW.year, NOW.year - 1911}:
+        try:
+            j = get("https://www.twse.com.tw/rwd/zh/holidaySchedule/holidaySchedule",
+                    params={"response": "json", "queryYear": y}).json()
+            for row in j.get("data", []):
+                if row and row[0] == NOW.strftime("%Y-%m-%d"):
+                    name = row[1]
+                    if "開始交易" in name or "最後交易" in name:
+                        return None
+                    return f"休市（{name}）"
+        except Exception as ex:  # noqa: BLE001
+            log.append(f"[holiday] {ex}")
+    return None
+
+
+def load_morning_optimism():
+    p = DOCS / "summary" / f"{NOW:%Y-%m-%d}.json"
+    try:
+        return json.loads(p.read_text(encoding="utf-8")).get("optimism")
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def section_tw_live(m, sectors, mode, inst=None):
+    word = "盤中" if mode == "midday" else "收盤"
+    h = [f'<section><h2>台股{word}</h2>']
+    if "error" in m:
+        h.append(err_box("台股報價", m))
+    else:
+        t = m["twii"]
+        h.append('<div class="hero">')
+        h.append(f'<div class="label">加權指數 {word}（{t["date"]:%H:%M}）</div>')
+        h.append(f'<div class="big">{t["price"]:,.2f}</div><div>{chg_html(t["chg"], t["pct"])}</div>')
+        h.append(f'<div class="muted">最高 {t["high"]:,.0f}　最低 {t["low"]:,.0f}</div></div>')
+        h.append(svg_line(t["series"], t["prev"]))
+        h.append('<p class="muted">虛線＝昨日收盤。</p><h3>權值股</h3><div class="grid2">')
+        for r in m["rows"]:
+            h.append(f'<div class="card"><div class="name">{e(r["name"])} <span class="muted">{e(r["symbol"][:4])}</span></div>'
+                     f'<div class="px">{r["price"]:,.1f}</div><div>{chg_html(r["chg"], r["pct"])}</div>'
+                     f'{svg_line(r["series"], r["prev"], height=130, width=240)}</div>')
+        h.append("</div>")
+    if "error" not in sectors and sectors["sectors"]:
+        h.append(f'<h3>類股{word}表現</h3><table><tr><th>類股</th><th>平均</th><th>代表股</th></tr>')
+        for sc in sectors["sectors"]:
+            a = sc["avg_pct"]
+            cls = "up" if a > 0 else ("down" if a < 0 else "flat")
+            mem = "、".join(f'{c["name"]} {c["pct"]:+.1f}%' for c in sc["members"])
+            h.append(f'<tr><td>{e(sc["name"])}</td><td class="{cls}">{a:+.2f}%</td><td class="muted">{e(mem)}</td></tr>')
+        h.append("</table>")
+    if inst is not None:
+        h.append("<h3>三大法人（集中市場）</h3>")
+        if "error" in inst:
+            h.append(f'<p class="muted">{e(inst["error"])}</p>')
+        else:
+            h.append("<table><tr><th>法人</th><th>買賣超</th></tr>")
+            for r in inst["rows"]:
+                net = (r["net"] or 0) / 1e8
+                cls = "up" if net > 0 else ("down" if net < 0 else "flat")
+                h.append(f'<tr><td>{e(r["name"])}</td><td class="{cls}">{net:+,.1f} 億</td></tr>')
+            h.append("</table>")
+    h.append('<p class="src">來源：Yahoo Finance、臺灣證券交易所</p></section>')
+    return "".join(h)
+
+
+def section_tx_day(intra):
+    if "error" in intra or not intra.get("series"):
+        return ""
+    ser = intra["series"]
+    return ('<section><h2>台指期近月</h2>' + svg_line(ser, intra.get("prev")) +
+            f'<p class="muted">最新 {ser[-1][1]:,.0f}（{ser[-1][0]:%H:%M}），虛線＝前一盤收盤。</p></section>')
+
 # ---------------------------------------------------------------- 繪圖（純 SVG，不需外部套件）
 _chart_id = 0
 
@@ -532,7 +682,7 @@ def err_box(what, d):
 
 
 def section_trump(d):
-    h = ['<section id="trump"><h2>① 川普 Truth Social 發文</h2>']
+    h = ['<section><h2>川普 Truth Social 發文</h2>']
     if "error" in d:
         h.append(err_box("川普發文", d))
     elif not d["posts"]:
@@ -560,7 +710,7 @@ def section_trump(d):
 
 
 def section_news(d):
-    h = ['<section id="news"><h2>② 台灣財經新聞</h2>']
+    h = ['<section><h2>財經新聞</h2>']
     if "error" in d:
         h.append(err_box("財經新聞", d))
     else:
@@ -581,7 +731,7 @@ def section_news(d):
 
 
 def section_taifex(tx, intra, w):
-    h = ['<section id="tx"><h2>③ 台指期夜盤與權值股</h2>']
+    h = ['<section><h2>台指期夜盤與權值股</h2>']
     if "error" in tx:
         h.append(err_box("台指期夜盤", tx))
     else:
@@ -652,7 +802,7 @@ def section_taifex(tx, intra, w):
 
 
 def section_us(d):
-    h = ['<section id="us"><h2>④ 美股表現</h2>']
+    h = ['<section><h2>美股表現</h2>']
     if "error" in d:
         h.append(err_box("美股", d))
     else:
@@ -699,39 +849,51 @@ svg .grid{stroke:var(--line);stroke-width:1}svg .base{stroke:var(--muted);stroke
 svg .ax{fill:var(--muted);font-size:12px}svg .hover{display:none}svg .cross{stroke:var(--muted);stroke-width:1}svg .dot{fill:var(--ink);stroke:var(--card);stroke-width:2}
 #tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--card);padding:3px 8px;border-radius:6px;font-size:.8rem;display:none;z-index:9}
 table{border-collapse:collapse;width:100%}td,th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--muted);font-weight:500;font-size:.85rem}
-#summary{border:2px solid var(--accent)}.headline{font-size:1.05rem;font-weight:600;margin:4px 0}#summary ul{padding-left:18px;margin:4px 0}#summary li{margin:4px 0}
+.headline{font-size:1.05rem;font-weight:600;margin:4px 0}.summary ul{padding-left:18px;margin:4px 0}.summary li{margin:4px 0}
 .opt{margin:6px 0 4px}.optrow{display:grid;grid-template-columns:6.5em 1fr 6.5em;align-items:center;gap:8px;margin-top:8px}
 .optrow.big .optname,.optrow.big .optval{font-weight:700;font-size:1.05rem}.optbar{height:10px;background:var(--line);border-radius:5px;overflow:hidden;position:relative}
 .optbar:after{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:var(--card)}
 .optbar i{display:block;height:100%;border-radius:5px}.optbar i.pos{background:var(--up)}.optbar i.neg{background:var(--down)}.optbar i.mid{background:var(--muted)}
 .optval{text-align:right;font-variant-numeric:tabular-nums}.optwhy{color:var(--muted);font-size:.85rem;margin:2px 0 0}
+details.report{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:14px 0;padding:0 10px}
+details.report>summary{list-style:none;cursor:pointer;padding:14px 6px;display:flex;justify-content:space-between;align-items:center;font-size:1.15rem;color:var(--ink)}
+details.report>summary::-webkit-details-marker{display:none}details.report>summary .rt{font-weight:700}
+details.report>summary:after{content:"▸";color:var(--muted);margin-left:8px}details.report[open]>summary:after{content:"▾"}
+details.report section{border-color:var(--line);margin:10px 0}details.report .summary{border:2px solid var(--accent)}
+table.vs td,table.vs th{font-size:.9rem}table.vs tr.big td{font-weight:700}
 footer{color:var(--muted);font-size:.8rem;text-align:center;padding:16px}
 """
 
 JS = """
-(()=>{const sec=document.getElementById('summary');let tries=0;
+document.querySelectorAll('.summary').forEach(sec=>{let tries=0;
+ const $=c=>sec.querySelector(c);
+ const mk=(t,c,txt)=>{const x=document.createElement(t);if(c)x.className=c;if(txt!=null)x.textContent=txt;return x};
  const load=async()=>{tries++;
   try{const r=await fetch(sec.dataset.src+'?t='+Date.now(),{cache:'no-store'});
    if(!r.ok)throw 0;const d=await r.json();
-   document.getElementById('sum-time').textContent=d.generated_at?'（'+d.generated_at+' 整理）':'';
-   document.getElementById('sum-head').textContent=d.headline||'';
-   const body=document.getElementById('sum-body');body.innerHTML='';
-   const o=d.optimism;if(o&&o.market){const box=document.createElement('div');box.className='opt';
-    const row=(m,big)=>{const r=document.createElement('div');r.className='optrow'+(big?' big':'');
-     const n=document.createElement('div');n.className='optname';n.textContent=m.name||'台股大盤';
-     const bar=document.createElement('div');bar.className='optbar';const f=document.createElement('i');f.style.width=Math.max(2,Math.min(100,m.score))+'%';
-     f.className=m.score>=60?'pos':(m.score<=40?'neg':'mid');bar.appendChild(f);
-     const v=document.createElement('div');v.className='optval';v.textContent=m.score+'　'+(m.label||'');
-     r.append(n,bar,v);box.appendChild(r);
-     if(m.reason){const p=document.createElement('div');p.className='optwhy';p.textContent=m.reason;box.appendChild(p);}};
-    const t=document.createElement('h3');t.textContent='樂觀指數（0～100，50＝中性）';box.appendChild(t);
+   $('.sum-time').textContent=d.generated_at?'（'+d.generated_at+' 整理）':'';
+   $('.sum-head').textContent=d.headline||'';
+   const body=$('.sum-body');body.innerHTML='';const top=$('.sum-top');top.innerHTML='';
+   const o=d.optimism;if(o&&o.market){
+    const row=(m,big)=>{const r=mk('div','optrow'+(big?' big':''));
+     const bar=mk('div','optbar'),f=mk('i',m.score>=60?'pos':(m.score<=40?'neg':'mid'));f.style.width=Math.max(2,Math.min(100,m.score))+'%';bar.appendChild(f);
+     r.append(mk('div','optname',m.name||'台股大盤'),bar,mk('div','optval',m.score+'　'+(m.label||'')));top.appendChild(r);
+     if(m.reason)top.appendChild(mk('div','optwhy',m.reason));};
+    top.appendChild(mk('h3',null,'樂觀指數（0～100，50＝中性）'));
     row(Object.assign({name:'台股大盤'},o.market),true);(o.sectors||[]).forEach(x=>row(x,false));
-    if(!(o.sectors||[]).length){const p=document.createElement('div');p.className='optwhy';p.textContent='今天沒有特別突出的類股。';box.appendChild(p);}
-    sec.insertBefore(box,document.getElementById('sum-head'));}
-   (d.sections||[]).forEach(s=>{const h=document.createElement('h3');h.textContent=s.title;body.appendChild(h);
-    const ul=document.createElement('ul');(s.points||[]).forEach(t=>{const li=document.createElement('li');li.textContent=t;ul.appendChild(li)});body.appendChild(ul)});
-  }catch(e){if(tries<20)setTimeout(load,90000);}};
- load();})();
+    if(!(o.sectors||[]).length)top.appendChild(mk('div','optwhy','今天沒有特別突出的類股。'));}
+   const v=d.vs_morning;if(v&&(v.market||(v.sectors||[]).length)){
+    top.appendChild(mk('h3',null,'跟早上樂觀指數比'));const tb=mk('table','vs');
+    const tr=mk('tr');['項目','早上預期','實際','結果'].forEach(t=>tr.appendChild(mk('th',null,t)));tb.appendChild(tr);
+    const add=(x,big)=>{const r=mk('tr',big?'big':'');
+     r.append(mk('td',null,x.name||'台股大盤'),mk('td',null,(x.morning_score!=null?x.morning_score+' ':'')+(x.morning_label||'')),
+      mk('td',(x.actual||'').trim().startsWith('-')?'down':'up',x.actual||''),mk('td',null,x.verdict||''));tb.appendChild(r);};
+    if(v.market)add(v.market,true);(v.sectors||[]).forEach(x=>add(x,false));top.appendChild(tb);
+    if(v.comment)top.appendChild(mk('div','optwhy',v.comment));}
+   (d.sections||[]).forEach(s=>{body.appendChild(mk('h3',null,s.title));
+    const ul=mk('ul');(s.points||[]).forEach(t=>ul.appendChild(mk('li',null,t)));body.appendChild(ul)});
+  }catch(e){if(tries<30)setTimeout(load,90000);}};
+ load();});
 const tip=document.getElementById('tip');
 document.querySelectorAll('rect.hit').forEach(r=>{
  const pts=JSON.parse(r.dataset.pts),lo=+r.dataset.lo,hi=+r.dataset.hi,[L,R,T,B,W,H]=r.dataset.geo.split(',').map(Number);
@@ -748,23 +910,50 @@ document.querySelectorAll('rect.hit').forEach(r=>{
 });
 """
 
+MODES = {  # 代號: (標題, 預計重點時間, 摘要檔後綴)
+    "morning": ("早報", "7:50", ""),
+    "midday": ("盤中報告", "10:35", "-midday"),
+    "close": ("收盤總結", "14:35", "-close"),
+}
 
-def build_html(sections: str, archive_links: list[str]) -> str:
-    wd = "一二三四五六日"[NOW.weekday()]
-    arch = "".join(f'<a href="archive/{d}.html">{d}</a> ' for d in archive_links[:14])
+
+def summary_box(mode, date_str, prefix=""):
+    title, t, suf = MODES[mode]
+    return (f'<section class="summary" data-src="{prefix}summary/{date_str}{suf}.json"><h2>重點 <span class="muted sum-time"></span></h2>'
+            f'<div class="sum-top"></div><p class="sum-head headline"><span class="muted" style="font-weight:400">'
+            f'重點約 {t} 由 Claude 整理好，網頁開著會自動更新。</span></p><div class="sum-body"></div>'
+            f'<p class="src">由 Claude 依下方資料整理，僅供參考，不構成投資建議。</p></section>')
+
+
+def build_page(date_str, prefix=""):
+    """把今天已產生的各份報告組成一頁：最新的在最上面並展開。"""
+    parts_dir = DOCS / "parts" / date_str
+    blocks = []
+    for mode in ("close", "midday", "morning"):
+        f = parts_dir / f"{mode}.html"
+        if not f.exists():
+            continue
+        meta = json.loads((parts_dir / f"{mode}.json").read_text(encoding="utf-8"))
+        title = MODES[mode][0]
+        is_open = " open" if not blocks else ""
+        blocks.append(f'<details class="report"{is_open}><summary><span class="rt">{title}</span>'
+                      f'<span class="muted">資料 {e(meta["time"])}</span></summary>'
+                      f'{summary_box(mode, date_str, prefix)}{f.read_text(encoding="utf-8")}</details>')
+    d = datetime.strptime(date_str, "%Y-%m-%d")
+    wd = "一二三四五六日"[d.weekday()]
+    arch_dir = DOCS / "archive"
+    links = sorted({p.stem for p in arch_dir.glob("*.html")} | {date_str}, reverse=True)
+    ahref = "" if prefix else "archive/"
+    arch = "".join(f'<a href="{ahref}{x}.html">{x}</a> ' for x in links[:14])
     return f"""<!DOCTYPE html>
 <html lang="zh-Hant-TW"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>早晨財經報告 {NOW:%Y/%m/%d}</title><style>{CSS}</style></head>
+<title>財經報告 {d:%Y/%m/%d}</title><style>{CSS}</style></head>
 <body><main>
-<header><h1>早晨財經報告</h1>
-<div class="muted">{NOW:%Y 年 %m 月 %d 日}（週{wd}）・ 產生時間 {NOW:%H:%M}（台北）</div>
-<nav><a href="#summary">今日重點</a><a href="#trump">川普</a><a href="#news">新聞</a><a href="#tx">夜盤・權值股</a><a href="#us">美股</a></nav></header>
-<section id="summary" data-src="summary/{NOW:%Y-%m-%d}.json"><h2>今日重點 <span class="muted" id="sum-time"></span></h2>
-<p id="sum-head" class="headline"><span class="muted" style="font-weight:400">今日重點每天約 7:50 由 Claude 整理好，還沒出來的話稍後重新整理網頁即可。</span></p><div id="sum-body"></div>
-<p class="src">由 Claude 依下方資料整理，僅供參考，不構成投資建議。</p></section>
-{sections}
-<footer>自動產生，資料僅供參考，不構成投資建議。<br>過去報告：{arch or "（尚無）"}</footer>
+<header><h1>每日財經報告</h1>
+<div class="muted">{d:%Y 年 %m 月 %d 日}（週{wd}）・ 更新 {NOW:%H:%M}（台北）</div></header>
+{"".join(blocks)}
+<footer>自動產生，資料僅供參考，不構成投資建議。<br>過去報告：{arch}</footer>
 </main><div id="tip"></div><script>{JS}</script></body></html>"""
 
 
@@ -791,47 +980,85 @@ def _slim(x):
     return x
 
 
-def export_data(today, trump, news, tx, intra, weights, us, optimism=None):
-    data = {"date": today, "generated_at": NOW.strftime("%Y-%m-%d %H:%M"), "timezone": "Asia/Taipei",
-            "optimism": optimism,
-            "trump": trump, "tw_news": news, "taifex": tx, "tx_intraday": intra,
-            "tw_weights": weights, "us": us, "log": log}
+
+def export_data(today, mode, data):
+    data = {"date": today, "mode": mode, "generated_at": NOW.strftime("%Y-%m-%d %H:%M"),
+            "timezone": "Asia/Taipei", **data, "log": log}
     d = DOCS / "data"
     d.mkdir(parents=True, exist_ok=True)
     txt = json.dumps(_slim(data), ensure_ascii=False, indent=1)
-    (d / "latest.json").write_text(txt, encoding="utf-8")
-    (d / f"{today}.json").write_text(txt, encoding="utf-8")
+    name = "latest" if mode == "morning" else f"latest-{mode}"
+    (d / f"{name}.json").write_text(txt, encoding="utf-8")
+    suf = "" if mode == "morning" else f"-{mode}"
+    (d / f"{today}{suf}.json").write_text(txt, encoding="utf-8")
+
+
+def detect_mode():
+    m = os.environ.get("REPORT_MODE", "").strip()
+    if m in MODES:
+        return m
+    if NOW.hour < 9:
+        return "morning"
+    if NOW.hour < 13:
+        return "midday"
+    return "close"
 
 
 def main():
-    trump = fetch_trump()
-    news = fetch_news()
-    tx = fetch_taifex()
-    intra = fetch_tx_intraday()
-    weights = fetch_weights()
-    us = fetch_us()
+    today = NOW.strftime("%Y-%m-%d")
+    mode = detect_mode()
+    print(f"模式：{mode}")
+    closed = market_closed_today()
+    if closed and os.environ.get("FORCE") != "1":
+        d = DOCS / "data"
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "market-closed.json").write_text(
+            json.dumps({"date": today, "reason": closed}, ensure_ascii=False), encoding="utf-8")
+        print(f"今天{closed}，不產生報告")
+        return 0
 
-    sections = (section_trump(trump) + section_news(news) +
-                section_taifex(tx, intra, weights) + section_us(us))
+    if mode == "morning":
+        trump, news, tx = fetch_trump(), fetch_news(), fetch_taifex()
+        intra, weights, us = fetch_tx_intraday(), fetch_weights(), fetch_us()
+        html_part = (section_trump(trump) + section_news(news) +
+                     section_taifex(tx, intra, weights) + section_us(us))
+        optimism = {"market": compute_market_score(tx, intra, weights, us), "sector_data": fetch_sectors(),
+                    "note": "0～100，50 中性；大盤＝台指期夜盤×10＋費半×4＋那指×4＋台積電ADR×4（各為漲跌%）；"
+                            "類股＝相關美股/商品平均漲跌%×8，上下限 5～95"}
+        data = {"optimism": optimism, "trump": trump, "tw_news": news, "taifex": tx,
+                "tx_intraday": intra, "tw_weights": weights, "us": us}
+        blocks = (trump, news, tx, weights, us)
+    else:
+        m = fetch_tw_market()
+        if "error" in m and "休市" in m["error"] and os.environ.get("FORCE") != "1":
+            print("加權指數沒有今天的資料，判斷為休市，不產生報告")
+            return 0
+        sectors = fetch_tw_sectors()
+        intra = fetch_tx_intraday()
+        inst = fetch_institutional() if mode == "close" else None
+        news = fetch_news(hours=4 if mode == "midday" else 7)
+        html_part = section_tw_live(m, sectors, mode, inst) + section_tx_day(intra) + section_news(news)
+        data = {"morning_optimism": load_morning_optimism(), "tw_market": m, "tw_sectors": sectors,
+                "tx_intraday": intra, "tw_news": news}
+        if inst is not None:
+            data["institutional"] = inst
+        blocks = (m, sectors, news)
+
+    parts = DOCS / "parts" / today
+    parts.mkdir(parents=True, exist_ok=True)
+    (parts / f"{mode}.html").write_text(html_part, encoding="utf-8")
+    (parts / f"{mode}.json").write_text(json.dumps({"time": NOW.strftime("%H:%M")}), encoding="utf-8")
+    export_data(today, mode, data)
 
     arch_dir = DOCS / "archive"
     arch_dir.mkdir(parents=True, exist_ok=True)
-    today = NOW.strftime("%Y-%m-%d")
-    links = sorted({p.stem for p in arch_dir.glob("*.html")} | {today}, reverse=True)
-    page = build_html(sections, links)
-    (DOCS / "index.html").write_text(page, encoding="utf-8")
-    (arch_dir / f"{today}.html").write_text(
-        page.replace('href="archive/', 'href="').replace('data-src="summary/', 'data-src="../summary/'),
-        encoding="utf-8")
+    (DOCS / "index.html").write_text(build_page(today), encoding="utf-8")
+    (arch_dir / f"{today}.html").write_text(build_page(today, prefix="../"), encoding="utf-8")
     (DOCS / ".nojekyll").write_text("")
-    optimism = {"market": compute_market_score(tx, intra, weights, us), "sector_data": fetch_sectors(),
-                "note": "0～100，50 中性；大盤＝台指期夜盤×10＋費半×4＋那指×4＋台積電ADR×4（各為漲跌%）；"
-                        "類股＝相關美股/商品平均漲跌%×8，上下限 5～95"}
-    export_data(today, trump, news, tx, intra, weights, us, optimism)
 
     print("\n".join(log) if log else "所有來源都成功")
-    ok = sum("error" not in d for d in (trump, news, tx, weights, us))
-    print(f"成功 {ok}/5 個區塊")
+    ok = sum("error" not in b for b in blocks)
+    print(f"成功 {ok}/{len(blocks)} 個區塊")
     return 0
 
 

@@ -1,11 +1,25 @@
-# 「今日重點」撰寫說明（給每天 7:45 的 Claude 排程）
+# 重點撰寫說明（給 Claude 排程）
+
+每天平日有三份報告。排程會告訴你是哪一份；沒說的話，依台北時間判斷：9 點前＝早報、9～13 點＝盤中報告、13 點後＝收盤總結。
+
+**先檢查休市**：如果 `docs/data/market-closed.json` 的 `date` 是今天，或今天是週六、週日，什麼都不用做，直接結束。
+
+| 報告 | 讀這份資料 | 寫到 | 寫法 |
+|---|---|---|---|
+| 早報 | `docs/data/latest.json` | `docs/summary/<date>.json` | 下方「早報」 |
+| 盤中報告 | `docs/data/latest-midday.json` | `docs/summary/<date>-midday.json` | 下方「盤中與收盤」 |
+| 收盤總結 | `docs/data/latest-close.json` | `docs/summary/<date>-close.json` | 下方「盤中與收盤」 |
+
+觸發補抓時加上種類：`gh api -X POST repos/AARQ-HO/morning-finance-report-Claude/actions/workflows/daily.yml/dispatches -f ref=main -f 'inputs[mode]=midday'`（morning / midday / close）。
+
+# 早報
 
 ## 流程
-1. `git pull`，讀 `docs/data/latest.json`。確認裡面的 `date` 是今天（台北時間）。
-   - 如果不是今天：**立刻**用 GitHub API 觸發 `daily.yml` 的 workflow_dispatch（`gh api -X POST repos/AARQ-HO/morning-finance-report-Claude/actions/workflows/daily.yml/dispatches -f ref=main`），然後每 1 分鐘 `git pull` 一次，最多等 10 分鐘。仍然沒有就放棄，不要寫重點，回報卡在哪裡。
-2. 如果 `docs/summary/<date>.json` 已經存在：沒有 `optimism` 欄位，或 data.json 的 `generated_at` 比它新，就整份重寫；否則不用動。
-3. 依下面的格式寫 `docs/summary/<date>.json`（`<date>` = data.json 的 `date`）。
-4. commit（訊息：`今日重點 <date>`）並 push 到 main。網頁會自動在最上方顯示。
+1. `git pull`，讀該份報告的資料檔。確認裡面的 `date` 是今天（台北時間）。
+   - 如果不是今天：**立刻**用 GitHub API 觸發 `daily.yml` 的 workflow_dispatch（上面的指令（帶 mode）），然後每 1 分鐘 `git pull` 一次，最多等 10 分鐘。仍然沒有就放棄，不要寫重點，回報卡在哪裡。
+2. 如果要寫的重點檔已經存在：沒有 `optimism` 欄位，或 data.json 的 `generated_at` 比它新，就整份重寫；否則不用動。
+3. 依格式寫重點檔（`<date>` = 資料檔的 `date`）。
+4. commit（訊息：`重點 <date> <報告種類>`），`git pull --rebase` 後 push 到 main。網頁會自動在最上方顯示。
 
 ## 格式
 ```json
@@ -42,3 +56,35 @@
 - 數字直接引用 data.json，不要自己編數字；資料有 `error` 的區塊就寫「今天沒抓到」。
 - 不給買賣建議。
 - 只改 `docs/summary/`，不要動其他檔案。
+
+
+# 盤中與收盤
+
+不寫樂觀指數，改成**跟早上的樂觀指數比較實際表現**。早上的指數在資料檔的 `morning_optimism`（沒有的話讀 `docs/summary/<date>.json` 的 `optimism`；都沒有就省略 vs_morning，並在重點說明早上沒有指數）。
+
+```json
+{
+  "date": "2026-12-10",
+  "generated_at": "10:36",
+  "headline": "一句話：大盤現在怎麼走、跟早上預期比如何（40 字內）",
+  "vs_morning": {
+    "market": {"morning_score": 77, "morning_label": "偏樂觀", "actual": "+0.85%", "verdict": "符合預期"},
+    "sectors": [
+      {"name": "記憶體", "morning_score": 95, "morning_label": "很樂觀", "actual": "+3.2%", "verdict": "符合預期"},
+      {"name": "電動車", "morning_score": 33, "morning_label": "偏悲觀", "actual": "+1.5%", "verdict": "比預期好"}
+    ],
+    "comment": "一兩句總評：早上的判斷哪裡準、哪裡失準、可能原因"
+  },
+  "sections": [
+    {"title": "盤勢", "points": ["加權指數…、台指期…、權值股…"]},
+    {"title": "強弱類股", "points": ["最強…", "最弱…"]},
+    {"title": "新聞", "points": ["盤中重要消息…"]}
+  ]
+}
+```
+
+- `actual` 用資料檔 `tw_market.twii.pct`（大盤）與 `tw_sectors.sectors[].avg_pct`（類股），格式 `+1.23%`。
+- `verdict` 只能用：「符合預期」「比預期好」「比預期差」。判斷：早上 ≥60 分預期上漲、≤40 預期下跌、41～59 預期平盤（±0.5% 內）。方向對了就是符合預期；方向相反或幅度差很多就用比預期好/差。
+- vs_morning 的類股：列早上有列出的類股，再加上今天實際漲跌超過 ±2% 的類股（早上沒列就用 sector_data 的分數當 morning_score）。
+- **收盤總結**的 sections 改成：「收盤」（加權指數收盤、成交、權值股）、「強弱類股」、「三大法人」（資料有 `institutional` 才寫，沒有就寫「證交所約 15:00 公布，稍後網頁會自動補上數字」）、「新聞」、「明日注意」（明天要留意的事件或數據，1～3 點）。
+- 數字只能引用資料檔，不要編。
