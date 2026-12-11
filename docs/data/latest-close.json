@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
  "mode": "close",
- "generated_at": "2026-12-11 20:02",
+ "generated_at": "2026-12-11 20:16",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
@@ -430,18 +430,24 @@
     36588
    ],
    "last": [
-    "2026-12-13 20:03:00+08:00",
-    36977
+    "2026-12-13 20:17:00+08:00",
+    36908
    ],
    "high": 37008,
    "low": 36180,
-   "points": 303
+   "points": 317
   },
   "prev": 36522
  },
  "tw_news": {
   "groups": {
    "台股": [
+    {
+     "title": "台股暴跌逾兩千點創紀錄群益投信：後市上漲機率高- 上市櫃 - 旺得富理財網",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtRENaUDZFR2c2NTVSeEFUVENsODlxNXRvLTAxZHdnNm16YmdCVVdIVG5rLUotRjJiaWpBM3FYSjhMQzhVcFVZT2g1Mkt4NHFqalZOa0ptV0ZuV1ZHcHhkUGVGT0p1eEJXcEE?oc=5",
+     "time": "2026-12-11 20:04",
+     "source": "旺得富理財網"
+    },
     {
      "title": "碳交所ETS試行平台啟動 2027將規劃台積電等19家企業試行拍賣",
      "link": "https://news.cnyes.com/news/id/6690983",
@@ -455,10 +461,34 @@
      "source": "公視新聞"
     },
     {
+     "title": "台股狂瀉！郭哲榮嘆「要湊錢發雞排」不死心喊5萬點不變 - Yahoo股市",
+     "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNbE5FdjZGWC1LTXhBbGk3YjlyXy12Uko4cmV5emhxZ2xJSWNwQUFlTmJ5Rm1hZzBDSDUyU1VqMnYwdUU3QVlxWGh1NEdhaEFrT2EwYnBjQjM2Z3BISWZwZHJpckhTQzNwZVVkQmRybHVhNFNZZmhlZF9JWnRReFh5c1o1YnBnUHQyUzVYYmpnV0gxcFd2UnRPbjN0Y2RHWm45WFc3RTZ5SWFYLVc0UzdTbzR1Q0p3b0tGVXc3eGdpeXJSeEVFVktRQnozM3cwbmE1d0VPTm5IbWNZaFZnckhpa0hZVXJYVG1FSjUxVnVIa0x6M3h0eW9UVExSUWFQdk81bWxMX25pU1E1MS03VFR6NjJXTVNJTUFsdkxvaGx1ZWhzWTZlZXkwaXR1a1FTcEpHNktOVHV2NFg3al92cENfSVQ1V2dlbnM1TzE0MDIzaFBSTWt5M29RTjNNTXVtbFdhWW9RSlYyVkU?oc=5",
+     "time": "2026-12-11 19:50",
+     "source": "Yahoo股市"
+    },
+    {
+     "title": "台股重摔2065點！金管會信心喊話 揭兩大穩市數據 - Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQYTU1S2phNV9iTGl2VFlPbzBtRUxjSjRkQnc5RVJ3dlVyMGVRQlp4eS1hM2FGb25iQkkxM2dUMUoyVndPR1JmSkRxcmY2elVTXzZtWC1BYnFscEs3NXRHZ1VwOEhqT0RWZFFKTzlZNElicy1nUHhPcDFycGplX2tsTVhkSXppQi1JZFdFWjkxSjZXX3RjX3YzT2E0V1RlZy1kbW03aVJfTU9vZGZyckdRV1RkNFRwQVBhQ3lNbTVUVjlhenBGR0ZkNUVWVDJpOWlfU0lkYlJsT00za2dNNnYxS3M3Wk5sX21JWW1IRjAzT3doZC14WDE1b0ZwSFFmcWNUV1kzYzNDc0hWV1ZjaHI5LVFVeFpCdWFiRm9haFZsWkRtTkFTZUlFOU1rYXNYQmFvdUp4eEtMZVhIN19sVlJn?oc=5",
+     "time": "2026-12-11 19:45",
+     "source": "Yahoo新聞"
+    },
+    {
      "title": "前11月營收、獲利雙破歷年新高 明年衝刺自有AI方案與海外SI布局",
      "link": "https://news.cnyes.com/news/id/6690985",
      "time": "2026-12-11 19:32",
      "source": "鉅亨網・台股"
+    },
+    {
+     "title": "〈麗臺法說〉前11月營收、獲利雙破歷年新高 明年衝刺自有AI方案與海外SI布局",
+     "link": "https://news.cnyes.com/news/id/6690985",
+     "time": "2026-12-11 19:32",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "〈麗臺法說〉美BIS新令卡關出口 麗臺：聚焦企業端受影響極小、遭市場錯殺",
+     "link": "https://news.cnyes.com/news/id/6690960",
+     "time": "2026-12-11 19:31",
+     "source": "鉅亨網・頭條"
     },
     {
      "title": "台股崩跌逾2000點 網友喊「最差回測32K」引熱議 - BigGo 財經",
@@ -501,39 +531,15 @@
      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPZVdNTGx3Sk9OT0llaTNjQ2cxRkVYT1RWMmwyb2MyODBRbDM1cU5KSFNWRFVrY1VZam9ySkh4ME12WEdlZDJFa2ZlX1lZZ0hNZXpIel9hZGtDMU92clpOVGxSakRvSktNT0pMMmlDa0h5TVduUWZ1dU9WcVNVVUYwUTI4VzhlcElZNUlYaERyWHJ0T21HZjVodXNLR3Q3b0diVXdjNGlMUG9OSDE1OU9qSjJDVWR2ZDJnd3kwcGcwWVlzMEstUi1pLU5aVGtVQ1BOLWo3bzZ0dlZHTE9kcXRBSDFRalBQU1JxV0NibGdDcmJOMzBET1BGZUFsOXZjalJYUWs2NWVxa1RUSHhZYTR5dU1ybE5FVDl5dXM1cVlHTVljZmE0anc?oc=5",
      "time": "2026-12-11 18:45",
      "source": "Yahoo股市"
-    },
-    {
-     "title": "台股收盤重挫2,065點 台積電跌百元收2,010元 - Yahoo新聞",
-     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOcVNhbFJVaXhRZ1ZHbWhlTW1XMVZQcmJhWEF2STVBOTlja0tlUnZSWTJ4VnNuMWdYM2pZVlFOb1E4am5xaUlMSnJKd3ZFNTZsVUdPYnZmLXVOY1doYTIwR0hBX2ptdV9ibmZnT1ROWlVBLXdSOHlHMjdDdTZIaUFnTG5QUGNWb3lQVVhUcFN4SUExZ0dseGNZcHdrZ3hRSjktLXhqWWNTV1lodTRxcGZvZXdkS3VNakZHZnA5TDFBTnQzRnZhNlQ4TTY1SnFybHdudUtEOHQ3ZlBzaUItQVdTc2xtdmV5bUNiWHFtMUtFbHk2SnROTE9NMWhBZzZKTVRmZEw4aWJsQmp2S0pZNTl6WmxuVGlyQQ?oc=5",
-     "time": "2026-12-11 18:35",
-     "source": "Yahoo新聞"
-    },
-    {
-     "title": "台股重挫逾5%、失守3.7萬點 金管會回應了！ | 金融脈動 | 金融 - 經濟日報",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBIa1BnWFZ5bTh2cG9xZXFyaEJDT2pudzVleWRGSTdSU25Ndkxxa1dfeGtDbndMOTBLUk8xelNlRzA0dThFM19ZNDNTWHFzS2tPaHJNMkFGMkNZd1B0WnE1dTVXSVpuUHFDb0w1NXRPa0Y2MVhnaFZWYUlxYw?oc=5",
-     "time": "2026-12-11 18:34",
-     "source": "經濟日報"
-    },
-    {
-     "title": "吉晟生技今起競拍、12月16日開始申購 預計12月29日掛牌上櫃",
-     "link": "https://news.cnyes.com/news/id/6684550",
-     "time": "2026-12-11 18:24",
-     "source": "鉅亨網・台股"
-    },
-    {
-     "title": "【最新消息】AI基建融資疑慮衝擊台股，中華電、台灣大等3檔電信股抗跌-起漲K線 - CMoney投資網誌",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTktMRWRMU3A1ZHZ2M2U3MUpYWXVVcTMwTXNXNjNlbnUzbVFXR3p1SDZUMWVBN3hROU84c2xMbHM1bHItZERla1hHRWw3eW5HaTVUajdyejRVTHFXQUo3MTVVM0VaWTc3NU00UWtfRlU4TFg2VVpTRDdlbVRqa2xIX0ZwUzg?oc=5",
-     "time": "2026-12-11 18:20",
-     "source": "CMoney投資網誌"
-    },
-    {
-     "title": "快訊／台股2檔「抓去關」新名單 12／14起處置到12／18 - ETtoday財經雲",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00eTJmdS1VaWV2T3JxTkxDeUlVOGVfTFZ3ei1zTnBOZHJXM3pHNk91bUtpOXN6TndWSWJwTDcyS3ltRm9HWWtUX3c2WmRiRmtoNXc?oc=5",
-     "time": "2026-12-11 18:20",
-     "source": "ETtoday財經雲"
     }
    ],
    "國際與總經": [
+    {
+     "title": "鉅亨速報 - Factset 最新調查：哈莫尼黃金(HMY-US)EPS預估下修至2.62元，預估目標價為21.05元",
+     "link": "https://news.cnyes.com/news/id/6691117",
+     "time": "2026-12-11 20:15",
+     "source": "鉅亨網・國際股"
+    },
     {
      "title": "美國管不住輝達 卻要管 ASML？歐洲這次不買單 - 鉅亨網",
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85QXlVNEFERU1Pdm8ybXZka2phM1NoUU1PU0lNVDVnZU5CWVphbjlBRHNlb1hxMXBlVU1uaGdnX0ZMOVEySS1yT0hQNUFGM0U?oc=5",
@@ -592,27 +598,45 @@
      "title": "〈陸股盤後〉滬指跌0.65%險守三千六大關 周線仍漲0.3% 周K三連紅",
      "link": "https://news.cnyes.com/news/id/6690643",
      "time": "2026-12-11 16:30",
-     "source": "鉅亨網・頭條"
+     "source": "鉅亨網・國際股"
     },
     {
-     "title": "升息還沒完?美股在跌甚麼？",
-     "link": "https://news.cnyes.com/news/id/6690769",
-     "time": "2026-12-11 16:27",
-     "source": "鉅亨網・頭條"
-    },
-    {
-     "title": "AI若崩盤 美元恐比網路泡沫時期跌得更慘！德銀揭3大原因",
-     "link": "https://news.cnyes.com/news/id/6690175",
-     "time": "2026-12-11 16:20",
-     "source": "鉅亨網・頭條"
+     "title": "〈台北國際建材展〉環泥擴大產品陣容 新增代理AICA中空水泥板明年出貨",
+     "link": "https://news.cnyes.com/news/id/6690688",
+     "time": "2026-12-11 15:57",
+     "source": "鉅亨網・台股"
     }
    ],
    "其他財經": [
+    {
+     "title": "公股龍頭報喜！兆豐金前11月大賺355億EPS 2.4元改寫同期新高 非銀行獲利暴增逾4成",
+     "link": "https://news.cnyes.com/news/id/6691043",
+     "time": "2026-12-11 20:13",
+     "source": "鉅亨網・台股"
+    },
+    {
+     "title": "蘋果攜手LG進軍智慧家庭市場 推出全新軟硬體追趕亞馬遜、Google",
+     "link": "https://news.cnyes.com/news/id/6690972",
+     "time": "2026-12-11 20:00",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "聖誕老人今年恐缺席 巴克萊警告股市下行風險 國防與防禦類股成為亮點",
+     "link": "https://news.cnyes.com/news/id/6690977",
+     "time": "2026-12-11 19:31",
+     "source": "鉅亨網・頭條"
+    },
     {
      "title": "美BIS新令卡關出口 麗臺：聚焦企業端受影響極小、遭市場錯殺",
      "link": "https://news.cnyes.com/news/id/6690960",
      "time": "2026-12-11 19:31",
      "source": "鉅亨網・台股"
+    },
+    {
+     "title": "黃仁勳閉門聽證仍難平眾怒！美議員直言「不該再當輝達執行長」 - 鉅亨網",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LS3IzWXFEblN0ZnZaWUdXdEVUY25GY1Q5TVppWUtHOERIaUFhVHh1dUltejBLSk0tck04N1BSRVBtdnZxWTJYV0VGTmhiZHM?oc=5",
+     "time": "2026-12-11 19:05",
+     "source": "鉅亨網"
     },
     {
      "title": "泰國工業區投資創新高　工業局：輝達晶片禁令未影響",
@@ -630,30 +654,6 @@
      "title": "〈星展銀新總座上任〉業績達台灣GDP兩倍！新任總座林子聰上任 聚焦三大核心成長",
      "link": "https://news.cnyes.com/news/id/6669151",
      "time": "2026-12-11 18:58",
-     "source": "鉅亨網・頭條"
-    },
-    {
-     "title": "AI債務風暴來襲！大盤崩跌，資金避風港?!",
-     "link": "https://news.cnyes.com/news/id/6691013",
-     "time": "2026-12-11 18:53",
-     "source": "鉅亨網・台股"
-    },
-    {
-     "title": "〈星展銀新總座上任〉台灣金融併購潮再起？星展總座笑回「看緣分」 親揭併購3條件",
-     "link": "https://news.cnyes.com/news/id/6672932",
-     "time": "2026-12-11 18:33",
-     "source": "鉅亨網・頭條"
-    },
-    {
-     "title": "星展銀前3季提前賺贏去年　新總經理林子聰明年接棒",
-     "link": "https://www.cna.com.tw/news/afe/202612110233.aspx",
-     "time": "2026-12-11 18:30",
-     "source": "中央社・財經"
-    },
-    {
-     "title": "美晶片管制與AI疑慮籠罩 馬來西亞股市創疫情以來最長連跌紀錄",
-     "link": "https://news.cnyes.com/news/id/6690917",
-     "time": "2026-12-11 18:21",
      "source": "鉅亨網・頭條"
     }
    ]
