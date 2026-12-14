@@ -1,7 +1,7 @@
 {
  "date": "2026-12-14",
  "mode": "close",
- "generated_at": "2026-12-14 18:45",
+ "generated_at": "2026-12-14 18:58",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
@@ -418,18 +418,24 @@
     37230
    ],
    "last": [
-    "2026-12-14 18:46:00+08:00",
-    37160
+    "2026-12-14 18:58:00+08:00",
+    37128
    ],
    "high": 37543,
    "low": 37038,
-   "points": 226
+   "points": 238
   },
   "prev": 37104
  },
  "tw_news": {
   "groups": {
    "台股": [
+    {
+     "title": "12／14台股雷達｜大盤反彈無力資通、力旺逆勢上漲因素曝- 證券 - 工商時報",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WTkpaMzZ6b2dEX0E0NWJQTEtxTDBfaTh3OG5QdnRWYmxWRzR3TUhQdUZ3MGdEUWp3SXJyUF94VGNmQklaRjgzaWVUaTBHUU1fdk85bXl0V0hmdmJNdHkw?oc=5",
+     "time": "2026-12-14 18:50",
+     "source": "工商時報"
+    },
     {
      "title": "台股擂台／「統一 e 起發」陳立委：油價下跌帶旺航空股 長榮航明年獲利看增 - 經濟日報",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1laUxhTDAxbEpYTTdLWGV2OWRiTUVBUUFUeUJTcEtOWjB1Q2g1WmE1dkV3ODE3aW5FWDdINHhJS0pFT081dmpmcTZvSTh4RUVwekMxVkNua2I2YzEz?oc=5",
@@ -453,6 +459,12 @@
      "link": "https://news.cnyes.com/news/id/6693007",
      "time": "2026-12-14 18:15",
      "source": "鉅亨網・台股"
+    },
+    {
+     "title": "【研究觀點1214】台股維持震盪、弱勢反彈！全球央行週交鋒甲骨文與美光財報，量縮聚焦記憶體跌深、資安避險與富時調整效應｜豐雲學堂2026 年 12 月 - 永豐金證券",
+     "link": "https://news.google.com/rss/articles/CBMi2wVBVV95cUxPNnhEUW9JU1FQNDRxTy1nZ1RHNU9NNThlRUJyM3lxejZuOW9xZTRWSHJlUlBSdTlfODJMbW5YRGFoZjVzNG9LMmFrSS1BdXdjV3FrcHZsczJ3WUYyM0k3VGlrblRJY1hsWGFBRE9Zb19BTHRSb2t5b093ZjJMQ3VSNjd1eDZ6a3RhMlNzMVNrTGdRc2pEc3NJUnBxWWlEZE56NHN3NTdtZHp0Q0Y5ZFk4ZFJCSHctdlBZVjI5QndSRmJFN3NBZHg4YUM3M2IybWY3djBvN2E2czUwVDczSmpKTFhqb1JENmJkdHd5R3luUV9tX0dNMG55ZmpFb1phLXgxZ1Y5WlJmaEU5QTd4dWVwaFEtNjRwVmhlc3BkWmN1WGNWTUU5ZnNkR3JZQUxNVGZ1UmU2SUZ2UGVINDZsdHZ6WDJob3k3QUg1TzlVUWRzMWU3UHZWSWUwLURsUnYyaVVBRnZSTUxQRFVOUVVUbFl1YUUwTmpZNm9hWERDZ1BObkppZzBaS0pjQWhKTWc1c3o4RmJ1bkVEdnRCUk5hdFlpekNHQTNNNE00bTVldGJKQW1BNjNLQVFFNGs1Uk9DR3lsTi1DOV9wZ3JzbTZtb2JBZ3UyN1VydUtqems5bG5mWGZnV3lCZ1drSGJFdFIyNWdyZnIxNWhXLWxROTJHQzFJaVMtUlVZWldmNU1lVXJtcnRvRW9jU09TUVJNSGVCQkdRT0JaRU1MVDhIQnZTcEp0aHNndW1qVHl3VXpLSzJ4a0dUOWo0UHlYMXo4SlRqTDN5anB5RkoxbDBOYVdrM2RUQzdSUlE0Wjl3bE1kMmFHVlN3VjRSM0tHRVhubEZ2eWJvbW5mYkh0UC1yeWN6OHBacFRobTFsaTJUZ3NxOEhNSHhDVF90MkpzRF9ETUtMYVRzYmFsZFRkMi1vZXU0SDRPcnJYbzJvdUpyWDNDLUdTOHhuczA1Zkt2b09Qcw?oc=5",
+     "time": "2026-12-14 18:14",
+     "source": "永豐金證券"
     },
     {
      "title": "【台股盤後】矽智財3檔大漲，加權上漲213點-CMoney研究員發文 - CMoney投資網誌",
@@ -507,18 +519,6 @@
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTDUzdVA1QUNMaHRidDJiMlJVb29BaWs2MGNSLXgzN0JWV1NoUFZ3UzYtQmh6NzljandDT3FPXzN2bWg3eG9uSEt2WmtIVnMtX3FkbHRCUE42RFpSNEJ5VG5VaUpPMzB2bHdKenVzVi1iTW1aMnVEaDF3cjZEMTM2LWpFMkI?oc=5",
      "time": "2026-12-14 17:46",
      "source": "CMoney投資網誌"
-    },
-    {
-     "title": "台股漲點吐回八成！外資反手買超249億 爆買「這檔」近7萬張 - Yahoo新聞",
-     "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNM3Y2TjVveDhBNWhWeWk5LThzbHJpNktGc3RmMVNuM1BHZG9lMVJVNkJuOXFOT0ZGUEFXTUFZeVFOZVp1al9mMjBaRk53Qjl3bFEyaHVRZUpKbklpUHktXzVHNFgxc3RmVEpxVHE4Tm51cEVEdWxnNElxSGlyM2tXbmJfSWMxTWJSU25MWU9CSDZkQVA4aHA4QmNXR3VTeG5LZ1NqZ1RmMnA2NXJRQ1JxNWxvMDdPSHNnWHpEQ1NmMWo0b0xzRTRBV3pNSzBYQzJhWDBjcFQ4ZVowYURzSmNMRWRRX3lsZFBhR1ZZQ3I1Y2ctTV9HR1B2VVpMUXBYMUxZYTFjU2ROc1J0UVRMSTVKWW1pU1NkSHVRcW90RWtISDljUzhzTEN1ODZubkhYWllnQ2hjZnJ1SDZZVkRzZGpQTEN6SHZYTzhWaTJGWG5NT0pIb2lEdXpVSW1zUUpOUjVYTVBwVGZ3?oc=5",
-     "time": "2026-12-14 17:46",
-     "source": "Yahoo新聞"
-    },
-    {
-     "title": "費半強彈逾4%激勵台股收復3萬7、外資回補約略249億！資安航空齊噴，營收創高模範生鎖定 智邦 世芯-KY 奇鋐 - 永豐金證券",
-     "link": "https://news.google.com/rss/articles/CBMihAVBVV95cUxNVzNFN1cyVE1zOC14RXRPZUNNN1pyVWVtd0xqS0lMaHV3MFBCbFp6OFZhRHQwNm5QNkFUMGs0b1ZiVHNDNzdkS2FNVjhENTZ1YWhRRFhEeDVHRDZEUDZ2aEVsS0VLeTVtd3JCUHV1ZUxRQTE0M3dJb1BBbVZkMjV3WnZCRmdTUWpDOUJVUVpDUmVzZkZWQ1ItZlJYdmJmOEdjblV4enlGTU5QcTZBSFc2QUViUjJsb0NuMGJCSEV1b3FzYUV6dUd4akhvQUNfaHI1T1BtcktmMWUwNUxSb2l5b3VVVEJ1WjVWQkpSei1sUmg1TjNNdXU1dVdueDJ1MGtIMG5BWm1YMlRoTFlaT21qYm12cGtWRV8wQ0pQMEVjOHpUQnJfaDVUWXRXbllSYzh3MmJrVndCcEhoZEE3OHd2UElRT1FqdXFOd0lIRGY5RVcySVB4YjlySTctS1I1S2Z4U1h6TW1teEdnaDI5anNlTk9KZjdqYnpJWUR4bVJEZ2ZwUnRKaE93YTgtZGRuSU5lU01hYUx6WEgxYjk2QTdYMUxuT1ZVa0FjMy1SaXlkMXdhQkEzU1dzMnQ0cTU3M3hxVzl2YUM0NHVzaDRDNVpnVHJUNkFyelFyTnR3cEZNVTgwREFKY1lSY0k3SVhHNW1UdVZIMV9UallwSVRqcnc3RHZuc3RjdXIxQUN0VzBKVlN0anRsZnBRclVhaFJFWmViZ2hoRzdpV0ZPUnFwMG10MzlVd3h1NDk4alVad0VWSWFYaG43d1VGTUpvNnRpckpJOWpKamE5NnR5ZVZmR0ZLM2llcXdKZ0RfWEFBYW5OcGVPTDNWSzJDbnZGdE1EUXRwY0duQw?oc=5",
-     "time": "2026-12-14 17:41",
-     "source": "永豐金證券"
     }
    ],
    "國際與總經": [
