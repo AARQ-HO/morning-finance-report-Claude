@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
  "mode": "morning",
- "generated_at": "2026-12-16 05:44",
+ "generated_at": "2026-12-16 07:45",
  "timezone": "Asia/Taipei",
  "optimism": {
   "market": {
@@ -157,12 +157,12 @@
      "name": "塑化・油價",
      "score": 33,
      "label": "偏悲觀",
-     "avg_pct": -2.11,
+     "avg_pct": -2.18,
      "drivers": [
       {
        "symbol": "CL=F",
        "name": "西德州原油",
-       "pct": -1.95
+       "pct": -2.1
       },
       {
        "symbol": "XLE",
@@ -175,7 +175,7 @@
      "name": "鋼鐵・原物料",
      "score": 53,
      "label": "中性",
-     "avg_pct": 0.4,
+     "avg_pct": 0.31,
      "drivers": [
       {
        "symbol": "SLX",
@@ -185,7 +185,7 @@
       {
        "symbol": "HG=F",
        "name": "銅期貨",
-       "pct": 1.54
+       "pct": 1.36
       }
      ]
     }
@@ -201,6 +201,36 @@
   "groups": {
    "台股": [
     {
+     "title": "台股週二重挫926點 盤中一度摜破三萬六大關 - 商傳媒 - SUN MEDIA",
+     "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNcGluNlJ0dTh4UkFWVFRZSGRNaDdhUDAzb3huNUoyeUdVaEk1blZRbDd3SGNVTWdsVldEZ0tqTHRwYWxSQVhzQmk5NnRNVkNvaXYxWWpLcjZmWmllMkMyd1Q4MThUZ2ZhS1lIcWtrQng1Vno0azNRdlIxT3pKVDBtY3pPTUxxSVBMU2hwNC1pZG5yNS1BLWN6bzBYcmlfMkMwX0tsRkF1aXNXYjlEV3RXX2lHT1JhNUFfT1FkT3JRV2lacE1HUko0TThfTWNlamRObUdoOTA2aFUyd2JMWllXQU5wV0JrXzVfbFlJLVFIU1d2U0l1OFRuaElmQ19oY1JPYVVhM094RFFSdVQ1UzduRXdLX3VfR0tjZkJmUkhDZUpmM2hYMVhLUWxCTE96Z0lsRkRXRXFqanE5VTV5Q1RZ?oc=5",
+     "time": "2026-12-16 07:39",
+     "source": "商傳媒 - SUN MEDIA"
+    },
+    {
+     "title": "台股跌跌不休！股民哀號「基本面不如一碗泡麵」 他翻金融海嘯歷史：現在要相信什麼？ - Yahoo股市",
+     "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxPTjhNWE5zOEVaQ1V2YTdzOGpBbVJTd2xQQUQ5UENLN2pZb2pxcjRDdDBYc0JSLVU2cXlJZGVOdEFEbS16RnVmUl81Z3ZvMFdpaXkyblhJaS11ZUVaNGdpMVlkdjdFM3RyVVo5QkRFQmprek15cTlYNEZDN2NrMnlSV0ZFRWxPcXdiU01rajhIaW9JZ25OMk12X28zRndtQWpseExDWUVJOEp3d2tIOEJsNmFSR3dRNnRBMDVXbDNpN3UwUXR5THdzOC1GWDZlWHIyV1hBemN1SjlYY09KMVNFdWNaS2NzaE1LRjFCRm53M0gwMUFsdGRBVmZrbmpYdW9md0FjUFVPVVhwSllQSk9vWXZmN09DbFJ4M2RrYlBIZUV0SzBDbHlMeDQ2VzRiMUZqYmg4aHJNRkZONWFBbzU4Vk1QSDJKSi1abjdyRzRVc1YySTNvV2QteDZ3TFViYS1nREctbUkxVVBMZkJUaktTazk0U0RVWFg4Y2VPWF93M2hUOWV6X2JPaFJSMzdjWkFmYjJ5VXZIMEE?oc=5",
+     "time": "2026-12-16 06:35",
+     "source": "Yahoo股市"
+    },
+    {
+     "title": "美股收盤》美股連收黑 道瓊、那指吐光今年漲幅 台積電ADR跌1.79％ - 自由財經",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRdXJfN3BGMDUzMWptU0pZWUZGOXJyUTIwZWFfSy1ySGxMdW15eHpoMUpCVUt3YmhzZXJuZWRsdkI0MUFrTlEtUmVnak1kS0ZxYU4xZllGSjlrMTZCUWkw0gFkQVVfeXFMUDdnb1FjWWl5SFJoLWljdmdDYy1CTTVDYmlyZ1RBaGNQM05rUi1NcWlWQVZLMXpkVzVFMGlLOUJOVzUxMkUxZnpubGRTc0VVM0wzZU9CdEVVZVFaaTRBS2NRYlBGdA?oc=5",
+     "time": "2026-12-16 06:28",
+     "source": "自由財經"
+    },
+    {
+     "title": "台股韓股領先全球！新興市場拚連3年勝美股 美國資金卻仍死守本土",
+     "link": "https://news.cnyes.com/news/id/6694711",
+     "time": "2026-12-16 06:10",
+     "source": "鉅亨網・台股"
+    },
+    {
+     "title": "【即時新聞】台股賣壓重挫之際！中華電發揮避險優勢逆勢上漲2%創下172.5元天價 - CMoney投資網誌",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWWRCUFZrOU9JLURzcEcwUm1xN01DQ25FMmFfZ3EtRnQ5QW1uN0VYYmx4TmpQLUVoUHRwTGdQb2hTaElnNUpQdTNiaXgxbjRCdWJ5dkdwVHhVcVNIc1lNM19rTUlJbWk2V3oyMDlrWTk5YjdydHBiREEzbHRlYWktOHpyRVVaRXl3RWhzM2dJdDA?oc=5",
+     "time": "2026-12-16 06:04",
+     "source": "CMoney投資網誌"
+    },
+    {
      "title": "〈台股盤前要聞〉富邦金11月所得稅費用高獲利僅2.2億元、國泰台大估明年GDP成長5.1%",
      "link": "https://news.cnyes.com/news/id/6684586",
      "time": "2026-12-16 05:10",
@@ -213,14 +243,32 @@
      "source": "Yahoo新聞"
     },
     {
+     "title": "台股36K一度失守 估明年慢牛行情 - 中時新聞網",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vTE1kd01DQ0Y1dXhRQlVqejJfdmZVQ010b0IwOUR4VXZSa05iZU5Ib09qQnNaM3R4SjBXbjNVT29icjFDTks2OEZwYkZwdG00ZmhMUjdXRFE5c25wNTZEWlZWMGhkLWNieWxZ?oc=5",
+     "time": "2026-12-16 04:10",
+     "source": "中時新聞網"
+    },
+    {
+     "title": "台股ETF 規模排行榜洗牌- 產業特刊- 工商時報 - 中時新聞網",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDbUF0UnhFM3NOR2psMEtLQlBJNnNLSS0yTy13Zk82cDI5VWVEMTgzMjZrc1VGWkVNS0hyWU8tVzEwcExTdWMyTlkzYjByVjhXRDJZeDc4MXBITEYwRFRkSFd0bXEtLW12R3dv?oc=5",
+     "time": "2026-12-16 04:10",
+     "source": "中時新聞網"
+    },
+    {
+     "title": "投信基金規模 主動台股ETF逆勢稱冠 11月增逾647億！ - 中時新聞網",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nUnIwZTdPd3JLd2FmWU1wVWFCQnNDNTRMMkJJd19KVzFMY00yMTNTVjR4b1pWaWVOa0RsVWtPX1dVaGhxSHF5alA3MWI4NHNmVHA5M3hjOGE5X0dlazZQLXhYenp6ajhnR1Bj?oc=5",
+     "time": "2026-12-16 04:10",
+     "source": "中時新聞網"
+    },
+    {
      "title": "台股狂瀉926點散戶急停損？郭哲榮喊「賺滿1億才退場」明年挑戰6萬點 - Yahoo新聞",
      "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNWDBxZjZ2SkMxVGtaU3JfSF91RUQ5RlZTQnI0Smt6WjlHSlcwX0RPT0hGbVNYelNPSkF3VGg0MXZJcC12T2M3Mmhvei1QLWpVYXZnaElyalZKWXVZSFR6cmU4ZDlUVlpDbmpwUUI2Wm9UTHY4Q05PMU5MbTAtUXJENzI4Sm1rOU83cGE4bXZ0WFVFT19IRU5YN1pvVTJjbUpaRFJhdjVGZ2thUVlXWllVYlJuSU8waGlBdkFIcUtzZ2E1N0JuUEw4Z0YwM3UwYUxrM3ZLemZSWjVVMEhMbExIQWNOdE50WDlHVzFQd1ltUDQ3Qk5Ga0w5U0VnUnVpeXgtMV9CY3h1Z00xY2FEWmI3TUNBQWVwSkhxNWk2ZmRWZUFzaXJxMmdHeFBTOHFlaVhiTUtOdTBmUk1FaE9UNTJ1b2ZZcW5wSWo3VmNTYW1RRTZJRHdPcmg5NGFYNE54a2k0elo4Q3VOOVBXZWJ1cFZuMWRGUFJsZDF1a3o0Q2YwSXNRZUJZeHZJd3BOMWJldThaS0gxUDBR?oc=5",
      "time": "2026-12-16 04:05",
      "source": "Yahoo新聞"
     },
     {
-     "title": "台股三大利空夾擊 面臨35,442多空攤牌點 法人推演兩情境 - 經濟日報",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WZkkweTIwOWhIdkhNLXZoSnh6eHNmNDJRU1E0V2ZfTDAyQ0FrT2xYbktrZVJWM0xVcmVjWEI1V3E5UGxZZ2kzbEhZZU1qYXlCV0lKV0pRZEpKUdIBX0FVX3lxTE9zbG1xX3VRVXJHbTJaVnNjTGZhS3M0VThEOUtGSGduQmwwcXpHNEZQdno5UkJLZm1HV3ludUh3T2poeGlGektsNlEwRUlUdXQ1aWNqWTU1a0I1R0dNU0FF?oc=5",
+     "title": "台股三大利空夾擊 面臨35,442多空攤牌點 法人推演兩情境 | 市場焦點 | 證券 - 經濟日報",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uSG8wSUJzT0l0R3dBQXBxa2dYbURfbkNHSkFZSEhLZ0pUZzZEVVJUdTJwWUQyTmg1TVNrcnpIbnJieFBnQzU1aWNYbFNoNVlCNjFEVFFRTnJVNVNVdnV0QjRQb1p5YXVJUWgzNVBUZlVmVml5NzVmRXV2bzEtZw?oc=5",
      "time": "2026-12-16 03:08",
      "source": "經濟日報"
     },
@@ -241,131 +289,113 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Ra256WE0wUmM4YnNBRm00WDNmV3BYX0g5Xzh4UzduTGdlSEVWLVRpdU1QT3IzSXdBN1J4bnB3cmlfX0R4Z2lyTnlHRllTbjVrNkw1VUFnekxxUmFTQUNF?oc=5",
      "time": "2026-12-16 03:00",
      "source": "工商時報"
-    },
-    {
-     "title": "投信基金規模 主動台股ETF逆勢稱冠 11月增逾647億！ - 工商時報",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wNlVrY1pwNF9xQ01DcF9jY0JybjNpdEVPQ3M3U2Z1TE9Gd0xObXp4R2Y5eVl1MnJpak9oUjNJY1FPQ0JJM2xsUlZOSVVBUWVhYnBnNWdjM2dLckNoejQw?oc=5",
-     "time": "2026-12-16 03:00",
-     "source": "工商時報"
-    },
-    {
-     "title": "台指期狂瀉千點- 日報 - 工商時報",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JYmFVSTBZVHFSRGFrbnV1bWtiU3NFWmdqa2JIUjNvRkxUZTNjbDZ2ZU5nNmY5ajdmLWhpN3pOSUo1VG9mVDVjRG1tR1FfQ2lxQW5Oc0JUNHdIYU1XQzAw?oc=5",
-     "time": "2026-12-16 03:00",
-     "source": "工商時報"
-    },
-    {
-     "title": "主動式ETF期貨上市掌握多空行情- 日報 - 工商時報",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyQ0VKZFQ1SWhleXhhc0pIeHNURnpGbk5CNk9tWXA0WkswWVF5b1lVRzhMMllTQ1FSNW5JQzBISUV3ai1MUjF4Z2pZUl9YM2JsRlJjMmtZM1Zab3J3X3NB?oc=5",
-     "time": "2026-12-16 03:00",
-     "source": "工商時報"
-    },
-    {
-     "title": "台達電、鴻海營收亮眼- 日報 - 工商時報",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TckJIcy1DNDZFNXlNaEdiX3R0VW5SQm9PSGV2dWN2aHE5cC1KWXFtNWhVeFBkVzI1Y2lCVTRSbGI4Rkdiek9RMXFmUHk5OGRwSlNhTEl6VG83YjdnX0pj?oc=5",
-     "time": "2026-12-16 03:00",
-     "source": "工商時報"
-    },
-    {
-     "title": "雲端營收暴增甲骨文財報驚豔- 日報 - 工商時報",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TTE9FNWJOMmhHNmJYelQ1MWV3RG1ZdnhBbmxaLWpSS2tmQXJLeTIxcllYbDU0NkxrSlVWOHhlNXM5Y3ZtMEVxdmpVZGpKNnU0bGtDWXR1dEVOcnRMZ3VR?oc=5",
-     "time": "2026-12-16 03:00",
-     "source": "工商時報"
-    },
-    {
-     "title": "台積德州設廠闖關州長審查- 日報 - 工商時報",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFRFpEeXRSMTc2NnB4ZzBaQzRGN0l2UmtEMllTb3F2Mm0xdlUtODl5U0pnbDcteFhubENMUFNWU2ZvWFN4YmRKUFpSNW1kVm5raXR4TldITGtqMGE0cjNF?oc=5",
-     "time": "2026-12-16 03:00",
-     "source": "工商時報"
-    },
-    {
-     "title": "台股持續籠罩沉重賣壓 八檔股價創高股 展現防禦力 - 經濟日報",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ua1Bub2I5bmFfSkcwZmJkbTJOYmdMUmhoWW9lRTFpbHVUbS1pVlZfMC01TkxjX2xkWDhuSi00Y2lpTWE1QzRLeDZDckVEV2dzZnNTVW5VZm53Q3pCRDdJ0gFfQVVfeXFMTW5rUG5vYjluYV9KRzBmYmRtMk5iZ0xSaGhZb2VFMWlsdVRtLWlWVl8wLTVOTGNfbGRYOG5KLTRjaWlNYTVDNEt4NkNyRURXZ3Nmc1NVblVmbndDekJEN0k?oc=5",
-     "time": "2026-12-16 02:42",
-     "source": "經濟日報"
-    },
-    {
-     "title": "主動式台股ETF逆勢吸金| 存股族愛ETF | 股市 - UDN",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SLVdyeEtUX2pnY0Q3MUZrV0tjRGRlZm0xTTJjZDZxdV9BbEViWWpjbUFINTZfelJPLXZyY3EwTGNlZGx0M2hkaC1PLTAyUi1MWVlB?oc=5",
-     "time": "2026-12-16 01:48",
-     "source": "UDN"
     }
    ],
    "國際與總經": [
     {
-     "title": "〈能源盤後〉中國數據疲弱、供應過剩壓過航運攻擊 原油跌至8月低點 布油失守84美元",
-     "link": "https://news.cnyes.com/news/id/6694773",
-     "time": "2026-12-16 05:20",
+     "title": "川普稱跳探戈需要兩人！澤倫斯基「願下台」換俄烏和平",
+     "link": "https://news.cnyes.com/news/id/6694792",
+     "time": "2026-12-16 07:26",
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "〈紐約匯市〉美元徘徊近一年高點 市場靜待各大央行決策",
-     "link": "https://news.cnyes.com/news/id/6694658",
-     "time": "2026-12-16 05:00",
+     "title": "比特幣恐再暴跌94%？美證券經紀人：恐下探3000美元、微策略也難倖存",
+     "link": "https://news.cnyes.com/news/id/6693895",
+     "time": "2026-12-16 07:10",
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "黃仁勳為何能在12天內復職？《紐時》揭川普幕後運作",
-     "link": "https://news.cnyes.com/news/id/6692873",
-     "time": "2026-12-16 04:51",
+     "title": "川普才說中國很快就有好晶片！海光發表AI新品 算力達輝達B300六至七成",
+     "link": "https://news.cnyes.com/news/id/6694781",
+     "time": "2026-12-16 07:07",
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "【袁志峰專欄】中國11月經濟數據遜預期",
-     "link": "https://news.cnyes.com/news/id/6694714",
-     "time": "2026-12-16 04:50",
+     "title": "〈貴金屬盤後〉黃金獲逢低買盤支撐上漲 升息疑慮縈繞不散",
+     "link": "https://news.cnyes.com/news/id/6694318",
+     "time": "2026-12-16 06:54",
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "盤中速報 - 輝瑞(PFE-US)大跌5.01%，報26.56美元",
-     "link": "https://news.cnyes.com/news/id/6694777",
-     "time": "2026-12-16 04:14",
-     "source": "鉅亨網・國際股"
-    },
-    {
-     "title": "川普把G20變實境秀！連自己閉眼都入鏡 吃午餐才請媒體離場",
-     "link": "https://news.cnyes.com/news/id/6694772",
-     "time": "2026-12-16 03:20",
+     "title": "今年美股漲幅剩不到4% 華爾街卻敢喊明年漲20%！來自三大底氣",
+     "link": "https://news.cnyes.com/news/id/6693600",
+     "time": "2026-12-16 06:50",
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "川普G20演說稱讚魏哲家了不起- 日報 - 工商時報",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85RmJEVlJ3R05UQ0JoTTd6eDFkLTlvU1AwamowUzAzWXgyQVZjLVZZTzlFMHlvVlMwOG9sMUo5YWd5TG9OaGpSeWJ4MVBZYndGY0I0ZmR3N0tJb01fLWNN?oc=5",
-     "time": "2026-12-16 03:00",
-     "source": "工商時報"
-    },
-    {
-     "title": "日銀料升息1碼日圓有撐- 日報 - 工商時報",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CWkkzWEtZNkVLU1N1bEhXUUV6d2FpeDY4Q2lFaVBxZkw4Mmh2UmdEVzF4ckZieVJfTzAwNHNkT2N5YnVrYnNHcE5PM1cxT1lBMzJQUVJZbU9XRkJzMDRV?oc=5",
-     "time": "2026-12-16 03:00",
-     "source": "工商時報"
-    },
-    {
-     "title": "黃金市場的狀態轉換- 日報 - 工商時報",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tNEQ0bnRmcEVSUndaVUc3ck1ZbGJ1T25tSEZ1Z0ZXbUxVM1RtTTlpMHlqdk9XSUZ0V0hGUGZqODhxSmthUm1ZMHd3d2haMjhncS1TTG5GLWlzRUpDaHkw?oc=5",
-     "time": "2026-12-16 03:00",
-     "source": "工商時報"
-    },
-    {
-     "title": "通膨恐到2029年才降回2%！Fed三把手：明年可能還要升息",
-     "link": "https://news.cnyes.com/news/id/6694769",
-     "time": "2026-12-16 02:46",
+     "title": "川普盛讚G20《多羅宣言》！力挺鬆綁監管、擴大取得關鍵礦產",
+     "link": "https://news.cnyes.com/news/id/6694790",
+     "time": "2026-12-16 06:31",
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "租資料中心還要幫房東付利息？Anthropic傳分攤52.5億美元發債成本",
-     "link": "https://news.cnyes.com/news/id/6694749",
-     "time": "2026-12-16 01:30",
+     "title": "特斯拉股價走揚 FSD獲准進軍歐洲市場",
+     "link": "https://news.cnyes.com/news/id/6694775",
+     "time": "2026-12-16 06:30",
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "Cloudflare拿下86億美元AI大單！簽下7年合約、股價今年飆漲58%",
-     "link": "https://news.cnyes.com/news/id/6693594",
-     "time": "2026-12-16 00:10",
+     "title": "美股回檔只是表象？高盛曝「剔除AI股反而漲3%」",
+     "link": "https://news.cnyes.com/news/id/6693844",
+     "time": "2026-12-16 06:20",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "AI資料中心重稅來了？美民主黨提案10年徵4410億美元",
+     "link": "https://news.cnyes.com/news/id/6694783",
+     "time": "2026-12-16 06:12",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "〈美股盤後〉道瓊重挫超780點、那指雙雙吐光今年漲幅！輝達跌破120美元 創逾一年半新低",
+     "link": "https://news.cnyes.com/news/id/6694704",
+     "time": "2026-12-16 06:00",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "抄底散戶集體被套！為何美股年末行情「爽約」？耶誕老人不來了？",
+     "link": "https://news.cnyes.com/news/id/6694712",
+     "time": "2026-12-16 06:00",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "大摩喊美股第2次上車機會來了！Fed最鷹時刻已過 兩大族群有望回穩",
+     "link": "https://news.cnyes.com/news/id/6693726",
+     "time": "2026-12-16 05:50",
      "source": "鉅亨網・頭條"
     }
    ],
    "其他財經": [
+    {
+     "title": "輝達股價恐還沒跌完！美銀示警：企業醜聞後一年仍難跑贏大盤",
+     "link": "https://news.cnyes.com/news/id/6693595",
+     "time": "2026-12-16 07:40",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "Anthropic漲近5%盤中創新高 更多分析師喊出高目標價",
+     "link": "https://news.cnyes.com/news/id/6694776",
+     "time": "2026-12-16 07:20",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "12月16日重要財經行事曆 - 經濟日報",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRSHcwdDJ4NC1DaWxKcE45NzFzdk9veUxyX1AtaF9rZk0wMm5yd3c3NzQwaThLMWtLNjR4NTdpSDhBenJpYm5LOWpDZ2VzU1htS1hGNGtOSnRsQdIBX0FVX3lxTE9zYWVfU3dSS0RhT2dsVlJMWFZVall1NGJaZWxuUERMSkZBbWhYM1IwcVJwRk0tSmlRRXdtRHM1R0ZmaGZHTWhSSFhWNEVmUFhhV1FXcWlRTkpRSTNVaHlJ?oc=5",
+     "time": "2026-12-16 06:40",
+     "source": "經濟日報"
+    },
+    {
+     "title": "巴西未背書G20仍發宣言 打破全員共識慣例《多拉爾宣言》不提氣候也未點名烏克蘭與伊朗",
+     "link": "https://news.cnyes.com/news/id/6694787",
+     "time": "2026-12-16 06:40",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "鉅亨速報 - Factset 最新調查：Rhythm Pharmaceuticals Inc.RYTM-US的目標價調降至135元，幅度約4.59%",
+     "link": "https://news.cnyes.com/news/id/6694789",
+     "time": "2026-12-16 06:15",
+     "source": "鉅亨網・國際股"
+    },
     {
      "title": "標普500全年收紅機率降至7成 道瓊今年轉跌",
      "link": "https://news.cnyes.com/news/id/6694660",
@@ -379,40 +409,10 @@
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "鉅亨速報 - Factset 最新調查：Nebius Group N.V. Class A(NBIS-US)EPS預估下修至-1.15元，預估目標價為207.50元",
-     "link": "https://news.cnyes.com/news/id/6694780",
-     "time": "2026-12-16 04:15",
-     "source": "鉅亨網・國際股"
-    },
-    {
      "title": "傳普丁告訴幕僚：有信心6月前拿下整個頓巴斯！屆時再來談停戰",
      "link": "https://news.cnyes.com/news/id/6694771",
      "time": "2026-12-16 04:10",
      "source": "鉅亨網・頭條"
-    },
-    {
-     "title": "經濟日報社論／風電在地化 下一步資本在地化 - UDN",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94TWI4OC1tNEd6VEloMV91QnNTUi1WcXhkQnRoSlNwNUlROW1sRHFRMy12aGVjUElldG1hT0VWZElkazhVUHlXTk5vSkNsWmxR0gFWQVVfeXFMTW1sUjlvX19uelFZYkdqTFQ0cmdMbm1jZlFrcjZtaTBoV3YwWWhhbkFCUUl1U0s4Uy1CX0dYV0JkYlhLYWxHcURxTThvM2VOMTU0WlVSQnc?oc=5",
-     "time": "2026-12-16 03:05",
-     "source": "UDN"
-    },
-    {
-     "title": "台幣貶不停 探 33.2 元 - 經濟日報",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WaTJnV243M094dm5ya3NuVXBjSlA5eGt6cTJyempaYWpzb21SZXg5ckdUYjN1bHZRMXZMZC1QM0FlMUNlSjBxN1NuWXczZWZYU25lRjQyaGh4d9IBX0FVX3lxTE1nWVRVbF9DN3FQYlNYMWJkc1pVTFY1M1F3RWw4aVdaTktXa2dqM2NRVHZrQzFtMlFXbjZjMXg4TGZPYXlEcnhFd01tbmtaZjNWcncxZVprYTlTWE9Db3dj?oc=5",
-     "time": "2026-12-16 03:03",
-     "source": "經濟日報"
-    },
-    {
-     "title": "甲骨文盤中飆10%！分析師：烏雲開始散去",
-     "link": "https://news.cnyes.com/news/id/6694770",
-     "time": "2026-12-16 03:02",
-     "source": "鉅亨網・頭條"
-    },
-    {
-     "title": "年終作帳行情選股回歸基本面- 日報 - 工商時報",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Bc1YwRHdoMTBwLVpJOWlxNmNya1IzckduXzlqSWNHWGxuaDJ5TldxN1dhSllNZTRQWk5HOGRqMXZueE5BbnNLN2pVY0p5WXZxSDFYWkRUdjZxdDFoblVN?oc=5",
-     "time": "2026-12-16 03:00",
-     "source": "工商時報"
     }
    ]
   },
@@ -686,9 +686,9 @@
     },
     "currency": "USD"
    },
-   "fx": 33.09,
-   "equiv": 2100.75,
-   "premium": 5.04
+   "fx": 33.1,
+   "equiv": 2101.44,
+   "premium": 5.07
   },
   "errors": []
  },
