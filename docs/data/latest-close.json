@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
  "mode": "close",
- "generated_at": "2026-12-16 18:12",
+ "generated_at": "2026-12-16 18:17",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
@@ -430,18 +430,36 @@
     36899
    ],
    "last": [
-    "2026-12-16 18:03:00+08:00",
+    "2026-12-16 18:18:00+08:00",
     36984
    ],
    "high": 37064,
    "low": 36887,
-   "points": 183
+   "points": 198
   },
   "prev": 36914
  },
  "tw_news": {
   "groups": {
    "台股": [
+    {
+     "title": "第3大台股ETF00919大換股！新增這8檔成分股 - 自由時報",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51Q3Q5ZURoS1V1WFR4Z0pON3o3SDIyREJWNEFOM25NeVd3SUcyYVVLNXI5SGFsUE93Njk0VzZvM3laVmVRMElIdzNsVmxtVEpDMTZ0STJGWmM?oc=5",
+     "time": "2026-12-16 18:11",
+     "source": "自由時報"
+    },
+    {
+     "title": "三大法人小撒43億元回歸！台股掉到34K後大V轉收復3萬6 股民嚇：兩個字 大中計 - Yahoo股市",
+     "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxNZE41aVN1cmRfYl9CUjZCdk90Mk94QXkya1lfcXB6dENoY2k4blBzbHdQZ3NqaTh2ZG0tY1BnT0ZkWXNPQ1I0ajdSbDA3UmJpUXBaV29qWENTZFM1U0ZnYVpWZnpyUDMteWpxOWNmc250aEd0M2I5RWtTOUNKNWlYTjNzekV6SlNNUVVSbWFWZWdva2xTcUlmSVNhajNRX01Sd1JRV04yd3BZZEpmZU5CcHdwRk1SbVg5QUNoVjdNWEd4MW5ZbWZ0ZDJmRzhmTXVJRWZ0azZEcm5WcFlscGZQRXJJLXZTOUxXYloyUUdmQldkdndsU3RHNHBmNkxPb09QRHgwcVdYc2J5aHB5cUpENlQ5elRjUS1GTnM3ZjNzVFZRbjZPMEhRa3JZbW02MUIxWWlTQjR4V0llUEZHVm1JX0Y2UEl4UmNJQ2dYbGtKaFVzUWxpNndQUDhKZHBiMEMweWpaekxaZnUzQVJKU1NweGxLRWVlNDQxazQxLTlNSVI1QkpLLXJLbnk5cHY5UGthS2Rxa0lBdHFUQm1RWDJZczJMZVJmem5MTVMtQUh5LTE0YlZaVWRLT0dTd3JIVDAxY0htTmthWQ?oc=5",
+     "time": "2026-12-16 18:08",
+     "source": "Yahoo股市"
+    },
+    {
+     "title": "台股三波殺盤累跌2.9萬點！散戶為何「越攤越貧」？阮慕驊點破關鍵 - Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxPU3R3Tmh6ZDAxcnZweEpRbTBZb0M1ZTVSMEYtZ1F3VWJPMmRaVTg3dkZfNnNhbWNJTXhlRExwalV2eWo1ZTN5MUNjLWUwTWZsVHI3ZTVMWlBnS1NEN29yMnVDTWROVGl4TENGbGl0Z1dsbkhsT3ZXQjJqODRLYkIyX2NwcUEwWXlaWEF0dElROUVsNlo5ZTh6bGxxUnI3TE1aM21uaDJTVy1oWFZ3RlhTMlJlMUprNWlyZFpkQWdrWjYyTDNMbUpDRVdFSGl5OEpSUjQ0cURsNlU5LXZ2eFlaWW5hUHlXUHM2QW0td0pXUzBoUUZOZlotYWJMb1VSZ1pJMGdQOENYQW1HajBROWdYeEt2WmUzSDQ1NzdhbFRJYjM2bFY4dndMN3ZfUWQwVUdMc3Z5ejFZN09wVGIyX2IxdFJIMURJcmtLS3N4UXdKbHV4ZGxUakR4dHpfQ1dqUWNrbS1DUGNzOXZEWkpwQ014c3dadkxlNnhzalNvX05oaWUxS1ZmYjdJ?oc=5",
+     "time": "2026-12-16 18:08",
+     "source": "Yahoo新聞"
+    },
     {
      "title": "華城明年AIDC營收比重逾2成 訂單能見度看至2030年",
      "link": "https://news.cnyes.com/news/id/6684685",
@@ -513,24 +531,6 @@
      "link": "https://news.cnyes.com/news/id/6695114",
      "time": "2026-12-16 17:25",
      "source": "鉅亨網・台股"
-    },
-    {
-     "title": "台股V轉全因巴逆逆「當小丑」？本人心碎嘆：好痛苦 - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOUmFKLV9EVlZtLXY2LWhfT2w5NWYxbnBscVgyWlNJVDBGQzFFSDNPMVEteGp0SU13emtNcHFjdVRwWTNkUnQ3M2JnelA0bkJvc3c5X0ZZX1o3SmlFQWhLa3YtN3hJMl9aZnVkd2paSDBPSTU0U1hDd3N2NHowWmtVb1BqU3dhRXFScERUaTBfNnQzN1I5RnNnbjRoN0padUhBM0czQUgyR1dSc0dhSy11UXhPcU55eGN1QllwLWhRZFFFb0Jmb0xGbVFIb0lqSVgzeEgtdTQyUVJwZmFFby1NSGlwT1ZWbXlIeWJNMENqcmFXLWhZWEtoQWdyNTdTQmhiMlFnXzNpZEg5TkRqYUJMcHN5LUJLTG1CWDJRdUhPYlNhdzFHMW5GYjJSU3ZvUTBMdXpxb21XSUZBQXBfR29WU3dQTVE?oc=5",
-     "time": "2026-12-16 17:23",
-     "source": "Yahoo股市"
-    },
-    {
-     "title": "規模第三大台股 ETF 00919換股八進八出 新增威剛、技嘉等 剔除中信金 - UDN",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nRllEN1FERXE4aUNMTEhGMTMzVUphVUg4czJyb3QwT3ZsTUIyaDBqZWV1WHdWckhzeE5Jc3R2VW1KSUVSR0lZc0ZpYTZsRjYxLTlN0gFYQVVfeXFMTV9peG8xMlhsWHZkazJCa0xXWUJTeElPN01EMkk0VnBWUkJTVmJCbVg3NWlMVWk1OF9UWFRZQUxWWlVDYmxrUHhFTEI0UE55UW8taUI5OUFrUg?oc=5",
-     "time": "2026-12-16 17:22",
-     "source": "UDN"
-    },
-    {
-     "title": "00919、00713等7檔台股 ETF 新成分股一次看 - UDN",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MUmVIa0xYVnp5MmVhdTdZaXh0MWgta2pRN0lpTTRWY2FCZkU5aDVBUEhKZVR5bnExWFR3NUx2VVFYSXdoZlNxTFBGWUFReDdSWTF30gFYQVVfeXFMT0lMR3ZTM3d5VjFvZW00NVJpQjhPN0lURTdTMGZ1ZXdpZHhiUFJnUUtNN1drV05QSVU5UEJHS3VLSnFXWE5KWmlxbEpoWlR3dUhaYko1V0hLdA?oc=5",
-     "time": "2026-12-16 17:16",
-     "source": "UDN"
     }
    ],
    "國際與總經": [
