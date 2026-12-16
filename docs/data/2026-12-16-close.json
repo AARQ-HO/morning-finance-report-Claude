@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
  "mode": "close",
- "generated_at": "2026-12-16 21:24",
+ "generated_at": "2026-12-16 21:30",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
@@ -430,18 +430,24 @@
     36899
    ],
    "last": [
-    "2026-12-16 21:26:00+08:00",
-    37194
+    "2026-12-16 21:31:00+08:00",
+    37176
    ],
    "high": 37257,
    "low": 36844,
-   "points": 386
+   "points": 391
   },
   "prev": 36914
  },
  "tw_news": {
   "groups": {
    "台股": [
+    {
+     "title": "一次抽血可篩查100種癌症 美國FDA批准Grail血液檢測產品上市",
+     "link": "https://news.cnyes.com/news/id/6695180",
+     "time": "2026-12-16 21:26",
+     "source": "鉅亨網・頭條"
+    },
     {
      "title": "道瓊、那指今年漲幅全吐光！台股大漲27.3% 居19項指數之首",
      "link": "https://news.cnyes.com/news/id/6695147",
@@ -501,12 +507,6 @@
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91NEFhanEtSkh1NGlvdjVvMGx6eUgxT2JTT0RGQld0UUhFMm05UkpFbm5VeGZ4WHJ1VVJPNjJKOE1PLTVtSWNBVkZ0WXduc3RldHQwZzR6UUtDbUtPMVJxVmxQSXk?oc=5",
      "time": "2026-12-16 19:25",
      "source": "鏡週刊Mirror Media"
-    },
-    {
-     "title": "台股3檔明起「關禁閉」！處置期一次看 這飆股6天漲逾38％入列 - TVBS新聞",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1CQnZDdHlkeS1DbUdncDZvUXF6b0tqLUozTmhrVkgyUUhhbmkyVjVfT20weW1tOGUzbmNCeE14QkxzMWtEbVYyczlmQzNmdw?oc=5",
-     "time": "2026-12-16 19:24",
-     "source": "TVBS新聞"
     },
     {
      "title": "12／16台股雷達｜麗臺、創意順勢攻漲停 「這檔」重挫逾5成 - 工商時報",
