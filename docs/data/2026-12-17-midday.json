@@ -1,0 +1,645 @@
+{
+ "date": "2026-12-17",
+ "mode": "midday",
+ "generated_at": "2026-12-17 10:32",
+ "timezone": "Asia/Taipei",
+ "morning_optimism": {
+  "market": {
+   "score": 95,
+   "label": "很樂觀",
+   "reason": "台指期夜盤漲2.53%、費半漲6.0%、那指漲1.47%、台積電 ADR 漲5.04%，四項全面上漲，程式算出的分數已到上限95分。美元衝21個月高點、Fed 調查顯示通膨壓力未退是隱憂，但不足以扭轉方向，不調整。"
+  },
+  "sectors": [
+   {
+    "name": "記憶體",
+    "score": 95,
+    "label": "很樂觀",
+    "reason": "美光漲7.87%、威騰漲11.06%，平均漲9.47%；昨天華邦電已攻上漲停。美光即將公布財報，但有大行降評，財報後波動可能放大。"
+   },
+   {
+    "name": "AI 伺服器",
+    "score": 95,
+    "label": "很樂觀",
+    "reason": "美超微漲9.25%、戴爾漲8.18%、輝達漲3.41%，平均漲6.94%，AI 股重新轉強。"
+   },
+   {
+    "name": "半導體",
+    "score": 95,
+    "label": "很樂觀",
+    "reason": "費半漲5.99%、超微漲9.3%、台積電 ADR 漲5.04%；新聞也提到 SpaceX 與博通合作自研 AI 晶片、擬交台積電代工。"
+   },
+   {
+    "name": "航運",
+    "score": 68,
+    "label": "偏樂觀",
+    "reason": "美森漲2.78%、以星航運漲1.8%，平均漲2.29%。"
+   },
+   {
+    "name": "塑化・油價",
+    "score": 66,
+    "label": "偏樂觀",
+    "reason": "西德州原油漲3.54%（中東情勢未緩加上跌深反彈），美國能源股 ETF 漲0.4%。"
+   }
+  ]
+ },
+ "tw_market": {
+  "twii": {
+   "symbol": "^TWII",
+   "name": "加權指數",
+   "price": 38161.33,
+   "prev": 36866.52,
+   "chg": 1294.81,
+   "pct": 3.51,
+   "date": "2026-12-17 10:12",
+   "trend": {
+    "first": [
+     "2026-12-17 09:00:00+08:00",
+     37953.76953125
+    ],
+    "last": [
+     "2026-12-17 10:12:45+08:00",
+     38161.328125
+    ],
+    "high": 38283.80859375,
+    "low": 37953.76953125,
+    "points": 16
+   },
+   "high": 38283.81,
+   "low": 37953.77
+  },
+  "rows": [
+   {
+    "symbol": "2330.TW",
+    "name": "台積電",
+    "price": 2085.0,
+    "prev": 2020.0,
+    "chg": 65.0,
+    "pct": 3.22,
+    "date": "2026-12-17 10:12",
+    "trend": {
+     "first": [
+      "2026-12-17 09:00:00+08:00",
+      2075.0
+     ],
+     "last": [
+      "2026-12-17 10:12:46+08:00",
+      2085.0
+     ],
+     "high": 2095.0,
+     "low": 2075.0,
+     "points": 16
+    },
+    "high": 2095.0,
+    "low": 2075.0
+   },
+   {
+    "symbol": "2317.TW",
+    "name": "鴻海",
+    "price": 216.0,
+    "prev": 212.0,
+    "chg": 4.0,
+    "pct": 1.89,
+    "date": "2026-12-17 10:12",
+    "trend": {
+     "first": [
+      "2026-12-17 09:00:00+08:00",
+      214.5
+     ],
+     "last": [
+      "2026-12-17 10:12:48+08:00",
+      216.0
+     ],
+     "high": 217.0,
+     "low": 214.5,
+     "points": 16
+    },
+    "high": 217.0,
+    "low": 214.5
+   },
+   {
+    "symbol": "2454.TW",
+    "name": "聯發科",
+    "price": 3625.0,
+    "prev": 3510.0,
+    "chg": 115.0,
+    "pct": 3.28,
+    "date": "2026-12-17 10:12",
+    "trend": {
+     "first": [
+      "2026-12-17 09:00:00+08:00",
+      3620.0
+     ],
+     "last": [
+      "2026-12-17 10:12:41+08:00",
+      3625.0
+     ],
+     "high": 3655.0,
+     "low": 3600.0,
+     "points": 16
+    },
+    "high": 3655.0,
+    "low": 3600.0
+   },
+   {
+    "symbol": "2308.TW",
+    "name": "台達電",
+    "price": 1020.0,
+    "prev": 971.0,
+    "chg": 49.0,
+    "pct": 5.05,
+    "date": "2026-12-17 10:12",
+    "trend": {
+     "first": [
+      "2026-12-17 09:00:00+08:00",
+      1010.0
+     ],
+     "last": [
+      "2026-12-17 10:12:32+08:00",
+      1020.0
+     ],
+     "high": 1025.0,
+     "low": 1000.0,
+     "points": 16
+    },
+    "high": 1025.0,
+    "low": 1000.0
+   },
+   {
+    "symbol": "2382.TW",
+    "name": "廣達",
+    "price": 274.0,
+    "prev": 264.0,
+    "chg": 10.0,
+    "pct": 3.79,
+    "date": "2026-12-17 10:12",
+    "trend": {
+     "first": [
+      "2026-12-17 09:00:00+08:00",
+      270.5
+     ],
+     "last": [
+      "2026-12-17 10:12:39+08:00",
+      274.0
+     ],
+     "high": 275.5,
+     "low": 270.5,
+     "points": 16
+    },
+    "high": 275.5,
+    "low": 270.5
+   }
+  ],
+  "errors": []
+ },
+ "tw_sectors": {
+  "sectors": [
+   {
+    "name": "航運",
+    "avg_pct": 5.53,
+    "members": [
+     {
+      "symbol": "2603.TW",
+      "name": "長榮",
+      "price": 253.0,
+      "pct": 3.9
+     },
+     {
+      "symbol": "2609.TW",
+      "name": "陽明",
+      "price": 58.7,
+      "pct": 5.39
+     },
+     {
+      "symbol": "2615.TW",
+      "name": "萬海",
+      "price": 99.8,
+      "pct": 7.31
+     }
+    ]
+   },
+   {
+    "name": "半導體",
+    "avg_pct": 5.37,
+    "members": [
+     {
+      "symbol": "2330.TW",
+      "name": "台積電",
+      "price": 2085.0,
+      "pct": 3.22
+     },
+     {
+      "symbol": "2303.TW",
+      "name": "聯電",
+      "price": 86.7,
+      "pct": 4.96
+     },
+     {
+      "symbol": "3711.TW",
+      "name": "日月光",
+      "price": 531.0,
+      "pct": 7.93
+     }
+    ]
+   },
+   {
+    "name": "電動車",
+    "avg_pct": 4.98,
+    "members": [
+     {
+      "symbol": "2201.TW",
+      "name": "裕隆",
+      "price": 23.0,
+      "pct": 0.0
+     },
+     {
+      "symbol": "1536.TW",
+      "name": "和大",
+      "price": 37.75,
+      "pct": 9.9
+     },
+     {
+      "symbol": "2308.TW",
+      "name": "台達電",
+      "price": 1020.0,
+      "pct": 5.05
+     }
+    ]
+   },
+   {
+    "name": "塑化・油價",
+    "avg_pct": 4.75,
+    "members": [
+     {
+      "symbol": "1301.TW",
+      "name": "台塑",
+      "price": 56.5,
+      "pct": 4.24
+     },
+     {
+      "symbol": "1303.TW",
+      "name": "南亞",
+      "price": 210.0,
+      "pct": 7.14
+     },
+     {
+      "symbol": "6505.TW",
+      "name": "台塑化",
+      "price": 72.0,
+      "pct": 2.86
+     }
+    ]
+   },
+   {
+    "name": "蘋果供應鏈",
+    "avg_pct": 3.6,
+    "members": [
+     {
+      "symbol": "2317.TW",
+      "name": "鴻海",
+      "price": 216.0,
+      "pct": 1.89
+     },
+     {
+      "symbol": "4938.TW",
+      "name": "和碩",
+      "price": 81.6,
+      "pct": 2.26
+     },
+     {
+      "symbol": "3008.TW",
+      "name": "大立光",
+      "price": 4320.0,
+      "pct": 6.67
+     }
+    ]
+   },
+   {
+    "name": "鋼鐵・原物料",
+    "avg_pct": 3.27,
+    "members": [
+     {
+      "symbol": "2002.TW",
+      "name": "中鋼",
+      "price": 17.15,
+      "pct": 1.18
+     },
+     {
+      "symbol": "2027.TW",
+      "name": "大成鋼",
+      "price": 46.75,
+      "pct": 5.77
+     },
+     {
+      "symbol": "1605.TW",
+      "name": "華新",
+      "price": 28.75,
+      "pct": 2.86
+     }
+    ]
+   },
+   {
+    "name": "記憶體",
+    "avg_pct": 3.02,
+    "members": [
+     {
+      "symbol": "2408.TW",
+      "name": "南亞科",
+      "price": 310.0,
+      "pct": 3.33
+     },
+     {
+      "symbol": "2344.TW",
+      "name": "華邦電",
+      "price": 105.0,
+      "pct": 2.44
+     },
+     {
+      "symbol": "2337.TW",
+      "name": "旺宏",
+      "price": 62.8,
+      "pct": 3.29
+     }
+    ]
+   },
+   {
+    "name": "AI 伺服器",
+    "avg_pct": 2.62,
+    "members": [
+     {
+      "symbol": "2382.TW",
+      "name": "廣達",
+      "price": 274.0,
+      "pct": 3.79
+     },
+     {
+      "symbol": "3231.TW",
+      "name": "緯創",
+      "price": 142.5,
+      "pct": -0.35
+     },
+     {
+      "symbol": "6669.TW",
+      "name": "緯穎",
+      "price": 1590.0,
+      "pct": 5.65
+     },
+     {
+      "symbol": "2356.TW",
+      "name": "英業達",
+      "price": 40.4,
+      "pct": 1.38
+     }
+    ]
+   },
+   {
+    "name": "金融",
+    "avg_pct": 0.9,
+    "members": [
+     {
+      "symbol": "2881.TW",
+      "name": "富邦金",
+      "price": 128.0,
+      "pct": 4.49
+     },
+     {
+      "symbol": "2882.TW",
+      "name": "國泰金",
+      "price": 92.5,
+      "pct": 1.87
+     },
+     {
+      "symbol": "2891.TW",
+      "name": "中信金",
+      "price": 52.6,
+      "pct": -3.66
+     }
+    ]
+   }
+  ]
+ },
+ "tx_intraday": {
+  "trend": {
+   "first": [
+    "2026-12-16 15:01:00+08:00",
+    36899
+   ],
+   "last": [
+    "2026-12-17 10:33:00+08:00",
+    38128
+   ],
+   "high": 38386,
+   "low": 36816,
+   "points": 946
+  },
+  "prev": 36914
+ },
+ "tw_news": {
+  "groups": {
+   "台股": [
+    {
+     "title": "聯發科傳擬混搭台積CoWoS與英特爾EMIB！Google TPU v10有望率先試水溫",
+     "link": "https://news.cnyes.com/news/id/6696014",
+     "time": "2026-12-17 10:30",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "國安基金放大至2兆也不夠？台股市值飆257倍 阮清華吐操盤辛酸",
+     "link": "https://news.cnyes.com/news/id/6696367",
+     "time": "2026-12-17 10:21",
+     "source": "鉅亨網・台股"
+    },
+    {
+     "title": "〈台股開盤〉費半大漲近6%激勵 跳空飆漲逾1400點重返38K及5日線",
+     "link": "https://news.cnyes.com/news/id/6696316",
+     "time": "2026-12-17 10:01",
+     "source": "鉅亨網・台股"
+    },
+    {
+     "title": "台積電斥資226億美元赴德州建2奈米廠 擴大在美第三座生產基地",
+     "link": "https://news.cnyes.com/news/id/6696318",
+     "time": "2026-12-17 10:01",
+     "source": "鉅亨網・台股"
+    },
+    {
+     "title": "盤中速報 - 櫃買市場加權指數上漲11.63點至302.55點，漲幅4%",
+     "link": "https://news.cnyes.com/news/id/6696274",
+     "time": "2026-12-17 09:25",
+     "source": "鉅亨網・台股"
+    },
+    {
+     "title": "12/17最後上車！迎00918 第四季配息，布局2027台股AI現金流三大趨勢",
+     "link": "https://news.cnyes.com/news/id/6696262",
+     "time": "2026-12-17 09:22",
+     "source": "鉅亨網・台股"
+    },
+    {
+     "title": "台股開高漲逾千點挑戰38000點　台積電漲近3%",
+     "link": "https://www.cna.com.tw/news/afe/202612170032.aspx",
+     "time": "2026-12-17 09:12",
+     "source": "中央社・財經"
+    },
+    {
+     "title": "台股開盤漲621.33點",
+     "link": "https://www.cna.com.tw/news/afe/202612170030.aspx",
+     "time": "2026-12-17 09:04",
+     "source": "中央社・財經"
+    },
+    {
+     "title": "台積電前進德州設2奈米廠　超微、蘋果等客戶齊喊讚",
+     "link": "https://www.cna.com.tw/news/afe/202612170022.aspx",
+     "time": "2026-12-17 08:14",
+     "source": "中央社・財經"
+    },
+    {
+     "title": "台積電德州設2奈米廠　魏哲家：回應強勁結構需求",
+     "link": "https://www.cna.com.tw/news/afe/202612170020.aspx",
+     "time": "2026-12-17 08:10",
+     "source": "中央社・財經"
+    },
+    {
+     "title": "營收速報 - 2026年12月17日台股中小型公司11月營收一覽（新增20家）",
+     "link": "https://news.cnyes.com/news/id/6696118",
+     "time": "2026-12-17 07:55",
+     "source": "鉅亨網・台股"
+    },
+    {
+     "title": "費半勁揚近6%　法人：台股留意5日線反壓",
+     "link": "https://www.cna.com.tw/news/afe/202612170018.aspx",
+     "time": "2026-12-17 07:53",
+     "source": "中央社・財經"
+    }
+   ],
+   "國際與總經": [
+    {
+     "title": "精誠AGP計畫 將日本列入國際市場發展重點",
+     "link": "https://news.cnyes.com/news/id/6696324",
+     "time": "2026-12-17 10:03",
+     "source": "鉅亨網・台股"
+    },
+    {
+     "title": "旺季賺股息、淡季收債息！00983T台美股債動態切換　開啟高股息3.0時代",
+     "link": "https://news.cnyes.com/news/id/6694956",
+     "time": "2026-12-17 10:00",
+     "source": "鉅亨網・台股"
+    },
+    {
+     "title": "美國司法部遭AI網路攻擊 微軟IIS漏洞波及全球56國",
+     "link": "https://news.cnyes.com/news/id/6696132",
+     "time": "2026-12-17 09:35",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "路透：Anthropic洽籌170億美元資金　採購輝達晶片",
+     "link": "https://www.cna.com.tw/news/aopl/202612170038.aspx",
+     "time": "2026-12-17 09:32",
+     "source": "中央社・財經"
+    },
+    {
+     "title": "AI股跌成這樣私募還在衝！Databricks 再募40億美元 估值2360億美元 執行長：不急IPO",
+     "link": "https://news.cnyes.com/news/id/6696133",
+     "time": "2026-12-17 09:30",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "美哥已有自貿協定 為何還要談農產關稅？",
+     "link": "https://news.cnyes.com/news/id/6696184",
+     "time": "2026-12-17 09:20",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "高盛預警：美國衰退機率上升至20%  AI投資降溫+Fed升息拖累明年經濟",
+     "link": "https://news.cnyes.com/news/id/6696193",
+     "time": "2026-12-17 09:15",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "中國電動車橫掃東南亞  唯獨越南踢鐵板遭本土主場壓制",
+     "link": "https://www.cna.com.tw/news/afe/202612170033.aspx",
+     "time": "2026-12-17 09:15",
+     "source": "中央社・財經"
+    },
+    {
+     "title": "川普出手救AI？奪版權局任命權 訓練用版權作品恐全面放行",
+     "link": "https://news.cnyes.com/news/id/6696134",
+     "time": "2026-12-17 09:10",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "荷蘭首相G20當面嗆川普！MATCH法案「很糟很糟」 ASML輸中再添變數",
+     "link": "https://news.cnyes.com/news/id/6696135",
+     "time": "2026-12-17 08:50",
+     "source": "鉅亨網・國際股"
+    },
+    {
+     "title": "中美需求雙弱 精品寒冬沒完！歐洲奢侈品股跌至4年低點 自高點回落近40%",
+     "link": "https://news.cnyes.com/news/id/6696110",
+     "time": "2026-12-17 08:40",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "價值逾2億美元輝達晶片遭竊！加州警追回2輛聯結車逮2人",
+     "link": "https://news.cnyes.com/news/id/6695995",
+     "time": "2026-12-17 08:20",
+     "source": "鉅亨網・頭條"
+    }
+   ],
+   "其他財經": [
+    {
+     "title": "東元「輕稀土高功率電動車用直驅動力系統」、「極力一體智慧整合高扭矩關節模組」雙獲台灣精品銀質獎",
+     "link": "https://news.cnyes.com/news/id/6684688",
+     "time": "2026-12-17 10:26",
+     "source": "鉅亨網・台股"
+    },
+    {
+     "title": "思科前執行長警告：未來五年內半數AI公司恐倒閉",
+     "link": "https://news.cnyes.com/news/id/6696305",
+     "time": "2026-12-17 10:16",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "2026全球百大SPA 雲品日月潭拿下全台唯一殊榮",
+     "link": "https://news.cnyes.com/news/id/6696340",
+     "time": "2026-12-17 10:10",
+     "source": "鉅亨網・台股"
+    },
+    {
+     "title": "AI風向明年大變？民主黨發布《AI權利法案》 十點監管藍圖劍指任何AI安全與資料中心爭議",
+     "link": "https://news.cnyes.com/news/id/6696182",
+     "time": "2026-12-17 10:10",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "美光財報料展現強勁成長 華爾街卻緊張不安？",
+     "link": "https://news.cnyes.com/news/id/6696078",
+     "time": "2026-12-17 10:00",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "鴻海攜手EMP設合資公司　打造波蘭首款自主研發電動車",
+     "link": "https://www.cna.com.tw/news/afe/202612170041.aspx",
+     "time": "2026-12-17 09:45",
+     "source": "中央社・財經"
+    },
+    {
+     "title": "巨大輸美暫扣令撤除　股價早盤漲停",
+     "link": "https://www.cna.com.tw/news/afe/202612170037.aspx",
+     "time": "2026-12-17 09:32",
+     "source": "中央社・財經"
+    },
+    {
+     "title": "2026前10大熱門股出爐 過半數是半導體族群",
+     "link": "https://news.cnyes.com/news/id/6696277",
+     "time": "2026-12-17 09:32",
+     "source": "鉅亨網・台股"
+    }
+   ]
+  },
+  "errors": [
+   "Google 新聞: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E5%8F%B0%E8%82%A1%20OR%20%E7%B6%93%E6%BF%9F%E6%97%A5%E5%A0%B1%20OR%20%E5%B7%A5%E5%95%86%E6%99%82%E5%A0%B1%20when%3A1d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "Google 新聞・財經: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRGx6TVdZU0JYcG9MVlJYR2dKVVZ5Z0FQAQ?hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+  ]
+ },
+ "log": [
+  "[news] Google 新聞: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E5%8F%B0%E8%82%A1%20OR%20%E7%B6%93%E6%BF%9F%E6%97%A5%E5%A0%B1%20OR%20%E5%B7%A5%E5%95%86%E6%99%82%E5%A0%B1%20when%3A1d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant | Google 新聞・財經: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRGx6TVdZU0JYcG9MVlJYR2dKVVZ5Z0FQAQ?hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+ ]
+}
