@@ -1,7 +1,7 @@
 {
  "date": "2026-12-17",
  "mode": "close",
- "generated_at": "2026-12-17 22:16",
+ "generated_at": "2026-12-17 22:27",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
@@ -424,12 +424,12 @@
     38555
    ],
    "last": [
-    "2026-12-17 22:17:00+08:00",
-    38882
+    "2026-12-17 22:27:00+08:00",
+    38893
    ],
    "high": 39028,
    "low": 38555,
-   "points": 436
+   "points": 446
   },
   "prev": 38537
  },
@@ -437,10 +437,28 @@
   "groups": {
    "台股": [
     {
-     "title": "央行升息半碼對台股影響 法人最新看法來了 - 自由時報",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14ckxxdEM4anhhRlk4cVVFYXBIdjJPcEdjZjFpcklUZFlWazc0R3c5a3FzRFhYbXhEV2JrWi1mQU40dTFSamo4WGpXdWZKemNZbzIycVRUTno?oc=5",
-     "time": "2026-12-17 22:12",
-     "source": "自由時報"
+     "title": "12月台股血洗4千點！00981A配息狠砍75% 唯「這檔」報酬逾31%勝大盤 - 三立新聞",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZOXZRWHpSZ1B4ang4emMweE9Ka01rczZsRUxSVHhidURKbEtrOFlPNWhLOFh3dDdVd1NTejZZOW1rTXZaakJvSlpwSQ?oc=5",
+     "time": "2026-12-17 22:24",
+     "source": "三立新聞"
+    },
+    {
+     "title": "今日最夯 ETF／台股吹響反攻號角 00418A 最會漲 - 經濟日報",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRXdhVVpLM3F2S1NzdjJNLWRMd1k1V21EOUhfLWJxZko3V3d2c0ZGZ2xHNVVwdHhtb2ZFNGtTS2ZQaVkzdWVaS3F5aHA4QjUtSWJFWEMtNXFscHJoUmltMUVoV0QxMkZnWHhoQnk0bnM2SmdPWVZsMlgxMk9WMlZLQdIBX0FVX3lxTE1BVXJtTkJvWTNQZFQ1NjJJeVJhUmFlVV9FVDFZazZUZ2hLY2hOOHJiUUxpUkQ4cHZ4LS1ybVlsNWkyYVhpVDA2QnpvdWlGTVF1RzBZdE8ycVVvSmRkRURj?oc=5",
+     "time": "2026-12-17 22:16",
+     "source": "經濟日報"
+    },
+    {
+     "title": "【最新消息】台股漲3.8％，金像電收718元同日現5項轉強訊號-起漲K線 - CMoney投資網誌",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV1BVMHBiWWhzeFFQQnNVN3luRTZreUY2XzRmYlpfd2lLZjFsZEU3c1owT0c1UTFIZVR5ZFRhMEtrajVsenNWdlJnNTRETzNEOE5iU2J2a2FwMXBadHdqeXRlYmhfVzVKb1dHZ2tMbEUzVU5VNFUzbm5qXzNTMnR3dW83VkI?oc=5",
+     "time": "2026-12-17 22:16",
+     "source": "CMoney投資網誌"
+    },
+    {
+     "title": "央行升息半碼對台股影響 法人最新看法來了 - 自由財經",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WeDNEcmtlUnVWREJLbWJrZURJMzBBU2h2OVVRczFmeVRVUThmM3NkVWJIYWlPVGdlRDlYTmY5N0lvRkdJU3g5Q0NQTTdTYU9UY3JISE8zVVAtclA3Ukg00gFkQVVfeXFMUF9pWHdOT3N1ZGZkLWNiektHZnF1MFAxaFRjdFNGbnAtMnpDT19WcVZPeDlSNXVNeHhQTlhWcV9zeEFaTEtrVHRnX2JGcVBBOVowZHJwRjBXcEl2cEJtbUt2bDRqNQ?oc=5",
+     "time": "2026-12-17 22:11",
+     "source": "自由財經"
     },
     {
      "title": "台股驚天V轉，落底訊號浮現！哲哲喊「跌無可跌」了：點名這13檔優質股 - Yahoo新聞",
@@ -507,24 +525,6 @@
      "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQVW1fMjZqQU5mYUNWZGdHUkFpSDRlTUg2d1NUSDBJbDc5V3BaQ1IxV1NIcmdrQUZlNFlQYVBWdHpwWXJGY3NQeHR2VUhSNGdsN0lBR0FLRDZUV01JQ3JENGlnemNSajBjNTVnTmN2SnlJUzJXWGJJMjBMNGp6aDdkdk5ocy0yWEFpeFBRUEFUU05FS3ZWd0R0X2Y4S081azNQV2lhekNzT3BOeGNWaU1CME5UZ0tkaUVKMmNZYXVUTndXMUJ4RkxLTWNBdEFnY2EydlFjbzJ6M3lFV2VYNU5zVktZOUd6SlBjRUtWdjExVWlyV2lWSVhoVXlWWEdpTlAxSnRlVG5LVlpOYkRSNm1HT21fZmItSmVlOGVpdHZhYWtSNXlFdEZhVS1PazFYYVRLUVY3WmliMGtJYjRhcno0VDNHRG9hb2Jud013SkNLa3ZXN2NjVWJRU1JnOUlEOEVNV0xpRzlEdGRlaEMyRWlDdVR4eFcxZw?oc=5",
      "time": "2026-12-17 20:22",
      "source": "Yahoo股市"
-    },
-    {
-     "title": "台灣未列美豁免名單！台積電晶背供電及製程受衝擊？經部說話了",
-     "link": "https://news.cnyes.com/news/id/6697168",
-     "time": "2026-12-17 20:20",
-     "source": "鉅亨網・台股"
-    },
-    {
-     "title": "高雄港公司2026裝櫃估達878萬TEU 明年營收可增近5億元",
-     "link": "https://news.cnyes.com/news/id/6697123",
-     "time": "2026-12-17 19:50",
-     "source": "鉅亨網・台股"
-    },
-    {
-     "title": "外資轉賣超96億元　減碼主動式ETF與金融股",
-     "link": "https://www.cna.com.tw/news/afe/202612170325.aspx",
-     "time": "2026-12-17 19:37",
-     "source": "中央社・財經"
     }
    ],
    "國際與總經": [
@@ -603,13 +603,19 @@
    ],
    "其他財經": [
     {
+     "title": "日元一度急升0.7%！日銀決策前空單回補 市場緊盯干預跡象",
+     "link": "https://news.cnyes.com/news/id/6697264",
+     "time": "2026-12-17 22:20",
+     "source": "鉅亨網・頭條"
+    },
+    {
      "title": "鉅亨速報 - Factset 最新調查：Applovin Corp - Class AAPP-US的目標價調升至485元，幅度約3.19%",
      "link": "https://news.cnyes.com/news/id/6697298",
      "time": "2026-12-17 22:15",
      "source": "鉅亨網・國際股"
     },
     {
-     "title": "盧特尼克出席參院聽證 開場聲明稱出口管制遠比拜登時期嚴格",
+     "title": "盧特尼克參院受審 華倫質問無能還是貪腐",
      "link": "https://news.cnyes.com/news/id/6697169",
      "time": "2026-12-17 22:15",
      "source": "鉅亨網・頭條"
@@ -643,12 +649,6 @@
      "link": "https://news.cnyes.com/news/id/6697211",
      "time": "2026-12-17 20:55",
      "source": "鉅亨網・台股"
-    },
-    {
-     "title": "威力彩第115101期開獎",
-     "link": "https://www.cna.com.tw/news/ahel/202612170353.aspx",
-     "time": "2026-12-17 20:53",
-     "source": "中央社・財經"
     }
    ]
   },
