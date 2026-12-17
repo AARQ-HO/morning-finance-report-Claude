@@ -1,7 +1,7 @@
 {
  "date": "2026-12-17",
  "mode": "close",
- "generated_at": "2026-12-17 16:19",
+ "generated_at": "2026-12-17 16:29",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
@@ -424,12 +424,12 @@
     38555
    ],
    "last": [
-    "2026-12-17 16:20:00+08:00",
-    38685
+    "2026-12-17 16:31:00+08:00",
+    38715
    ],
-   "high": 38685,
+   "high": 38719,
    "low": 38555,
-   "points": 80
+   "points": 91
   },
   "prev": 38537
  },
@@ -437,10 +437,16 @@
   "groups": {
    "台股": [
     {
-     "title": "外資砍96億台股照樣噴！上市櫃近1900檔齊漲 只有「這千金股」逆勢收黑 - 三立新聞",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVZjJOdFdjaGU0YjBwRW1jVHpPMEE5QnlMdm9pMGhoVVgtRWtJOTVNQklNU2ZzakNuWkUyTDBXa1BTMm1MMmxzYmVXNA?oc=5",
+     "title": "台股震盪加劇 00419A受益人逆勢成長最亮眼 - 自由時報",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzUGRabC1ULXVuTF9oNlQ2Z2hwNE5xMWhTN2dUX1pia3Rsc09rQXdhQlpOYTZ3UC1Ob3MwTnRGVzBOcEJwMDR0WlhkWnhGQXhFQjJ2b0lwbDg?oc=5",
      "time": "2026-12-17 16:19",
-     "source": "三立新聞"
+     "source": "自由時報"
+    },
+    {
+     "title": "台股今(17)天多方強勢表態| 王裕生的貼文 - 鉅亨號",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBDZUJaVm1GdnJsZk5XRC14M1RjUVBkYTl0bDdnWE9GWnZGeGxscURqd0ZSaUNaSmRzd3d2UmRUYlBqX2hBc21Yag?oc=5",
+     "time": "2026-12-17 16:16",
+     "source": "鉅亨號"
     },
     {
      "title": "台股強彈1400點 外資反手調節96億、三大法人買超129.5億元 - TradingView",
@@ -519,15 +525,15 @@
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmaVpGSmdRSVk5YWMwcG10d0J5a0hiOFJ6QlVMRXg5QUdzWTl6UG1lNlFJd3VsWkpXdDY1Q01UR2JNTkJ1Z21YTERhZHctT1Jh?oc=5",
      "time": "2026-12-17 15:15",
      "source": "UDN"
-    },
-    {
-     "title": "台股兩天狂飆2,165點！投信狂敲168億搶卡位分析師點名6大族群、直指4萬點- 證券 - 工商時報",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzTWpIeExWY0NlZnY5bU1GcDFhZXZmU2RwNEF1aXRCdDZPNHFHb1NXYkpNeGJUYlV1QUpTWEU0bmRaVEllMndvVTRZYWxsOEhZOW1iR0NSVnZHclFITHNz?oc=5",
-     "time": "2026-12-17 15:14",
-     "source": "工商時報"
     }
    ],
    "國際與總經": [
+    {
+     "title": "封關滿周年！海南自貿港首年交出高分答卷：從「零關稅」走進日常到洋浦港躍升國際樞紐",
+     "link": "https://news.cnyes.com/news/id/6696568",
+     "time": "2026-12-17 16:20",
+     "source": "鉅亨網・頭條"
+    },
     {
      "title": "〈台幣〉量縮貶值2.2分收33.12元 等待央行利率決策",
      "link": "https://news.cnyes.com/news/id/6696743",
@@ -593,15 +599,15 @@
      "link": "https://news.cnyes.com/news/id/6696449",
      "time": "2026-12-17 12:08",
      "source": "鉅亨網・國際股"
-    },
-    {
-     "title": "美國銀行股連12跌創紀錄　進入熊市引發美股多頭疑慮",
-     "link": "https://www.cna.com.tw/news/aopl/202612170093.aspx",
-     "time": "2026-12-17 11:47",
-     "source": "中央社・財經"
     }
    ],
    "其他財經": [
+    {
+     "title": "「賣掉輝達、美光！」克雷默示警獲利落空 點名SpaceX值得抱10年",
+     "link": "https://news.cnyes.com/news/id/6696414",
+     "time": "2026-12-17 16:20",
+     "source": "鉅亨網・頭條"
+    },
     {
      "title": "鉅亨速報 - Factset 最新調查：信邦(3023-TW)EPS預估上修至14.93元，預估目標價為350元",
      "link": "https://news.cnyes.com/news/id/6696741",
@@ -643,12 +649,6 @@
      "link": "https://www.cna.com.tw/news/afe/202612170183.aspx",
      "time": "2026-12-17 15:15",
      "source": "中央社・財經"
-    },
-    {
-     "title": "日本Buffalo外接SSD大降價 最高降幅6成 今年兩度漲價後策略急轉彎",
-     "link": "https://news.cnyes.com/news/id/6696565",
-     "time": "2026-12-17 15:10",
-     "source": "鉅亨網・頭條"
     }
    ]
   },
