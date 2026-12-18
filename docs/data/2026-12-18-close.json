@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "mode": "close",
- "generated_at": "2026-12-18 16:02",
+ "generated_at": "2026-12-18 16:21",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
@@ -442,12 +442,12 @@
     38732
    ],
    "last": [
-    "2026-12-20 16:03:00+08:00",
-    38860
+    "2026-12-20 16:22:00+08:00",
+    38889
    ],
    "high": 38981,
    "low": 38710,
-   "points": 63
+   "points": 82
   },
   "prev": 38729
  },
@@ -455,10 +455,28 @@
   "groups": {
    "台股": [
     {
+     "title": "注意股幾次會被處置？12/18 台股新制上路，6 天漲逾 35% 還能當沖嗎？ - 口袋證券",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJVkFWYll5ZWpEd2FNNFBWWmJlLUJadktkbzltM0JGZUVVcEdpMjZIVkc0R0k5SnRfQkYzbVpUUHZRZnNmZmJmMko5Z09RMi0xakxxdW1Db000R2dhY3NqSE9nTXNxUQ?oc=5",
+     "time": "2026-12-18 16:13",
+     "source": "口袋證券"
+    },
+    {
+     "title": "美國現貨比特幣ETF遭逢連續撤資潮 單日淨流出達8935萬美元",
+     "link": "https://news.cnyes.com/news/id/6698037",
+     "time": "2026-12-18 16:10",
+     "source": "鉅亨網・頭條"
+    },
+    {
      "title": "【即時新聞】台股受富時調整生效爆量破兆元，南亞成交金額龐大卻呈現走勢疲軟！ - CMoney投資網誌",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSEVqcUdXalJkY2NPMEpSVGdKeWhnNHZ0SV9wcUhiV0l3RlBvSWJPdWEzajRSMWZMOGxMM2J0MGIzMlFvUHJMNk9YWFBBZEw0SGRsa0w4aFVfWWFqZjgyTFI0MzMxb3Ntem5PbzMwUmNqNVJRalF5c0RzTkcxV3pYaGhCcC1XSzd1Wk9VNEY0bUY?oc=5",
      "time": "2026-12-18 15:56",
      "source": "CMoney投資網誌"
+    },
+    {
+     "title": "《台股盤後》收漲170點、月線得而復失；周K翻紅 - MoneyDJ",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNelNtemw5a0c4UGtGUVpyblNkcUdiNEE0U0FISG52Q2x6ejdWSVlac2ZOcUg3N3A4Q2lReEtUZnVpV2xCSGw3QUNla3RvZ2JQS1Q0dUJrbnBXeHRaYUNxZ3BrSE90WVIwQkxKSDJLV1R2Y0VVQWJrTU85MngzbXM0SHo0RXczMXd6NTVfbUtVVlBBbEE?oc=5",
+     "time": "2026-12-18 15:54",
+     "source": "MoneyDJ"
     },
     {
      "title": "外資回頭大買207億「台股卻漲不動」網狂問：散戶又賣飛？ - Yahoo股市",
@@ -524,24 +542,6 @@
      "title": "三星逆轉奪冠！Counterpoint：全球DRAM營收首破1兆美元 記憶體荒將持續 三巨頭壟斷88%市場",
      "link": "https://news.cnyes.com/news/id/6698053",
      "time": "2026-12-18 15:20",
-     "source": "鉅亨網・頭條"
-    },
-    {
-     "title": "外資轉買超207億！台股爆1.02兆元大量、劇震1,278點 台積電獨撐收高 - udn",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wYmQ1b19BZm9jRHNfMnppTk9OdUFEemtXT2VLcGxzUS1jekxvNmlYWV9fUzd2dnNhVXNWX1FxOVNFd0ZoTEZXOEdiYzkzdkw10gFWQVVfeXFMTUJJN19CUVNsdzFRN0Nrajhwa19JTjJxQkoyVUk5VU5JWWhfVk1PeWRoOGlyR0FyLWUwUy1VZG1RcWgzVUs4VGNudVpOZjdtUWV2allteFE?oc=5",
-     "time": "2026-12-18 15:15",
-     "source": "udn"
-    },
-    {
-     "title": "早盤進場的人哭了？台股開高後一路滑下坡 專家揭罪魁禍首是「它」：表現很驚人 | 張大任 | 新聞 - 風傳媒",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TbDQ0eTJxNGtGRTE0ekI5ZERDMTJBODZXWUtRRVIwTlVCakV2WmxFYlhwaF9RMXZnMlZPZ2NBTG5PbGxoY21ILUk4TnoyQQ?oc=5",
-     "time": "2026-12-18 15:12",
-     "source": "風傳媒"
-    },
-    {
-     "title": "泰銖走弱創20個月新低 外資賣超與觀光放緩加劇資金外流",
-     "link": "https://news.cnyes.com/news/id/6698035",
-     "time": "2026-12-18 15:10",
      "source": "鉅亨網・頭條"
     }
    ],
@@ -621,6 +621,30 @@
    ],
    "其他財經": [
     {
+     "title": "〈房產〉全台豪宅線調高千萬元 房仲：中高總價住宅交易量有望受惠回升",
+     "link": "https://news.cnyes.com/news/id/6698159",
+     "time": "2026-12-18 16:16",
+     "source": "鉅亨網・台股"
+    },
+    {
+     "title": "鴻海攜手樂天醫藥開發AI治療規劃軟體 推進頭頸癌光免疫療法精準化",
+     "link": "https://news.cnyes.com/news/id/6698121",
+     "time": "2026-12-18 16:14",
+     "source": "鉅亨網・台股"
+    },
+    {
+     "title": "永豐金控參與2026年台北金融科技展 打造「24/7 WITH YOU」沉浸式金融體驗",
+     "link": "https://news.cnyes.com/news/id/6698138",
+     "time": "2026-12-18 16:10",
+     "source": "鉅亨網・台股"
+    },
+    {
+     "title": "股市震盪買債安全？小心避險不成反受傷 鉅亨買基金：選對債券掌握景氣變化是關鍵",
+     "link": "https://news.cnyes.com/news/id/6698136",
+     "time": "2026-12-18 16:07",
+     "source": "鉅亨網・頭條"
+    },
+    {
      "title": "PCB上游銅箔廠金居明年首季啟動百億元大馬建廠計畫",
      "link": "https://news.cnyes.com/news/id/6698122",
      "time": "2026-12-18 15:39",
@@ -633,40 +657,16 @@
      "source": "鉅亨網・台股"
     },
     {
+     "title": "蘋果時代眼淚+2！2款經典iPhone確定淘汰停產 壞掉原廠不維修了 - udn科技玩家",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jazhlU0JTM3dtcmR0MjNPNWFoTFd2cExDUW1zLUhqVTZkQllUSmQwMjVCRG9maXVNVlI0X2MxLUhIV1lRY0FqNWQtY0ltNlVvb3p2Zldoc0ZZSFlxdEhGYm1OMTE3QlBMT2Nz0gFfQVVfeXFMUE0xcDRSbC1hR1BnWURVaHpYS2IwaVpxLVBxUlAwRUY1Yjc5Tm5JRE83M3NlNTJQanpqOHV5UHlwNWh6WUhBelE5X3FoaHBJejhwYTg2Q3VUMlhYT0J4VGs?oc=5",
+     "time": "2026-12-18 14:27",
+     "source": "udn科技玩家"
+    },
+    {
      "title": "〈台北金融科技展〉戴上AI眼鏡秒懂房產鑑價！臺企銀「未來列車」秀AI與數位金融應用",
      "link": "https://news.cnyes.com/news/id/6698036",
      "time": "2026-12-18 14:18",
      "source": "鉅亨網・台股"
-    },
-    {
-     "title": "晶片與AI需求爆發 馬來西亞11月出口激增75%再創新高",
-     "link": "https://news.cnyes.com/news/id/6697994",
-     "time": "2026-12-18 14:10",
-     "source": "鉅亨網・頭條"
-    },
-    {
-     "title": "1月電子期漲　金融期跌",
-     "link": "https://www.cna.com.tw/news/afe/202612180149.aspx",
-     "time": "2026-12-18 14:08",
-     "source": "中央社・財經"
-    },
-    {
-     "title": "南山人壽「未來智慧生活圈」亮相2026台北金融科技展",
-     "link": "https://news.cnyes.com/news/id/6698025",
-     "time": "2026-12-18 14:07",
-     "source": "鉅亨網・台股"
-    },
-    {
-     "title": "標準局抽查滑板品質全合格　檢驗標識及中文標示各3件不符",
-     "link": "https://www.cna.com.tw/news/afe/202612180147.aspx",
-     "time": "2026-12-18 14:06",
-     "source": "中央社・財經"
-    },
-    {
-     "title": "凱基證券金融科技展吸睛 打造「投資本能實驗室」智慧投資新體驗",
-     "link": "https://news.cnyes.com/news/id/6698015",
-     "time": "2026-12-18 13:57",
-     "source": "鉅亨網・頭條"
     }
    ]
   },
