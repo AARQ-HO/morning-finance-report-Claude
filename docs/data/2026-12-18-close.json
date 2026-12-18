@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "mode": "close",
- "generated_at": "2026-12-18 15:33",
+ "generated_at": "2026-12-18 16:02",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
@@ -442,18 +442,48 @@
     38732
    ],
    "last": [
-    "2026-12-20 15:34:00+08:00",
-    38838
+    "2026-12-20 16:03:00+08:00",
+    38860
    ],
    "high": 38981,
    "low": 38710,
-   "points": 34
+   "points": 63
   },
   "prev": 38729
  },
  "tw_news": {
   "groups": {
    "台股": [
+    {
+     "title": "【即時新聞】台股受富時調整生效爆量破兆元，南亞成交金額龐大卻呈現走勢疲軟！ - CMoney投資網誌",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSEVqcUdXalJkY2NPMEpSVGdKeWhnNHZ0SV9wcUhiV0l3RlBvSWJPdWEzajRSMWZMOGxMM2J0MGIzMlFvUHJMNk9YWFBBZEw0SGRsa0w4aFVfWWFqZjgyTFI0MzMxb3Ntem5PbzMwUmNqNVJRalF5c0RzTkcxV3pYaGhCcC1XSzd1Wk9VNEY0bUY?oc=5",
+     "time": "2026-12-18 15:56",
+     "source": "CMoney投資網誌"
+    },
+    {
+     "title": "外資回頭大買207億「台股卻漲不動」網狂問：散戶又賣飛？ - Yahoo股市",
+     "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNUm1IMjZLLWVWdktwb1NOd09NMzA0Z0o3ZTdFTkQ3TE5PdUtvRTczYzhxOS11ZURVY3BWa0hBM2tiem51NkJ1S1VlWXE3MnkxbXVabGxFQUpwR0g2b1RDV2pwb0dBa1dvQ3BWdVlZZkZ3N1hDS0lXRG1fT3FhY3Q1LXVIVDhiWllqM01sQThLVU0wOW03cDFrZXkzYzJZeU8xeHEtM3JhUnFndDVqdks4ODBMSDZvM1JSdFFGSDBsQnljTzMtX3owaFNtSEF3ZFlPb3lWRkZMTGdDREtBX2N1bDJIc3g2MWctN1lHdnROUmZreV8zQjFCQ0Z2YnBCeFVveWNOSkgzbnNiT3NZR2tERlRnQkVLNnZtbDBqR1ZiOUFxcGhiRkNvaU5DQjlfTHFfVEJ1TE9MV1E1dWszekVmRU93UjV0a1l2WkxueTEtekZfdlFtY2h2MWVTMWlWeG8?oc=5",
+     "time": "2026-12-18 15:47",
+     "source": "Yahoo股市"
+    },
+    {
+     "title": "台股「開高走低」成交破兆！外資回頭買207億 3族群掀漲停潮 - Newtalk新聞",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GZWl4Q19XejRkOHpVdWlMTkVJcE1zWlV1ZDRmWkFSblJfV2JUNGZDRTJ5R1FzS0otbGNxcDE1MzlJVTFPT21ZMzRPSzdPVHV2OUdtN1o2eDI3bm8?oc=5",
+     "time": "2026-12-18 15:31",
+     "source": "Newtalk新聞"
+    },
+    {
+     "title": "台股連3漲卻爆量收黑K！外資買超208億分析師揭後市3大隱憂- 證券 - 工商時報",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSdEh5WGlGOXFqYjQ1ZG9LVU1iTjQ2QmxjSXhvQmcyaGhfOVhYV2hoM0RVRG1mY0FiSUhZNGVDamxSQ2xZRDBYanduUUpzVmpQelR1QndVaWd1Y2tQWjRV?oc=5",
+     "time": "2026-12-18 15:31",
+     "source": "工商時報"
+    },
+    {
+     "title": "台股失守3萬9、成交額破兆！外資大買207億、投信卻站賣方 網熱議「預告血腥聖誕節」 - Yahoo股市",
+     "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNQ0dGdUE4ejB1Smg1bnh5WHB0eGh0dUVnQk9CY3gtZE03RXQwRnV4N0ppMDFJaWFJTWI4T0xiVC14X3l0TVVoajk1bE1zUEN0UDl3TDA2UDEwd09HRWNxODZldkdyNFRGNXhXQk11cjdoRnRRTkhROGFxTVowNGVTWXJSal9RVkNfRW1YQTNSdW9MaGJwR3l1d3RkakxEM3QzTThDOFdoWkQxNWlOVFFqMHR5UWs3SzJaMU5oaFZVX0l0VmIwNzU4dVl3eTZvbU1VT0RMeF8ydnVubEtyRlV2M29zdTVhVWpWMHhXOXdIOTdzRkFqNTBUWFpaX1BQTllVamNJcGJZajZkaDNVZ1VkWGxKSkhiLXhzXy0wNndZR3cySWd5RGc2VjlZSFZqNlk4RURtV21tbHFsUzIzVGlWZU1CTkRycEI2aU8yVGoxMGxIRGh5SWhGQ21RTGpWT2h3c1JNTS1pd0lFWWZkcjdlYlI1Ry1QU21rSTBrbDh1Ym9IeHdOMGhB?oc=5",
+     "time": "2026-12-18 15:30",
+     "source": "Yahoo股市"
+    },
     {
      "title": "台股2天狂彈今幾乎吐光！專家示警：空頭大屠殺才剛開始 - TVBS新聞",
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nM05aN0dKMGp6cUhZVWtzZzhNMy0tb1VRWGhkODJrSkg3WV82THNtNzZ5U0hYVVhBLUNxY1VsOGtiRlBzRjIxZU55MkNQUmc?oc=5",
@@ -467,12 +497,6 @@
      "source": "TradingView"
     },
     {
-     "title": "台股失守3萬9、成交額破兆！外資大買207億、投信卻站賣方 網熱議「預告血腥聖誕節」 - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNQ0dGdUE4ejB1Smg1bnh5WHB0eGh0dUVnQk9CY3gtZE03RXQwRnV4N0ppMDFJaWFJTWI4T0xiVC14X3l0TVVoajk1bE1zUEN0UDl3TDA2UDEwd09HRWNxODZldkdyNFRGNXhXQk11cjdoRnRRTkhROGFxTVowNGVTWXJSal9RVkNfRW1YQTNSdW9MaGJwR3l1d3RkakxEM3QzTThDOFdoWkQxNWlOVFFqMHR5UWs3SzJaMU5oaFZVX0l0VmIwNzU4dVl3eTZvbU1VT0RMeF8ydnVubEtyRlV2M29zdTVhVWpWMHhXOXdIOTdzRkFqNTBUWFpaX1BQTllVamNJcGJZajZkaDNVZ1VkWGxKSkhiLXhzXy0wNndZR3cySWd5RGc2VjlZSFZqNlk4RURtV21tbHFsUzIzVGlWZU1CTkRycEI2aU8yVGoxMGxIRGh5SWhGQ21RTGpWT2h3c1JNTS1pd0lFWWZkcjdlYlI1Ry1QU21rSTBrbDh1Ym9IeHdOMGhB?oc=5",
-     "time": "2026-12-18 15:24",
-     "source": "Yahoo股市"
-    },
-    {
      "title": "大漲1141點變小漲170點 台股遇亂流回防3萬8 - Yahoo股市",
      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQdjNCZUxaODVuNERSekZwYUFvZDdpdG1xbEYyNHR6b2J3RURCMEhMcDJ5bVFRZDdvbnhSNGJ2d0JLODVjYTh4VWhaQ1A1SFRTRjFxSlRYUVQtVG9Ockw0SlB0azdqSUI0djQydUY0RWhSRVlTeXpXdFNLY3JucmNvTFlpZTJvQmR6Q0NmZ1ByYzBocExsbExpdkRNNjhxLUhpd0JMUUVwNEFQbWd5QVJmazNNblhjOVloYkNKQVl1OWJjWnpfMEd2XzBnaGFsVGdVQWp1RnU3MUhndThjWkpxeGUtZVl5V1laTkJVTnB4eXlWS0hYMzJlR1cwYm04RmZ5eHFDSkZ2WHRxZWppS3RySlE2b1NZcEp0Q3ZqMQ?oc=5",
      "time": "2026-12-18 15:24",
@@ -483,6 +507,12 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ydEpJc3VSTjRWRjBkY2hLejBmX093eldwQ3d2SzZVUEZNNUtHcnJRLTN4cU1sR01kWGladzZiTUVxSXdCSjhNYndwU0V0UzYwRXgzZVFOV2tTZ9IBX0FVX3lxTE1sT0JFRk1hendDc3QtUkd5Z2xSVVRza3lPWlV4TUNNZlJEeXBTeUhacWI0TGxsdlp1QkxQMUFBc0xkWDgyNWxsRGFmZG1NMFdOMnZQSGw3T0gySDRkY0xB?oc=5",
      "time": "2026-12-18 15:21",
      "source": "經濟日報"
+    },
+    {
+     "title": "台股今爆兆元大量！39K及月線得而復失、收漲170點 台積電漲35元至2125元 - 太報 TaiSounds",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRenlya1h6U09HeWJtU2twNkRuQm41SFljeDdvQThhNFA1R3FTOWpQV0swVHlPcWZFQUhCQXp4eUJmemRDZmN6NmpSeE9KSXM2RXB0OUNZR2ZscVBi?oc=5",
+     "time": "2026-12-18 15:21",
+     "source": "太報 TaiSounds"
     },
     {
      "title": "台股成交突破1.02兆元爆量震盪，台積電撐盤終場收漲170點-財經焦點情報站 - CMoney投資網誌",
@@ -513,39 +543,15 @@
      "link": "https://news.cnyes.com/news/id/6698035",
      "time": "2026-12-18 15:10",
      "source": "鉅亨網・頭條"
-    },
-    {
-     "title": "【Follow法人】台股漲勢消風誰賣的？外資回頭補貨207億元 空單再增逾2600口 - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxPcWFnQ0w0SDVnYkwxd1psWjlJalIxZVdCUEtWejluMFhTcS1nTFJGSVhJSmVRQVZHdU56aGtxeGxmdENSZWpLejN1UHdXUUx1MVlfOF9oLUpZdlVXdXBuV1dxeVAycVEwRXFidE51U091Z292dVFFX1Z3MXFhRllXSlRSak5pdWpTbE1pT1Nyc0ktQmJRWDhLdzlpQUZLOHROMTZWb3FtNnMyNFJ2a2M5UXZ6Snd3TmpEcmRNSC0xOTVJOGJIckZvU1NIV1hsSmhELVdhRFBnTE83a1hKRjMycXlXVU5FZ3NJVS1WYWNhWVBMazMwRm5ta0JCbDZqN05XNEZGdEk5T0dXOEw0TkVzTklqeVdmcG9RXzNveEVhNzF4NTViNTlqQ05RMTdZWjFPUTYxVUd6eXBNXzl3eEpPMHMwNm9RcWl0c3B6aVBHX3kteEpMQmNDemhXUFN4VmZVaGxyTkRiNDdGRmFCQUl1SnBaUjBtRUMyQm1OVUxWWTA2Rm1uU3VhNVVSY0ZyaHVtTDZEc29QcDk3dUNhX3NESVJ6R2xKSzg2S0pZTGtodFh1SFNOTlhTWlB5ZXBEdw?oc=5",
-     "time": "2026-12-18 15:04",
-     "source": "Yahoo股市"
-    },
-    {
-     "title": "看好台股狂抄底1300萬全押「帳戶慘綠30%」！他崩潰：沒遵守紀律- 股市爆料同學會 - CMoney",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LRDlLbDZSSUFhRkk2UDZkVWFENUNTZVJreDJ4YmJmX2liV213Yi1Dc0hmUi1ncTJwVUxqeWd6eTkxcmRMU01ya0F2Zm9PdTdOam5YOWRUeDg?oc=5",
-     "time": "2026-12-18 14:55",
-     "source": "CMoney"
-    },
-    {
-     "title": "升息半碼台股免驚？劉宗聖看後市「審慎樂觀」 2027年現金股利上看4.8兆元",
-     "link": "https://news.cnyes.com/news/id/6698044",
-     "time": "2026-12-18 14:44",
-     "source": "鉅亨網・台股"
-    },
-    {
-     "title": "9點進場的還好嗎？台股震盪1277點「這CCL」搶1張虧7.9萬 台玻、景碩也套一票冤魂 - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQYko2eWY5MEtjZzVxVGVtcmJoN3pONjlCUFp1VXJwS3NpSlJQcmhFU1g4UXJDVGZZQTlhNlloU0RwLU43d05pTGh4bWRVeEpJU2VKdzEtVFpwWEh5SEczcXB1Y0VQdGRWYWZ2S0NvWW5pUWdzN2NPMkNnUTJqRWVVN2lLQzRUSlhkVHBwbGVFOWZFcEpNQnBHdVVwS3haamtvMjdVTlpGbXdqLUd5NWlVeGFwYWM3dE15aGxMel9mQ3FEenpHNFNtVmF0Nk9hMHpPdjJkR0RNeVdzc0VwZ1V3dl96Z1VxMF9XM0ZkZmVDMERiMURLS3FlZUJVVVRjR0FGMG50bElNSmFoU3VPWW5MNHhuZF8zbFAzTW1GR2VTeUIwOXJpNW5mQWJGRkZYSk5hblVESDR4bXBIQ2M?oc=5",
-     "time": "2026-12-18 14:41",
-     "source": "Yahoo股市"
-    },
-    {
-     "title": "台股39000點得而復失 週線上漲1622點 - 中央社 CNA",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Cc0gzOXI3SE9ZREU0dDlZbTJfeFZzeHVJcXpMeGE1a3c5b1V5Zy1GTi05TVpsU3hTVU1KVkFKal9VcXpKdnhoNExfTFp1S1g5MzNETk5mUGd3ZHRyb3c?oc=5",
-     "time": "2026-12-18 14:41",
-     "source": "中央社 CNA"
     }
    ],
    "國際與總經": [
+    {
+     "title": "微軟IIS漏洞波及美國多個政府機關 國務院緊急關閉部分網路系統",
+     "link": "https://news.cnyes.com/news/id/6698014",
+     "time": "2026-12-18 15:40",
+     "source": "鉅亨網・頭條"
+    },
     {
      "title": "查輝達的委員會裡也有股東！9名議員申報持股 合計最高估700萬美元",
      "link": "https://news.cnyes.com/news/id/6698008",
@@ -611,15 +617,15 @@
      "link": "https://news.cnyes.com/news/id/6697902",
      "time": "2026-12-18 12:00",
      "source": "鉅亨網・頭條"
-    },
-    {
-     "title": "寧德時代正式控告美國國防部！不滿遭列中國軍事企業 福特等合作案恐受波及",
-     "link": "https://news.cnyes.com/news/id/6697888",
-     "time": "2026-12-18 11:50",
-     "source": "鉅亨網・頭條"
     }
    ],
    "其他財經": [
+    {
+     "title": "PCB上游銅箔廠金居明年首季啟動百億元大馬建廠計畫",
+     "link": "https://news.cnyes.com/news/id/6698122",
+     "time": "2026-12-18 15:39",
+     "source": "鉅亨網・台股"
+    },
     {
      "title": "匯率避險策略 老手如何應對台幣升貶值風險",
      "link": "https://news.cnyes.com/news/id/6698057",
@@ -660,12 +666,6 @@
      "title": "凱基證券金融科技展吸睛 打造「投資本能實驗室」智慧投資新體驗",
      "link": "https://news.cnyes.com/news/id/6698015",
      "time": "2026-12-18 13:57",
-     "source": "鉅亨網・頭條"
-    },
-    {
-     "title": "晶片股正式步入新一輪多頭市場！歷史經驗揭後市可能走勢",
-     "link": "https://news.cnyes.com/news/id/6697609",
-     "time": "2026-12-18 13:30",
      "source": "鉅亨網・頭條"
     }
    ]
