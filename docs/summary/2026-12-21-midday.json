@@ -12,9 +12,9 @@
       {"name": "金融", "morning_score": 60, "morning_label": "偏樂觀", "actual": "+3.76%", "verdict": "符合預期"},
       {"name": "半導體", "morning_score": 52, "morning_label": "中性", "actual": "+3.10%", "verdict": "比預期好"},
       {"name": "航運", "morning_score": 49, "morning_label": "中性", "actual": "+5.23%", "verdict": "比預期好"},
-      {"name": "記憶體", "morning_score": 9, "morning_label": "很悲觀", "actual": "+1.05%", "verdict": "比預期差"}
+      {"name": "記憶體", "morning_score": 9, "morning_label": "很悲觀", "actual": "+1.05%", "verdict": "比預期好"}
     ],
-    "comment": "早上看多大盤是對的，漲幅還比夜盤的 2.17% 更大。失準的是記憶體：美光大跌沒有拖垮台股記憶體股，南亞科、華邦電反而上漲（這裡算「比預期差」是指早上的悲觀判斷錯了，實際對持股人是好事）；航運則因中東情勢升溫意外成為最強類股。"
+    "comment": "早上看多大盤是對的，漲幅還比夜盤的 2.17% 更大。失準的是記憶體：美光大跌沒有拖垮台股記憶體股，南亞科、華邦電反而上漲，表現比預期好；航運則因中東情勢升溫意外成為最強類股。"
   },
   "sections": [
     {"title": "盤勢", "points": [
