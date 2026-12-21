@@ -1,32 +1,32 @@
 {
  "date": "2026-12-22",
  "mode": "morning",
- "generated_at": "2026-12-22 00:49",
+ "generated_at": "2026-12-22 00:55",
  "timezone": "Asia/Taipei",
  "optimism": {
   "market": {
-   "score": 34,
+   "score": 33,
    "label": "偏悲觀",
    "components": [
     {
      "name": "台指期夜盤",
-     "pct": -0.76,
-     "points": -7.6
+     "pct": -0.8,
+     "points": -8.0
     },
     {
      "name": "那斯達克",
-     "pct": 0.14,
-     "points": 0.6
+     "pct": 0.07,
+     "points": 0.3
     },
     {
      "name": "費城半導體",
-     "pct": -2.23,
-     "points": -8.9
+     "pct": -2.27,
+     "points": -9.1
     },
     {
      "name": "台積電 ADR",
-     "pct": -0.08,
-     "points": -0.3
+     "pct": -0.1,
+     "points": -0.4
     }
    ]
   },
@@ -34,24 +34,24 @@
    "sectors": [
     {
      "name": "半導體",
-     "score": 35,
+     "score": 36,
      "label": "偏悲觀",
-     "avg_pct": -1.82,
+     "avg_pct": -1.81,
      "drivers": [
       {
        "symbol": "^SOX",
        "name": "費城半導體",
-       "pct": -2.2
+       "pct": -2.24
       },
       {
        "symbol": "TSM",
        "name": "台積電 ADR",
-       "pct": -0.05
+       "pct": -0.11
       },
       {
        "symbol": "AMD",
        "name": "超微",
-       "pct": -3.2
+       "pct": -3.07
       }
      ]
     },
@@ -59,22 +59,22 @@
      "name": "AI 伺服器",
      "score": 50,
      "label": "中性",
-     "avg_pct": 0.04,
+     "avg_pct": 0.01,
      "drivers": [
       {
        "symbol": "NVDA",
        "name": "輝達",
-       "pct": 0.33
+       "pct": 0.12
       },
       {
        "symbol": "SMCI",
        "name": "美超微",
-       "pct": 1.65
+       "pct": 1.71
       },
       {
        "symbol": "DELL",
        "name": "戴爾",
-       "pct": -1.86
+       "pct": -1.79
       }
      ]
     },
@@ -82,30 +82,30 @@
      "name": "記憶體",
      "score": 38,
      "label": "偏悲觀",
-     "avg_pct": -1.44,
+     "avg_pct": -1.52,
      "drivers": [
       {
        "symbol": "MU",
        "name": "美光",
-       "pct": -1.3
+       "pct": -1.32
       },
       {
        "symbol": "WDC",
        "name": "威騰",
-       "pct": -1.57
+       "pct": -1.73
       }
      ]
     },
     {
      "name": "蘋果供應鏈",
-     "score": 54,
+     "score": 53,
      "label": "中性",
-     "avg_pct": 0.5,
+     "avg_pct": 0.35,
      "drivers": [
       {
        "symbol": "AAPL",
        "name": "蘋果",
-       "pct": 0.5
+       "pct": 0.35
       }
      ]
     },
@@ -113,12 +113,12 @@
      "name": "電動車",
      "score": 50,
      "label": "中性",
-     "avg_pct": 0.03,
+     "avg_pct": 0.04,
      "drivers": [
       {
        "symbol": "TSLA",
        "name": "特斯拉",
-       "pct": 0.03
+       "pct": 0.04
       }
      ]
     },
@@ -126,17 +126,17 @@
      "name": "航運",
      "score": 56,
      "label": "中性",
-     "avg_pct": 0.77,
+     "avg_pct": 0.8,
      "drivers": [
       {
        "symbol": "ZIM",
        "name": "以星航運",
-       "pct": 0.4
+       "pct": 0.53
       },
       {
        "symbol": "MATX",
        "name": "美森",
-       "pct": 1.15
+       "pct": 1.07
       }
      ]
     },
@@ -144,30 +144,30 @@
      "name": "金融",
      "score": 49,
      "label": "中性",
-     "avg_pct": -0.13,
+     "avg_pct": -0.08,
      "drivers": [
       {
        "symbol": "XLF",
        "name": "美國金融股 ETF",
-       "pct": -0.13
+       "pct": -0.08
       }
      ]
     },
     {
      "name": "塑化・油價",
-     "score": 52,
+     "score": 53,
      "label": "中性",
-     "avg_pct": 0.3,
+     "avg_pct": 0.41,
      "drivers": [
       {
        "symbol": "CL=F",
        "name": "西德州原油",
-       "pct": -0.01
+       "pct": 0.15
       },
       {
        "symbol": "XLE",
        "name": "美國能源股 ETF",
-       "pct": 0.62
+       "pct": 0.67
       }
      ]
     },
@@ -175,7 +175,7 @@
      "name": "鋼鐵・原物料",
      "score": 48,
      "label": "中性",
-     "avg_pct": -0.26,
+     "avg_pct": -0.22,
      "drivers": [
       {
        "symbol": "SLX",
@@ -185,7 +185,7 @@
       {
        "symbol": "HG=F",
        "name": "銅期貨",
-       "pct": 1.73
+       "pct": 1.79
       }
      ]
     }
@@ -271,7 +271,7 @@
     "time": "2026-12-21 10:46",
     "text": "RT @realDonaldTrumpI am pleased to announce that, as of this moment, every Senator and Congressman/woman, who voted to IMPEACH your favorite President, DONALD J. TRUMP (ME!), with the exception of one of the Worst Senators in the History of the United States Senate, Lisa Murkowski (and that’s only because I haven’t had my shot at her yet, but that will take place in two years — I have done more for Alaska than any other President, by far!), IS NOW OUT OF OFFICE. Those Senators and Representatives include Richard Burr (North Carolina), Bill Cassidy (Louisiana), Susan Collins (Maine), Mitt Romney (Utah), Ben Sasse (Nebraska), Pat Toomey (Pennsylvania), Crazy Liz Cheney (Wyoming, who lost her race in Record Numbers!), Anthony Gonzalez (Ohio), Jaime Herrera Beutler (Washington), John Katko (New York), Cryin’ Adam Kinzinger (Illinois), Peter Meijer (Michigan), Dan Newhouse (Washington), Tom Rice (South Carolina), Fred Upton (Michigan), and David Valadao (California). Additionally, former Congressman Thomas Massie, of the Great Commonwealth of Kentucky, was soundly defeated by Captain Ed Gallrein, a Navy Seal Hero who I Endorsed in the Primaries (Massie lost by a solid 10 points!). They did not put America First, or support MAGA, and are now in THE TRUMP GRAVEYARD, and will  stay there for all of ETERNITY! President DONALD J. TRUMP\nReposted Donald J. Trump\nI am pleased to announce that, as of this moment, every Senator and Congressman/woman, who voted to IMPEACH your favorite President, DONALD J. TRUMP (ME!), with the exception of one of the Worst Senators in the History of the United States Senate, Lisa Murkowski (and that’s only because I haven’t had my shot at her yet, but that will take place in two years — I have done more for Alaska than any other President, by far!), IS NOW OUT OF OFFICE. Those Senators and Representatives include Richard Burr (North Carolina), Bill Cassidy (Louisiana), Susan Collins (Maine), Mitt Romney (Utah), Ben Sasse (Nebraska), Pat Toomey (Pennsylvania), Crazy Liz Cheney (Wyoming, who lost her race in Record Numbers!), Anthony Gonzalez (Ohio), Jaime Herrera Beutler (Washington), John Katko (New York), Cryin’ Adam Kinzinger (Illinois), Peter Meijer (Michigan), Dan Newhouse (Washington), Tom Rice (South Carolina), Fred Upton (Michigan), and David Valadao (California). Additionally, former Congressman Thomas Massie, of the Great Commonwealth of Kentucky, was soundly defeated by Captain Ed Gallrein, a Navy Seal Hero who I Endorsed in the Primaries (Massie lost by a solid 10 points!). They did not put America First, or support MAGA, and are now in THE TRUMP GRAVEYARD, and will  stay there for all of ETERNITY! President DONALD J. TRUMP",
     "link": "https://www.trumpstruth.org/statuses/44019",
-    "zh": "RT @realDonaldTrump 我很高興地宣布，截至此刻，每一位投票支持彈劾你最喜歡的總統唐納德·J·特朗普（我！）的參議員和眾議員/女性，除了美國參議院歷史上最糟糕的參議員之一麗莎·默科斯基（這只是因為我還沒有對她開槍，但這將在兩年內發生——我為阿拉斯加所做的事情比其他任何人都多）總統，到目前為止！ ）現已下任。這些參議員和眾議員包括理查德·伯爾（北卡羅來納州）、比爾·卡西迪（路易斯安那州）、蘇珊·柯林斯（緬因州）、米特·羅姆尼（猶他州）、本·薩斯（內布拉斯加州）、帕特·圖米（賓夕法尼亞州）、瘋狂的利茲·切尼（懷俄明州，以創紀錄的數字輸掉了比賽！）、安東尼·岡薩雷斯（俄亥俄州）、傑米·埃雷拉·博伊特勒（華盛頓）、約翰Katko（紐約）、Cryin’ Adam Kinzinger（伊利諾州）、Peter Meijer（密西根州）、Dan Newhouse（華盛頓州）、Tom Rice（南卡羅來納州）、Fred Upton（密西根州）和 David Valadao（加州）。此外，肯塔基州前國會議員托馬斯·馬西 (Thomas Massie) 在初選中被我支持的海豹突擊隊英雄埃德·加萊因 (Ed Gallrein) 上尉徹底擊敗（馬西以 10 分之差落敗！）。他們沒有把美國放在第一位，也沒有支持 MAGA，現在就在川普墓地裡，並將永遠留在那裡！唐納德·J·特朗普總統\n轉發唐納德·J·特朗普\n我很高興地宣布，截至此時此刻，每一位投票彈劾你最喜歡的總統唐納德·J·特朗普（我！）的參議員和眾議員/女性，除了美國參議院歷史上最糟糕的參議員之一麗莎·穆爾科斯基（這只是因為我還沒有對她開槍，但這將在兩年內發生——到目前為止，我為阿拉斯加所做的事情比任何其他總統辦公室都多！）現在不在。這些參議員和眾議員包括理查德·伯爾（北卡羅來納州）、比爾·卡西迪（路易斯安那州）、蘇珊·柯林斯（緬因州）、米特·羅姆尼（猶他州）、本·薩斯（內布拉斯加州）、帕特·圖米（賓夕法尼亞州）、瘋狂的利茲·切尼（懷俄明州，以創紀錄的數字輸掉了比賽！）、安東尼·岡薩雷斯（俄亥俄州）、傑米·埃雷拉·博伊特勒（華盛頓）、約翰Katko（紐約）、Cryin’ Adam Kinzinger（伊利諾州）、Peter Meijer（密西根州）、Dan Newhouse（華盛頓州）、Tom Rice（南卡羅來納州）、Fred Upton（密西根州）和 David Valadao（加州）。此外，肯塔基州前國會議員托馬斯·馬西 (Thomas Massie) 在初選中被我支持的海豹突擊隊英雄埃德·加萊因 (Ed Gallrein) 上尉徹底擊敗（馬西以 10 分之差落敗！）。他們沒有把美國放在第一位，也沒有支持 MAGA，現在就在川普墓地裡，並將永遠留在那裡！唐納德·J·特朗普總統"
+    "zh": "RT @realDonaldTrump 我很高興地宣布，截至此刻，每一位投票支持彈劾你最喜歡的總統唐納德·J·特朗普（我！）的參議員和眾議員/女性，除了美國參議院歷史上最糟糕的參議員之一麗莎·默科斯基（這只是因為我還沒有對她開槍，但這將在兩年內發生——我為阿拉斯加所做的事情比其他任何人都多）總統，到目前為止！ ）現已下任。這些參議員和眾議員包括理查德·伯爾（北卡羅來納州）、比爾·卡西迪（路易斯安那州）、蘇珊·柯林斯（緬因州）、米特·羅姆尼（猶他州）、本·薩斯（內布拉斯加州）、帕特·圖米（賓夕法尼亞州）、瘋狂的利茲·切尼（懷俄明州，以創紀錄的數字輸掉了比賽！）、安東尼·岡薩雷斯（俄亥俄州）、傑米·埃雷拉·博伊特勒（華盛頓）、約翰Katko（紐約）、Cryin’ Adam Kinzinger（伊利諾州）、Peter Meijer（密西根州）、Dan Newhouse（華盛頓州）、Tom Rice（南卡羅來納州）、Fred Upton（密西根州）和 David Valadao（加州）。此外，肯塔基州前國會議員托馬斯·馬西 (Thomas Massie) 在初選中被我支持的海豹突擊隊英雄埃德·加萊因 (Ed Gallrein) 上尉徹底擊敗（馬西以 10 分之差落敗！）。他们没有把美国放在第一位，也没有支持 MAGA，现在就在特朗普墓地里，并将永远留在那里！唐納德·J·特朗普總統\n轉發唐納德·J·特朗普\n我很高興地宣布，截至此時此刻，每一位投票彈劾你最喜歡的總統唐納德·J·特朗普（我！）的參議員和眾議員/女性，除了美國參議院歷史上最糟糕的參議員之一麗莎·穆爾科斯基（這只是因為我還沒有對她開槍，但這將在兩年內發生——到目前為止，我為阿拉斯加所做的事情比任何其他總統辦公室都多！）現在不在。這些參議員和眾議員包括理查德·伯爾（北卡羅來納州）、比爾·卡西迪（路易斯安那州）、蘇珊·柯林斯（緬因州）、米特·羅姆尼（猶他州）、本·薩斯（內布拉斯加州）、帕特·圖米（賓夕法尼亞州）、瘋狂的利茲·切尼（懷俄明州，以創紀錄的數字輸掉了比賽！）、安東尼·岡薩雷斯（俄亥俄州）、傑米·埃雷拉·博伊特勒（華盛頓）、約翰Katko（紐約）、Cryin’ Adam Kinzinger（伊利諾州）、Peter Meijer（密西根州）、Dan Newhouse（華盛頓州）、Tom Rice（南卡羅來納州）、Fred Upton（密西根州）和 David Valadao（加州）。此外，肯塔基州前國會議員托馬斯·馬西 (Thomas Massie) 在初選中被我支持的海豹突擊隊英雄埃德·加萊因 (Ed Gallrein) 上尉徹底擊敗（馬西以 10 分之差落敗！）。他们没有把美国放在第一位，也没有支持 MAGA，现在就在特朗普墓地里，并将永远留在那里！唐納德·J·特朗普總統"
    },
    {
     "time": "2026-12-21 10:24",
@@ -307,7 +307,7 @@
     "time": "2026-12-21 05:37",
     "text": "Tariffs are bringing Companies from around the World back into the United States! President DONALD J. TRUMP\nThis Ontario company has been paying $500,000 a week in U.S. tariffs. Now it’s moving two production lines to Texas: https://www.thestar.com/business/weekly-u-s-tariffs-of-500-000-could-force-this-niagara-packaging-manufacturer-to-relocate-some-production-to-texas/article_840f8b74-753b-4bc2-8648-7a462443f4a0.html",
     "link": "https://www.trumpstruth.org/statuses/44013",
-    "zh": "關稅正在將世界各地的公司帶回美國！唐納德·J·特朗普總統\n這家安大略省的公司每週支付 50 萬美元的美國關稅。現在，它將兩條生產線轉移到德克薩斯州：https://www.thestar.com/business/weekly-u-s-tariffs-of-500-000-could-force-this-niagara-p ackaging-manufacturer-to-relocate-some-Production-to-texas/article_840f8b74-753b-4bc2-8648-7a462443f4a0.html"
+    "zh": "關稅正在將世界各地的公司帶回美國！唐納德·J·特朗普總統\n这家安大略省的公司每周要支付 50 万美元的美国关税。現在，它將兩條生產線轉移到德克薩斯州：https://www.thestar.com/business/weekly-u-s-tariffs-of-500-000-could-force-this-niagara-p ackaging-manufacturer-to-relocate-some-Production-to-texas/article_840f8b74-753b-4bc2-8648-7a462443f4a0.html"
    },
    {
     "time": "2026-12-21 05:18",
@@ -518,6 +518,12 @@
    ],
    "其他財經": [
     {
+     "title": "擋了ChatGPT、告了Perplexity 亞馬遜卻找24歲創辦人的AI新創合作",
+     "link": "https://news.cnyes.com/news/id/6700909",
+     "time": "2026-12-22 00:52",
+     "source": "鉅亨網・頭條"
+    },
+    {
      "title": "鉅亨速報 - Factset 最新調查：Pearson plc - ADRPSO-US的目標價調降至16.76元，幅度約3.5%",
      "link": "https://news.cnyes.com/news/id/6700965",
      "time": "2026-12-22 00:15",
@@ -558,12 +564,6 @@
      "link": "https://news.cnyes.com/news/id/6700178",
      "time": "2026-12-21 23:10",
      "source": "鉅亨網・頭條"
-    },
-    {
-     "title": "砸320萬買69張0056慘套牢！專家揭關鍵：跌到3萬點也不怕 - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOdG1tUVlTNlBYTEM3dkVmdHZBY0dZUmZ5aHFYSVU0S0xfcGR0QXFGbW1NYUtXeTMteXJrR09kNXh6LWtlWG1WNXd4TU5xcG9EeDVyVDNUZjFUVkRyelowd2xORkh5dHo0bk5uLTN1SHdWNVgzS2t3SEdaRFZMNXRRXzE2ODM2UlEzUE1jcXlrVnVWZUVQYXN5R01mQ0ZWRktVdzVpM01FNXBoZVI2Zkl4NWt1N2VITUpiSTNNSXJDNGJnYkVNd1RQbzNVdDF4LUkyNkl1Q2hRYW1ZRDJjVERvWVl2aW01eFdSSGV4ZzdIMDhLLTRNRXp1SU1hbmFNekhfVklYX3JUeWRGbFlGanh4bEJTTWxrRmZrMGk0Ry1IeDAza3lxMUVFOXVoOFFPZUNuSVZpUkcxbGw4eFc3QlZZNTJGWWZPcXVndE9haENTaw?oc=5",
-     "time": "2026-12-21 22:41",
-     "source": "Yahoo股市"
     }
    ]
   },
@@ -663,12 +663,12 @@
     39974
    ],
    "last": [
-    "2026-12-22 00:50:00+08:00",
-    39590
+    "2026-12-22 00:57:00+08:00",
+    39574
    ],
    "high": 40061,
    "low": 39536,
-   "points": 587
+   "points": 594
   },
   "prev": 39892
  },
@@ -817,10 +817,10 @@
    "tsm": {
     "symbol": "TSM",
     "name": "台積電 ADR",
-    "price": 354.78,
+    "price": 354.69,
     "prev": 355.06,
-    "chg": -0.28,
-    "pct": -0.08,
+    "chg": -0.37,
+    "pct": -0.1,
     "date": "2026-12-21 22:30",
     "trend": {
      "first": [
@@ -829,7 +829,7 @@
      ],
      "last": [
       "2026-12-21 22:30:00+08:00",
-      354.7799987792969
+      354.69000244140625
      ],
      "high": 378.32000732421875,
      "low": 317.4100036621094,
@@ -838,8 +838,8 @@
     "currency": "USD"
    },
    "fx": 33.02,
-   "equiv": 2342.75,
-   "premium": 10.25
+   "equiv": 2342.37,
+   "premium": 10.23
   },
   "errors": []
  },
@@ -848,89 +848,89 @@
    {
     "symbol": "^DJI",
     "name": "道瓊工業",
-    "price": 49719.12,
+    "price": 49701.24,
     "prev": 49595.67,
-    "chg": 123.45,
-    "pct": 0.25,
-    "date": "2026-12-22 00:49",
+    "chg": 105.57,
+    "pct": 0.21,
+    "date": "2026-12-22 00:56",
     "trend": {
      "first": [
       "2026-12-21 22:30:00+08:00",
       49860.30859375
      ],
      "last": [
-      "2026-12-22 00:49:20+08:00",
-      49719.12109375
+      "2026-12-22 00:56:07+08:00",
+      49701.23828125
      ],
      "high": 49890.109375,
      "low": 49673.828125,
-     "points": 29
+     "points": 31
     }
    },
    {
     "symbol": "^GSPC",
     "name": "標普 500",
-    "price": 7328.14,
+    "price": 7323.24,
     "prev": 7302.84,
-    "chg": 25.3,
-    "pct": 0.35,
-    "date": "2026-12-22 00:49",
+    "chg": 20.4,
+    "pct": 0.28,
+    "date": "2026-12-22 00:56",
     "trend": {
      "first": [
       "2026-12-21 22:30:00+08:00",
       7358.85009765625
      ],
      "last": [
-      "2026-12-22 00:49:21+08:00",
-      7328.14013671875
+      "2026-12-22 00:56:08+08:00",
+      7323.240234375
      ],
      "high": 7358.85009765625,
      "low": 7322.72021484375,
-     "points": 29
+     "points": 31
     }
    },
    {
     "symbol": "^IXIC",
     "name": "那斯達克",
-    "price": 24921.83,
+    "price": 24902.71,
     "prev": 24885.75,
-    "chg": 36.08,
-    "pct": 0.14,
-    "date": "2026-12-22 00:49",
+    "chg": 16.96,
+    "pct": 0.07,
+    "date": "2026-12-22 00:56",
     "trend": {
      "first": [
       "2026-12-21 22:30:00+08:00",
       25128.4375
      ],
      "last": [
-      "2026-12-22 00:49:17+08:00",
-      24921.830078125
+      "2026-12-22 00:56:05+08:00",
+      24902.70703125
      ],
      "high": 25128.4375,
-     "low": 24909.865234375,
-     "points": 29
+     "low": 24902.70703125,
+     "points": 31
     }
    },
    {
     "symbol": "^SOX",
     "name": "費城半導體",
-    "price": 9968.89,
+    "price": 9965.69,
     "prev": 10196.77,
-    "chg": -227.88,
-    "pct": -2.23,
-    "date": "2026-12-22 00:49",
+    "chg": -231.09,
+    "pct": -2.27,
+    "date": "2026-12-22 00:56",
     "trend": {
      "first": [
       "2026-12-21 22:30:00+08:00",
       10128.04296875
      ],
      "last": [
-      "2026-12-22 00:49:16+08:00",
-      9968.8935546875
+      "2026-12-22 00:56:04+08:00",
+      9965.685546875
      ],
      "high": 10128.04296875,
      "low": 9948.826171875,
-     "points": 29
+     "points": 31
     }
    }
   ],
@@ -938,10 +938,10 @@
    {
     "symbol": "TSM",
     "name": "台積電 ADR",
-    "price": 354.78,
+    "price": 354.68,
     "prev": 355.06,
-    "chg": -0.28,
-    "pct": -0.08,
+    "chg": -0.38,
+    "pct": -0.11,
     "date": "2026-12-21 22:30",
     "trend": {
      "first": [
@@ -950,7 +950,7 @@
      ],
      "last": [
       "2026-12-21 22:30:00+08:00",
-      354.7799987792969
+      354.67999267578125
      ],
      "high": 378.32000732421875,
      "low": 317.4100036621094,
@@ -961,10 +961,10 @@
    {
     "symbol": "NVDA",
     "name": "輝達",
-    "price": 141.68,
+    "price": 141.39,
     "prev": 141.22,
-    "chg": 0.46,
-    "pct": 0.33,
+    "chg": 0.17,
+    "pct": 0.12,
     "date": "2026-12-21 22:30",
     "trend": {
      "first": [
@@ -973,7 +973,7 @@
      ],
      "last": [
       "2026-12-21 22:30:00+08:00",
-      141.67999267578125
+      141.38999938964844
      ],
      "high": 165.0500030517578,
      "low": 119.22000122070312,
@@ -984,10 +984,10 @@
    {
     "symbol": "AAPL",
     "name": "蘋果",
-    "price": 339.42,
+    "price": 338.92,
     "prev": 337.76,
-    "chg": 1.66,
-    "pct": 0.49,
+    "chg": 1.16,
+    "pct": 0.34,
     "date": "2026-12-21 22:30",
     "trend": {
      "first": [
@@ -996,7 +996,7 @@
      ],
      "last": [
       "2026-12-21 22:30:00+08:00",
-      339.4200134277344
+      338.9158020019531
      ],
      "high": 358.5400085449219,
      "low": 326.57000732421875,
