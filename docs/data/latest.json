@@ -1,32 +1,32 @@
 {
  "date": "2026-12-22",
  "mode": "morning",
- "generated_at": "2026-12-22 00:55",
+ "generated_at": "2026-12-22 07:45",
  "timezone": "Asia/Taipei",
  "optimism": {
   "market": {
-   "score": 33,
-   "label": "偏悲觀",
+   "score": 52,
+   "label": "中性",
    "components": [
     {
      "name": "台指期夜盤",
-     "pct": -0.8,
-     "points": -8.0
+     "pct": -0.03,
+     "points": -0.3
     },
     {
      "name": "那斯達克",
-     "pct": 0.07,
-     "points": 0.3
+     "pct": 0.53,
+     "points": 2.1
     },
     {
      "name": "費城半導體",
-     "pct": -2.27,
-     "points": -9.1
+     "pct": -0.7,
+     "points": -2.8
     },
     {
      "name": "台積電 ADR",
-     "pct": -0.1,
-     "points": -0.4
+     "pct": 0.84,
+     "points": 3.4
     }
    ]
   },
@@ -34,158 +34,158 @@
    "sectors": [
     {
      "name": "半導體",
-     "score": 36,
-     "label": "偏悲觀",
-     "avg_pct": -1.81,
+     "score": 46,
+     "label": "中性",
+     "avg_pct": -0.46,
      "drivers": [
       {
        "symbol": "^SOX",
        "name": "費城半導體",
-       "pct": -2.24
+       "pct": -0.67
       },
       {
        "symbol": "TSM",
        "name": "台積電 ADR",
-       "pct": -0.11
+       "pct": 0.84
       },
       {
        "symbol": "AMD",
        "name": "超微",
-       "pct": -3.07
+       "pct": -1.54
       }
      ]
     },
     {
      "name": "AI 伺服器",
-     "score": 50,
+     "score": 55,
      "label": "中性",
-     "avg_pct": 0.01,
+     "avg_pct": 0.69,
      "drivers": [
       {
        "symbol": "NVDA",
        "name": "輝達",
-       "pct": 0.12
+       "pct": 0.16
       },
       {
        "symbol": "SMCI",
        "name": "美超微",
-       "pct": 1.71
+       "pct": 1.5
       },
       {
        "symbol": "DELL",
        "name": "戴爾",
-       "pct": -1.79
+       "pct": 0.4
       }
      ]
     },
     {
      "name": "記憶體",
-     "score": 38,
-     "label": "偏悲觀",
-     "avg_pct": -1.52,
+     "score": 48,
+     "label": "中性",
+     "avg_pct": -0.21,
      "drivers": [
       {
        "symbol": "MU",
        "name": "美光",
-       "pct": -1.32
+       "pct": -0.79
       },
       {
        "symbol": "WDC",
        "name": "威騰",
-       "pct": -1.73
+       "pct": 0.37
       }
      ]
     },
     {
      "name": "蘋果供應鏈",
-     "score": 53,
-     "label": "中性",
-     "avg_pct": 0.35,
+     "score": 60,
+     "label": "偏樂觀",
+     "avg_pct": 1.26,
      "drivers": [
       {
        "symbol": "AAPL",
        "name": "蘋果",
-       "pct": 0.35
+       "pct": 1.26
       }
      ]
     },
     {
      "name": "電動車",
-     "score": 50,
+     "score": 46,
      "label": "中性",
-     "avg_pct": 0.04,
+     "avg_pct": -0.46,
      "drivers": [
       {
        "symbol": "TSLA",
        "name": "特斯拉",
-       "pct": 0.04
+       "pct": -0.46
       }
      ]
     },
     {
      "name": "航運",
-     "score": 56,
+     "score": 58,
      "label": "中性",
-     "avg_pct": 0.8,
+     "avg_pct": 1.05,
      "drivers": [
       {
        "symbol": "ZIM",
        "name": "以星航運",
-       "pct": 0.53
+       "pct": 0.85
       },
       {
        "symbol": "MATX",
        "name": "美森",
-       "pct": 1.07
+       "pct": 1.25
       }
      ]
     },
     {
      "name": "金融",
-     "score": 49,
+     "score": 51,
      "label": "中性",
-     "avg_pct": -0.08,
+     "avg_pct": 0.07,
      "drivers": [
       {
        "symbol": "XLF",
        "name": "美國金融股 ETF",
-       "pct": -0.08
+       "pct": 0.07
       }
      ]
     },
     {
      "name": "塑化・油價",
-     "score": 53,
+     "score": 56,
      "label": "中性",
-     "avg_pct": 0.41,
+     "avg_pct": 0.75,
      "drivers": [
       {
        "symbol": "CL=F",
        "name": "西德州原油",
-       "pct": 0.15
+       "pct": 0.66
       },
       {
        "symbol": "XLE",
        "name": "美國能源股 ETF",
-       "pct": 0.67
+       "pct": 0.83
       }
      ]
     },
     {
      "name": "鋼鐵・原物料",
-     "score": 48,
+     "score": 51,
      "label": "中性",
-     "avg_pct": -0.22,
+     "avg_pct": 0.09,
      "drivers": [
       {
        "symbol": "SLX",
        "name": "鋼鐵 ETF",
-       "pct": -2.24
+       "pct": -1.83
       },
       {
        "symbol": "HG=F",
        "name": "銅期貨",
-       "pct": 1.79
+       "pct": 2.01
       }
      ]
     }
@@ -195,6 +195,36 @@
  },
  "trump": {
   "posts": [
+   {
+    "time": "2026-12-22 06:28",
+    "text": "The Corinthian Column top being hoisted into position at the new White House Ballroom. Very exciting! President DONALD J. TRUMP\nView image",
+    "link": "https://www.trumpstruth.org/statuses/44036",
+    "zh": "新白宮宴會廳的科林斯柱頂部被吊裝就位。非常令人興奮！唐納德·J·特朗普總統\n看圖片"
+   },
+   {
+    "time": "2026-12-22 06:27",
+    "text": "View image",
+    "link": "https://www.trumpstruth.org/statuses/44032",
+    "zh": "看圖片"
+   },
+   {
+    "time": "2026-12-22 06:27",
+    "text": "View image",
+    "link": "https://www.trumpstruth.org/statuses/44033",
+    "zh": "看圖片"
+   },
+   {
+    "time": "2026-12-22 06:27",
+    "text": "View image",
+    "link": "https://www.trumpstruth.org/statuses/44034",
+    "zh": "看圖片"
+   },
+   {
+    "time": "2026-12-22 06:27",
+    "text": "View image",
+    "link": "https://www.trumpstruth.org/statuses/44035",
+    "zh": "看圖片"
+   },
    {
     "time": "2026-12-22 00:30",
     "text": "We’re about to win the war with Iran, and the Democrats want to stop all military funding. How does that work??? President DONALD J. TRUMP",
@@ -271,7 +301,7 @@
     "time": "2026-12-21 10:46",
     "text": "RT @realDonaldTrumpI am pleased to announce that, as of this moment, every Senator and Congressman/woman, who voted to IMPEACH your favorite President, DONALD J. TRUMP (ME!), with the exception of one of the Worst Senators in the History of the United States Senate, Lisa Murkowski (and that’s only because I haven’t had my shot at her yet, but that will take place in two years — I have done more for Alaska than any other President, by far!), IS NOW OUT OF OFFICE. Those Senators and Representatives include Richard Burr (North Carolina), Bill Cassidy (Louisiana), Susan Collins (Maine), Mitt Romney (Utah), Ben Sasse (Nebraska), Pat Toomey (Pennsylvania), Crazy Liz Cheney (Wyoming, who lost her race in Record Numbers!), Anthony Gonzalez (Ohio), Jaime Herrera Beutler (Washington), John Katko (New York), Cryin’ Adam Kinzinger (Illinois), Peter Meijer (Michigan), Dan Newhouse (Washington), Tom Rice (South Carolina), Fred Upton (Michigan), and David Valadao (California). Additionally, former Congressman Thomas Massie, of the Great Commonwealth of Kentucky, was soundly defeated by Captain Ed Gallrein, a Navy Seal Hero who I Endorsed in the Primaries (Massie lost by a solid 10 points!). They did not put America First, or support MAGA, and are now in THE TRUMP GRAVEYARD, and will  stay there for all of ETERNITY! President DONALD J. TRUMP\nReposted Donald J. Trump\nI am pleased to announce that, as of this moment, every Senator and Congressman/woman, who voted to IMPEACH your favorite President, DONALD J. TRUMP (ME!), with the exception of one of the Worst Senators in the History of the United States Senate, Lisa Murkowski (and that’s only because I haven’t had my shot at her yet, but that will take place in two years — I have done more for Alaska than any other President, by far!), IS NOW OUT OF OFFICE. Those Senators and Representatives include Richard Burr (North Carolina), Bill Cassidy (Louisiana), Susan Collins (Maine), Mitt Romney (Utah), Ben Sasse (Nebraska), Pat Toomey (Pennsylvania), Crazy Liz Cheney (Wyoming, who lost her race in Record Numbers!), Anthony Gonzalez (Ohio), Jaime Herrera Beutler (Washington), John Katko (New York), Cryin’ Adam Kinzinger (Illinois), Peter Meijer (Michigan), Dan Newhouse (Washington), Tom Rice (South Carolina), Fred Upton (Michigan), and David Valadao (California). Additionally, former Congressman Thomas Massie, of the Great Commonwealth of Kentucky, was soundly defeated by Captain Ed Gallrein, a Navy Seal Hero who I Endorsed in the Primaries (Massie lost by a solid 10 points!). They did not put America First, or support MAGA, and are now in THE TRUMP GRAVEYARD, and will  stay there for all of ETERNITY! President DONALD J. TRUMP",
     "link": "https://www.trumpstruth.org/statuses/44019",
-    "zh": "RT @realDonaldTrump 我很高興地宣布，截至此刻，每一位投票支持彈劾你最喜歡的總統唐納德·J·特朗普（我！）的參議員和眾議員/女性，除了美國參議院歷史上最糟糕的參議員之一麗莎·默科斯基（這只是因為我還沒有對她開槍，但這將在兩年內發生——我為阿拉斯加所做的事情比其他任何人都多）總統，到目前為止！ ）現已下任。這些參議員和眾議員包括理查德·伯爾（北卡羅來納州）、比爾·卡西迪（路易斯安那州）、蘇珊·柯林斯（緬因州）、米特·羅姆尼（猶他州）、本·薩斯（內布拉斯加州）、帕特·圖米（賓夕法尼亞州）、瘋狂的利茲·切尼（懷俄明州，以創紀錄的數字輸掉了比賽！）、安東尼·岡薩雷斯（俄亥俄州）、傑米·埃雷拉·博伊特勒（華盛頓）、約翰Katko（紐約）、Cryin’ Adam Kinzinger（伊利諾州）、Peter Meijer（密西根州）、Dan Newhouse（華盛頓州）、Tom Rice（南卡羅來納州）、Fred Upton（密西根州）和 David Valadao（加州）。此外，肯塔基州前國會議員托馬斯·馬西 (Thomas Massie) 在初選中被我支持的海豹突擊隊英雄埃德·加萊因 (Ed Gallrein) 上尉徹底擊敗（馬西以 10 分之差落敗！）。他们没有把美国放在第一位，也没有支持 MAGA，现在就在特朗普墓地里，并将永远留在那里！唐納德·J·特朗普總統\n轉發唐納德·J·特朗普\n我很高興地宣布，截至此時此刻，每一位投票彈劾你最喜歡的總統唐納德·J·特朗普（我！）的參議員和眾議員/女性，除了美國參議院歷史上最糟糕的參議員之一麗莎·穆爾科斯基（這只是因為我還沒有對她開槍，但這將在兩年內發生——到目前為止，我為阿拉斯加所做的事情比任何其他總統辦公室都多！）現在不在。這些參議員和眾議員包括理查德·伯爾（北卡羅來納州）、比爾·卡西迪（路易斯安那州）、蘇珊·柯林斯（緬因州）、米特·羅姆尼（猶他州）、本·薩斯（內布拉斯加州）、帕特·圖米（賓夕法尼亞州）、瘋狂的利茲·切尼（懷俄明州，以創紀錄的數字輸掉了比賽！）、安東尼·岡薩雷斯（俄亥俄州）、傑米·埃雷拉·博伊特勒（華盛頓）、約翰Katko（紐約）、Cryin’ Adam Kinzinger（伊利諾州）、Peter Meijer（密西根州）、Dan Newhouse（華盛頓州）、Tom Rice（南卡羅來納州）、Fred Upton（密西根州）和 David Valadao（加州）。此外，肯塔基州前國會議員托馬斯·馬西 (Thomas Massie) 在初選中被我支持的海豹突擊隊英雄埃德·加萊因 (Ed Gallrein) 上尉徹底擊敗（馬西以 10 分之差落敗！）。他们没有把美国放在第一位，也没有支持 MAGA，现在就在特朗普墓地里，并将永远留在那里！唐納德·J·特朗普總統"
+    "zh": "RT @realDonaldTrump 我很高興地宣布，截至此刻，每一位投票支持彈劾你最喜歡的總統唐納德·J·特朗普（我！）的參議員和眾議員/女性，除了美國參議院歷史上最糟糕的參議員之一麗莎·默科斯基（這只是因為我還沒有對她開槍，但這將在兩年內發生——我為阿拉斯加所做的事情比其他任何人都多）總統，到目前為止！ ）現已下任。這些參議員和眾議員包括理查德·伯爾（北卡羅來納州）、比爾·卡西迪（路易斯安那州）、蘇珊·柯林斯（緬因州）、米特·羅姆尼（猶他州）、本·薩斯（內布拉斯加州）、帕特·圖米（賓夕法尼亞州）、瘋狂的利茲·切尼（懷俄明州，以創紀錄的數字輸掉了比賽！）、安東尼·岡薩雷斯（俄亥俄州）、傑米·埃雷拉·博伊特勒（華盛頓）、約翰Katko（紐約）、Cryin’ Adam Kinzinger（伊利諾州）、Peter Meijer（密西根州）、Dan Newhouse（華盛頓州）、Tom Rice（南卡羅來納州）、Fred Upton（密西根州）和 David Valadao（加州）。此外，肯塔基州前國會議員托馬斯·馬西 (Thomas Massie) 在初選中被我支持的海豹突擊隊英雄埃德·加萊因 (Ed Gallrein) 上尉徹底擊敗（馬西以 10 分之差落敗！）。他們沒有把美國放在第一位，也沒有支持 MAGA，現在就在川普墓地裡，並將永遠留在那裡！唐納德·J·特朗普總統\n轉發唐納德·J·特朗普\n我很高興地宣布，截至此時此刻，每一位投票彈劾你最喜歡的總統唐納德·J·特朗普（我！）的參議員和眾議員/女性，除了美國參議院歷史上最糟糕的參議員之一麗莎·穆爾科斯基（這只是因為我還沒有對她開槍，但這將在兩年內發生——到目前為止，我為阿拉斯加所做的事情比任何其他總統辦公室都多！）現在不在。這些參議員和眾議員包括理查德·伯爾（北卡羅來納州）、比爾·卡西迪（路易斯安那州）、蘇珊·柯林斯（緬因州）、米特·羅姆尼（猶他州）、本·薩斯（內布拉斯加州）、帕特·圖米（賓夕法尼亞州）、瘋狂的利茲·切尼（懷俄明州，以創紀錄的數字輸掉了比賽！）、安東尼·岡薩雷斯（俄亥俄州）、傑米·埃雷拉·博伊特勒（華盛頓）、約翰Katko（紐約）、Cryin’ Adam Kinzinger（伊利諾州）、Peter Meijer（密西根州）、Dan Newhouse（華盛頓州）、Tom Rice（南卡羅來納州）、Fred Upton（密西根州）和 David Valadao（加州）。此外，肯塔基州前國會議員托馬斯·馬西 (Thomas Massie) 在初選中被我支持的海豹突擊隊英雄埃德·加萊因 (Ed Gallrein) 上尉徹底擊敗（馬西以 10 分之差落敗！）。他們沒有把美國放在第一位，也沒有支持 MAGA，現在就在川普墓地裡，並將永遠留在那裡！唐納德·J·特朗普總統"
    },
    {
     "time": "2026-12-21 10:24",
@@ -293,277 +323,235 @@
    },
    {
     "time": "2026-12-21 07:30",
-    "text": "View video",
+    "text": "View video\nView video",
     "link": "https://www.trumpstruth.org/statuses/44016",
-    "zh": "觀看影片"
+    "zh": "觀看影片\n觀看影片"
    },
    {
     "time": "2026-12-21 05:58",
     "text": "The Fake and totally Corrupt News Media refuses to write it, but the last several weeks have been among the most productive Legislative Sessions in the History of Congress. Long-awaited Bills, celebrated Bipartisan Reforms, and Generational Policy Victories, have all been enacted. Here are the highlights:\nNominations: \n \nThe Senate last night confirmed its 6th en bloc slate of Nominees — 103 Nominations were included. \nIn the 119th Congress as a whole, 734 Nominees were confirmed — 80 of those are Article III Judges, including 14 Circuit Court Judges.\n \nIn the 115th Congress, the first two years of President Trump’s First Term, 715 Nominees were confirmed, and 75% went by unanimous consent (No recorded floor vote).\n \nIn this Congress, 16 of the 734 went by unanimous consent, representing just over 2% of the total Nominees. \n \nMore Trump Nominees were confirmed this Congress compared to the first two years of Trump 1.0, and despite unprecedented obstruction.\nIn the six years with Donald J. Trump as President, 322 Judges have been confirmed, one-third of the active Judiciary, and the most currently active in the History of our Country.\n \nIn the 119th Congress, Judicial Nominations were processed and confirmed at the fastest pace since President Ronald Reagan. \n \nThe Senate has confirmed the highest level of Judicial vacancies since 1977. In other words, as of right now, there is the lowest level of Judicial vacancies on the table in half a Century. All of this despite the constant harassment, negativity, procrastination and, the sheer will to lose of, Mitch McConnell, Thom Tillis, Bill Cassidy, John Cornyn, Susan Collins, and Lisa Murkowski.\nSignificant Legislation Passed includes:\n \nPermitting Legislation, which has been in negotiation for over 25 years, with no chance of passing — We got it passed, in full, in a Bipartisan manner, cutting red tape, accelerating critical Infrastructure projects, and getting America building again.\n \nHealth Care: Passed Bipartisan Health Legislation that boosts Health Care Price Transparency, and reforms the business practices of pharmacy middlemen, among other things.\nAmerica the Beautiful Act: Delivered Bipartisan passage to invest 3.6 Billion Dollars over two years in our National Parks, Public Lands, and Outdoor Recreation Infrastructure.\nKayleigh’s Law: Requires Courts to issue lifetime no-contact orders protecting victims of Federal violent felonies and sex crimes.\nFostering the Future Act: Delivered a major Bipartisan Victory championed by First Lady Melania Trump, modernizing Foster Care programs and expanding opportunities for Housing, Education, Workforce Training, and support for young people aging out of Foster Care.\nCollege Sports: Passed the Protect College Sports Act, establishing National Rules to bring greater Stability, Fairness, and Accountability to College Athletics.\nFISA Section 702: Secured a Bipartisan extension of this critical National Security and Intelligence authority, protecting our ability to detect and disrupt foreign threats to America.\nTCAVA: Passed the Major Richard Star Take Care of America’s Veterans Act, delivering a sweeping package of more than 60 Veterans’ priorities to strengthen benefits and access to care.\nFarm Bill: Delivered passage of the first comprehensive, five-year Farm Bill since President Trump’s First Term, providing long-term certainty for America’s Farmers and Ranchers. The Bipartisan Legislation strengthens the Agricultural safety net, investments in Rural Development and Conservation, supports Domestic Energy Production, and so much more.\nThe Fiscal Year 2027 Continuing Resolution: Through the leadership and negotiating prowess of the President, the Trump Administration successfully avoided another Government shutdown, and secure continued funding for the Federal Government.\n \nThe James T. Woods Act: In December, the House of Representatives and the Senate both passed the James T. Woods Act unanimously. In June 2026, the Administration announced its support for this Legislation that revamps Federal Sentencing Laws, targets online criminal networks, and cracks down on offenders who use child sex abuse material to extort and coerce children.\n \nROTOR Act: U.S. Aviation Safety Legislation, aimed at closing Civilian-Military Airspace gaps after the January 29, 2025 midair collision near Ronald Reagan Washington National Airport.\nThank you for your attention to this matter! President DONALD J. TRUMP",
     "link": "https://www.trumpstruth.org/statuses/44014",
     "zh": "虛假和完全腐敗的新聞媒體拒絕報道，但過去幾週是國會歷史上最富有成效的立法會議之一。期待已久的法案、著名的兩黨改革和世代政策勝利都已經頒布。以下是亮點：\n提名： \n \n參議院昨晚確認了第六批提名人名單——其中包括 103 名提名。 \n第 119 屆大會總共確認了 734 名提名人，其中 80 名是第三條法官，其中包括 14 名巡迴法院法官。\n \n在川普總統第一任期的前兩年，第 115 屆國會中，715 名提名人獲得確認，其中 75% 獲得一致同意（無現場投票記錄）。\n \n在本屆大會上，734 名候選人中有 16 名獲得一致同意，僅佔提名總數的 2% 多一點。 \n \n與川普 1.0 的前兩年相比，儘管遇到了前所未有的阻礙，但本屆國會確認了更多的川普提名人。\n在唐納德·J·川普 (Donald J. Trump) 擔任總統的六年裡，已任命了 322 名法官，佔活躍司法機構的三分之一，也是我國歷史上目前最活躍的法官。\n \n第 119 屆國會以自羅納德·雷根總統以來最快的速度處理和確認司法提名。 \n \n參議院確認了自1977年以來最高水準的司法職位空缺。換句話說，截至目前，司法職缺水準是半個世紀以來的最低水準。 儘管米奇·麥康奈爾、湯姆·蒂利斯、比爾·卡西迪、約翰·科寧、蘇珊·柯林斯和麗莎·默科斯基不斷受到騷擾、消極、拖延，而且一心想失去，但這一切還是發生了。\n通過的重要立法包括：\n \n許可立法已經談判了 25 年多，沒有通過的機會——我們以兩黨合作的方式全面通過了該法案，減少了繁文縟節，加速了關鍵基礎設施項目，並讓美國再次建設。\n \n醫療保健：通過了兩黨健康立法，提高了醫療保健價格透明度，並改革了藥房中間商的商業行為等。\n《美國美麗法案》：獲得兩黨通過，在兩年內向我們的國家公園、公共土地和戶外休閒基礎設施投資 36 億美元。\n凱利法：要求法院發布終身禁止接觸令，保護聯邦暴力重罪和性犯罪的受害者。\n《促進未來法案》：在第一夫人梅拉尼婭·川普的倡導下取得了兩黨的重大勝利，實現了寄養計劃的現代化，擴大了住房、教育、勞動力培訓的機會，並為脫離寄養的年輕人提供了支持。\n大學體育：通過了《保護大學體育法》，制定了國家規則，為大學體育帶來更大的穩定性、公平性和責任感。\nFISA 第 702 條：確保這一重要的國家安全和情報機構得到兩黨的擴展，保護我們檢測和破壞對美國的外國威脅的能力。\nTCAVA：通過了《理查德·斯塔少校照顧美國退伍軍人法案》，提出了涵蓋 60 多名退伍軍人優先事項的全面一攬子計劃，以加強福利和獲得護理的機會。\n農業法案：通過了川普總統第一任期以來第一個全面的五年農業法案，為美國農民和牧場主提供了長期的確定性。兩黨立法加強了農業安全網、農村發展和保護投資、支持國內能源生產等等。\n2027 財年持續決議：透過總統的領導和談判能力，川普政府成功避免了政府再次關門，並確保為聯邦政府提供持續的資金支持。\n \n《詹姆斯·T·伍茲法案》：12 月，眾議院和參議院一致通過了《詹姆斯·T·伍茲法案》。 2026 年 6 月，政府宣布支持這項立法，該立法修改了聯邦量刑法，針對線上犯罪網絡，並打擊使用兒童性虐待材料勒索和脅迫兒童的犯罪者。\n \nROTOR 法案：美國航空安全立法，旨在縮小 2025 年 1 月 29 日羅納德·雷根華盛頓國家機場附近發生的空中相撞事件後的民用與軍用空域差距。\n感謝您對此事的關注！唐納德·J·特朗普總統"
-   },
-   {
-    "time": "2026-12-21 05:37",
-    "text": "Tariffs are bringing Companies from around the World back into the United States! President DONALD J. TRUMP\nThis Ontario company has been paying $500,000 a week in U.S. tariffs. Now it’s moving two production lines to Texas: https://www.thestar.com/business/weekly-u-s-tariffs-of-500-000-could-force-this-niagara-packaging-manufacturer-to-relocate-some-production-to-texas/article_840f8b74-753b-4bc2-8648-7a462443f4a0.html",
-    "link": "https://www.trumpstruth.org/statuses/44013",
-    "zh": "關稅正在將世界各地的公司帶回美國！唐納德·J·特朗普總統\n这家安大略省的公司每周要支付 50 万美元的美国关税。現在，它將兩條生產線轉移到德克薩斯州：https://www.thestar.com/business/weekly-u-s-tariffs-of-500-000-could-force-this-niagara-p ackaging-manufacturer-to-relocate-some-Production-to-texas/article_840f8b74-753b-4bc2-8648-7a462443f4a0.html"
-   },
-   {
-    "time": "2026-12-21 05:18",
-    "text": "View image",
-    "link": "https://www.trumpstruth.org/statuses/44011",
-    "zh": "看圖片"
-   },
-   {
-    "time": "2026-12-21 05:18",
-    "text": "I am pleased to announce that, as of this moment, every Senator and Congressman/woman, who voted to IMPEACH your favorite President, DONALD J. TRUMP (ME!), with the exception of one of the Worst Senators in the History of the United States Senate, Lisa Murkowski (and that’s only because I haven’t had my shot at her yet, but that will take place in two years — I have done more for Alaska than any other President, by far!), IS NOW OUT OF OFFICE. Those Senators and Representatives include Richard Burr (North Carolina), Bill Cassidy (Louisiana), Susan Collins (Maine), Mitt Romney (Utah), Ben Sasse (Nebraska), Pat Toomey (Pennsylvania), Crazy Liz Cheney (Wyoming, who lost her race in Record Numbers!), Anthony Gonzalez (Ohio), Jaime Herrera Beutler (Washington), John Katko (New York), Cryin’ Adam Kinzinger (Illinois), Peter Meijer (Michigan), Dan Newhouse (Washington), Tom Rice (South Carolina), Fred Upton (Michigan), and David Valadao (California). Additionally, former Congressman Thomas Massie, of the Great Commonwealth of Kentucky, was soundly defeated by Captain Ed Gallrein, a Navy Seal Hero who I Endorsed in the Primaries (Massie lost by a solid 10 points!). They did not put America First, or support MAGA, and are now in THE TRUMP GRAVEYARD, and will  stay there for all of ETERNITY! President DONALD J. TRUMP",
-    "link": "https://www.trumpstruth.org/statuses/44012",
-    "zh": "我很高興地宣布，截至此時此刻，每一位投票彈劾你最喜歡的總統唐納德·J·特朗普（我！）的參議員和眾議員/女性，除了美國參議院歷史上最糟糕的參議員之一麗莎·穆爾科斯基（這只是因為我還沒有對她開槍，但這將在兩年內發生——到目前為止，我為阿拉斯加所做的事情比任何其他總統辦​​公室都多！）現在不在。這些參議員和眾議員包括理查德·伯爾（北卡羅來納州）、比爾·卡西迪（路易斯安那州）、蘇珊·柯林斯（緬因州）、米特·羅姆尼（猶他州）、本·薩斯（內布拉斯加州）、帕特·圖米（賓夕法尼亞州）、瘋狂的利茲·切尼（懷俄明州，以創紀錄的數字輸掉了比賽！）、安東尼·岡薩雷斯（俄亥俄州）、傑米·埃雷拉·博伊特勒（華盛頓）、約翰Katko（紐約）、Cryin’ Adam Kinzinger（伊利諾州）、Peter Meijer（密西根州）、Dan Newhouse（華盛頓州）、Tom Rice（南卡羅來納州）、Fred Upton（密西根州）和 David Valadao（加州）。此外，肯塔基州前國會議員托馬斯·馬西 (Thomas Massie) 在初選中被我支持的海豹突擊隊英雄埃德·加萊因 (Ed Gallrein) 上尉徹底擊敗（馬西以 10 分之差落敗！）。他們沒有把美國放在第一位，也沒有支持 MAGA，現在就在川普墓地裡，並將永遠留在那裡！唐納德·J·特朗普總統"
-   },
-   {
-    "time": "2026-12-21 03:51",
-    "text": "View image",
-    "link": "https://www.trumpstruth.org/statuses/44010",
-    "zh": "看圖片"
-   },
-   {
-    "time": "2026-12-21 03:36",
-    "text": "View image",
-    "link": "https://www.trumpstruth.org/statuses/44009",
-    "zh": "看圖片"
-   },
-   {
-    "time": "2026-12-21 03:25",
-    "text": "View image",
-    "link": "https://www.trumpstruth.org/statuses/44008",
-    "zh": "看圖片"
-   },
-   {
-    "time": "2026-12-21 02:21",
-    "text": "View image\nView image\nView image\nView image",
-    "link": "https://www.trumpstruth.org/statuses/44007",
-    "zh": "看圖片\n看圖片\n看圖片\n看圖片"
    }
   ],
-  "total": 25
+  "total": 23
  },
  "tw_news": {
   "groups": {
    "台股": [
     {
-     "title": "台股反彈逾4600點！專家點出法人轉向 最怕「這類人」又衝進來 - Yahoo新聞",
-     "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPTkZqV2hiRFpfeXhnTy1YY1QwWWtJQzZXX2JtN2M2RkZrYjJwUHBXY0R5YVV3RmhpcWFac0pkVnd6NkdGYjhNNEJFV01HaTVlbm9qajZPU2hmc1NfaXYzbGlHQXVkNnJfdmJDUFB0cm1sNHYxRHlaYVd5M2V6ak45TlBmMFVtZmlwMTNHeGJIaExGU1U3OGZDWU1uR0Y2Mkk1SmVjeTNWNzRhQ2JjaWZfUGJuNENPWGdfaHJTVk9RV2s2MWZpTHJSb1FzVzRicUh1dVpEdEJ3b0pfeFdFWndJTjA1bEFnekNHbkdZalA3OGlVeDZOYzlrNzdibzVXTjc2bmlJWlhNSzcxT1RxVlRhUEhLUUlwTnMwc05STVJ0Y2tIbTF4dS1pUUdEZXdGMWd3VTRWckZQZWNkakFTNFdHMnN1ZG04VDVjakF0VEF6eW45U0wxNnVwWGE3VWlWZ3dNQkZnSXlJZDRpLWFDaDA5WGZR?oc=5",
-     "time": "2026-12-22 00:16",
+     "title": "0050已417萬人上車！台股「20檔ETF」受益人數齊創高 主動式不到一半 - Yahoo股市",
+     "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPZHhoMFJmMzJkZ21fMFhULThHNHZRZXBfMjRiZmNkUXNyTnVHRDNZT3pyTzQ4UTUwSnZod2tFcWR2WllpaUZlUWhTSWZFcEtXejV5QUdQX2haV1ZOMWRWMWlfSm83MlEtSURZN0ppRUMzOW91SzVJYVJxd1lXLUtYNTNPNEFGeEZfS1VnbXhPbkVMUVFpZUpRcWdoYmRNZzZjU29XNkNSZ210WkdyV0ZWdmQxdHFQSERlZFByMzlDNnZsQzc2QS1faFFrR1A1N3JqbWpCOXFKYlUwd05sbDh4VUNHQUJXQkY5b29zOC1EUmlMOWMtUDFTTUVpSzMtODNrS3Mtczk4dG1pU3FNckxEMUN1Wko5Q09ZUUlTeE9IdVhqOU93WWptX01vZFllcjN0LUUyazFNcEZZc1p5SW9YX0x5RlRqZXZ1bDNSdEJaWGluV1hfVFB2eFBKclVEd2Iy?oc=5",
+     "time": "2026-12-22 06:45",
+     "source": "Yahoo股市"
+    },
+    {
+     "title": "台股恐慌近尾聲？「31強」回歸多頭 - Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMmdCbFI1WkRwREQ5OVJ3OGRibGpZeHQ0ckR5UnBaalF4VmpPa2phbEE3aERFdjhQekVxM0JMVUN3S0FiN0phNmZhWm1Xd3phQ2VNdmQzeU1ndWNYSkFQcV82cE5saVZCalpxZmhXclpSVjRZSFVqVlNLMlRMNU8zb252UmNkTFVNa3diaGdUbnVzWVkyZ0prTjFOY1N2ak1pY0RtS250TjBCaXBwLUFNdnBOM2FxbEdCcV9GU2ZyV2lONk50TWF5NUFiYU5Bb05YTGNrMlpfWVBydEYzZGVGX2JZeVJsMXps?oc=5",
+     "time": "2026-12-22 06:35",
      "source": "Yahoo新聞"
     },
     {
-     "title": "【台股12/22日盤前分析】 - 台灣好新聞",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdjNWR1lDTURBZmNNa1JzdWwyLWxtbUNZcTlyYU05U0NNbjI5ei02Sjg2TmxueEkxWS1ZNThPM183TUItSGtEZExPaUk4cklsMk9fb2xrcDVWUWRZTTc2Y2g3TEVNcFFCR21fMjVTUVJaRW1ndTJWU25SWkhxMl9PdjdsRUo5OHQ1Nl9ydHZ5cDRzX1JPZVBITkc2MFlfOE1hTkZnQXhWcHViZFl1NkZ0VDJnbjlVaWRjMVMxNlozQTV6djg?oc=5",
-     "time": "2026-12-22 00:01",
-     "source": "台灣好新聞"
-    },
-    {
-     "title": "記憶體、機器人、資安輪番漲！陳重銘揭題材股操作心法 台股回彈波就看「1數據」 揭曉 - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxNS3NNU2VWVFVyWmp1RFF3ZXRCWm14aWtSSjFJakQ1TWRzTGxYUFZfTTNfSUpuaks1cnRqRWhieUdpdzd5SGQ4TFJYQTdiVzVCNGdaX21TWDM1TXFUbElYRXpQaWNKM2lsVDY0OFg3Q3d3TTAxVVVLRlB3SXFweTY4RjdkSWNDaVMzTjdXYmJhVU1OWEg0SjFoZ19HMk4zdlNVd0tEX2dIaURrbWpLdEhNZHU0dXgxdFFBaS1kUllHSVRmQTlUc1hSeU1rOXU2dTJkR1Z4YWllQWIwZF84eDZHWjE4aUZxLTNKQmJSQVF0bExYc2xNeUY5cVR1Rkc3Y2VCX0NVSm9id0txN3ZYS3Q4aldyZ0pBTzh2UjFXb0VzVnRwNnY3ZDFSOFJLMU9xejFlcktCb2R4OHZhZVpmeDZ4cVlweVZMR2tXdm5hRVRXNnlPTlBYbFdhclRhSDBqRkRIMVRNZEhhalhFWDhzemJKZ0V3OUp4a191OEJNWFdNWk16M0I4Z1FXX05EM05ILTJ4eGd0TFdaSDZlLTZNQVRWS0g3SndsdHdSY1BzYVp0TEgyWE1hVTNvV2l3Vk8?oc=5",
-     "time": "2026-12-21 23:45",
-     "source": "Yahoo股市"
-    },
-    {
-     "title": "10月喊5萬、12月嘆不碰台股！股海老牛曝「這種人」受傷最重 熱鬧進場含淚下車 - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPeHFoOElFZnE2U2gxeDdvSGtQRlFvWkR5WFdxNkxfOXcwcTRhOFVqSS1udDNoUVgwUElBNXZydlhMbXVtVlRmUFpzZmZxT1RjbUlsTmpHd25MN1g5czJkYjNwSWxERXYwYzdOMkNvbmxYYlpCaXFYOUZpLWxyeDhWN2RmeGJncHNJS2stUnVGRzdkUTgxcDR4QnRDdnh2eExybVFfNENLU2QxeHRxNlYxaEFBZ3YzRThWZWwyRGFRZEUyc0NHNzlhamhhV1pQTkpFUGpzSHBVcXRLQWJ0d1RrdUlCbU95NVpZb0IyUzBLZTdnYXJPNWJSdHRTeml0TDBOdnlTRzg2NkxickpqTHBYYk44WktrYUN5OE9RTDd0QzBNdjJzYVBudTk2cm81Y1FsR0JVMzV0MjVSTjdiLUZSd3J5VlFodXVmcFFqV0QxRTJGWjg4M2ZGX3c0TGxtWnRVT2Uw?oc=5",
-     "time": "2026-12-21 23:21",
-     "source": "Yahoo股市"
-    },
-    {
-     "title": "台股狂飆千點逼近4萬點！外資狂買472億又加空期貨 專家揭「渣男操作」 - Yahoo新聞",
-     "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxPMDh3WXJGalVCNXpiT1NsclU2OEQ4ZV9nc241Uk9FNjA0VGxreURETkFTd0VpVWlvR1VjRVZPYk9BWnc0Z1h6VHJXVW9IZ1JFZjYxdjNueTQtbThUZ0ZJa0NyWlhUUHpsVFpTVUtuRkZGQ0ZjRWdJd3F4Z2pqaDZrX3FwV2RQRGhjbUNFZml3WjNLZ2Z1Y2RJX1pmeWlFTExLOVl2X0VYVjJOYm84eUdITXJpcGRnQk9YQnJ4aVd6QV9HQ2QzZlNqTmtWdEVkUllLX25yaVBRcDJlWldsVVppNjdpWE1jOHhVMktYbHl1aDF4MEVxaThEcVVxWW9GWFR3bnp4bDJKZmQ3QmdWVHFFUWdjbmVPYi01ZEZJOXpXOGVjUjFmTm9nd2JUUmpiWHV1dVJIeEd3eHRGTkdHYm5CQ2loZkhYWlBUSWZfbzI4a3dDV1pvQ1YwazVUU2NsNUd0WmdwQnh0RUp4c1hyNE5NeDNqR2lBcnpOVGhqNWFGbTJ0UnRMWkNuTXpvVDRvQzc3MmFhN05oSklQU0dPbVB0RA?oc=5",
-     "time": "2026-12-21 22:49",
+     "title": "破底翻成形！台股衝4萬點可追？摩爾謝晨彥示警：套牢區在前方 - Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNcjhZLVBTSF9mRGpTa3dDSjdsU3ZGaW9sdlp6SVA2N25LdXMzMWJuTGd4dXlwVC1ZM04wb1g5YmlmMmo3S2s1UUI2SmNKZVBEdHR3RFhpUGVPUUdUTVdOTTFPdjlxcy16aGhkbUtQM3VQZGMzdlJSSnJWWTRCY0djdkZTb2xSaGR2R0pPWHM4eV80eTBUNTZCZTNIWTZzbTBkaHhDM1dSR1ZQbXNPWGtrM29hNy1ZaFlndmI3ZmFNTkRWNlhlZjZLLTE3WHlJckJwbVhyQzNDOUNlcE54SnBuLTdpald1YUFfZ2ZZMmd0RTJ4RFB5a1dOMFlBZUNvdUlkUU9SZUc4T2V4XzJqTUdYWklScEZTM0d0Vl8zZ0hsejhMakRxTkY2d0xHSjhGUXB0U3NZTjQwNjhmdW1ITjZzUkpHTGoxQ2RLMlRSZmxwZU5JV0k1b09KeEZ2WHc3VVhyWmVSRVBxSDhyTjA4emZwTVJScTZwdEpnMjhGbFRmRVo2aTBZ?oc=5",
+     "time": "2026-12-22 06:05",
      "source": "Yahoo新聞"
     },
     {
-     "title": "美股早盤／台股回4萬再等等？美股四指僅費半跌逾1% Anthropic重挫8%、台積電ADR反漲近1% - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMixgNBVV95cUxPQUd6YnVMaC1hWmYxVXlZSk9iYy1CUmhrU3FEODZqR1FRVkptek1uRDAtTGFvZXBxRG9hejJFVlBBejJxbmRyMDlqeFRkak8zclk1ZWZxYTJXR3pFbUw2bjNCelRNeHBWaDJ6ejBCZnVwLVl0TUp3WU8tZ2cxQ2pMSEo2SVZHaFJOcWVtOEozVnFESTBNbV9aRXJqaUczOFJBdzk4b3V4V05DWTc4VjhJLWNOMkk0TDh3aFJiM051VTRNa0RjZm9oUU5WX0xMb29QZGtuMXBQQkZyanRScW50UUNNMHJGY18wd1h3UHVMaG9TemlpeW5wSFhGUWNLeEx3S2hwMXcxT0o4TTgtUldVQVVlNE9TZzFRR3NUQ2xWeGdjU1IzNUtnMUZXemZDM09sQV9mOUx1RlVRekNIN0VBd0F1cU5ZNHZpbklDZUIwOUxSWktaVWEzZ09VS3I3dWVTb0NVb3RkSnFVSzVwb1RCQk9uNDhYbi1jZW05UUJHRUlLVTNIdU8tRVdIbmtEeDhzM3VTRVE2VFhxcUZqMzBIWm4xb1l2cmdGSDY5bDFrMk95ODFFbGRxbnFoTVNrcjNlbkwySU1B?oc=5",
-     "time": "2026-12-21 22:48",
-     "source": "Yahoo股市"
+     "title": "〈台股盤前要聞〉環球晶徐秀蘭：明年營運展望超預期、國票金明年股利配發率恐難維持9成 - 鉅亨網",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zZ1NwekJST3R1Zll2T1Z6Y0FUMmx5Q3U4SldJLWZaRlB2T2tnNnIxS25sLVFLbmVqeW9KZ1JXVG9SSEhETUJ2V2VnUXRrY0k?oc=5",
+     "time": "2026-12-22 05:10",
+     "source": "鉅亨網"
     },
     {
-     "title": "台股重登月線 反彈能走多遠？16檔「外資雙重偏多操作股」扮多頭明燈 | 市場焦點 | 證券 - 經濟日報",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wdDN5bS11bklqNC1HN1lOcHBDc3BNdGxPMkxscDJMdlVnalNDZU1vUmdZb01BeXIyZ2NyeUNfdmt6M1Jha1JVcGJoaXBlUUt2Zmo4R2FxMGxGdw?oc=5",
-     "time": "2026-12-21 22:33",
-     "source": "經濟日報"
+     "title": "台股上周V轉！「44強」資金大挪移 - Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcVpzdlRGb0RjNXJRNnRxTTNCNWM0SkxWME1BVXctVWFrUkJKVjFZNG1YcldQeDZkNHhEVC1PUFNBT1dzQkxaU1lvZkFiM3h2Qzc4aFhGU3NzT0kxdFpxM3MwOGRjRWVlN0ZyNkVHYlJCdGN6LXgzQi1MY2JvT2pFekZOZnRFbFVpcFdjUjBJYWtpUnZzdXNGNy1DblNBWEEyNU1ZbjFNYkVVU0dpSXVjdWFNQlBSYkxDbWpmaXNJcWVHYk05TEttWWxsdzlQTWR0TlhZdnBISGpCV0R6LXc?oc=5",
+     "time": "2026-12-22 05:05",
+     "source": "Yahoo新聞"
     },
     {
-     "title": "台股法人態度大變！財經達人提醒1情況：不要太多貪狗跑進來- 財經 - 中時新聞網",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMVENiZTZJemxIRDNQMm84TENmQjYxM1BIbEo0ZHo0cEdKUUwxNEEzSm9ZaDRNTXVuaXhoaGlXY0tTZzVSblNpWHM2eUtxZzg1N2ptVElxQUwyY09rRVNUSmtkNmhMcEZEM1NBbjVR?oc=5",
-     "time": "2026-12-21 22:17",
+     "title": "台股ETF受益人數續創高高息吸睛- 投資理財- 工商時報 - 中時新聞網",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HUDYtb1lLRld2S25ZSEJwdVQzbGpEemFjN3FMR2NFbGR2dkk2SFhOZzJXZmt5aDZRTXlTNmYwcmhHU2lvWWZobmlwZmJ4cmZzbHZOaVVLcGMyYVFfdkpEUHFGYUVuRHI5Tmhr?oc=5",
+     "time": "2026-12-22 04:10",
      "source": "中時新聞網"
     },
     {
-     "title": "陳嘉偉突曬「放空13檔」喊不怕人看！台股漲1083點也沒壓力 認了YT頻道遭關閉：有在修 - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPMU9icVk1M1UzSWwyUHBPSE9XNTdNUWlzd3BVM1BSUURLNUpwME9LTTFIYlo1WkduVHF2eGlEdkk0QktGNnVObUZTc3JVZG1XN1hjQlp5UTFSQzJRZHBqQ2swTDlEdEg3NDlKN0FyLVV2bE51N0hrRmxTQ1BicnFPQ2RiOUhRcGo2WDd0dWVRdTZfSDl5NWFvYnppdlY2enVmeHc2UndPWmRmM0RGWV80WTk1Y2xtaWo3TGRmQi1kU0FUT1kzMGRUSXlSTFlTeEY1MERpS3JwOWpJSmtMbFV6ZUMtcnV4bjBVMjZRb3JURklRbVFFbGNqd0VtakVMZC1Rb2M1Z0FLNE1KTlZxSzQxUkpVWVZyMFFoWkN4RXVhTnRXYjQ0djh0djdIWElkYmQ5dTdGOHlfNEV2OXRvTW5zdERCanM1ZTl3bUFORXdiby1zNU40MklDVXpVcXBmRW94UkVYR08zLV9Jby00ckZ0TWk0UGY3OFBzUkZwOUdpdnJxMm51RGg5OU1QQUpSMmpoUmM3UWZlNVZZNUJsdVJTSkwteGxQTHNtX21pNGZTZGg1OVJJS2kwLXEwcw?oc=5",
-     "time": "2026-12-21 22:12",
-     "source": "Yahoo股市"
+     "title": "外資續大買台股 新台幣連二升 叩關33元 - 中時新聞網",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15YWxoVFA2eHFiY3dId3FJY1g2cWxBVVNaU2ZRTTB3UFR5ZWd3dG0tM3BvSWdlcHJqOXIwS3psME0weGZlYWFDeGEtT0dRZXFnVjVLT1pVTDJFMWk0YW9CQlpSTDZyeWhyc3dV?oc=5",
+     "time": "2026-12-22 04:10",
+     "source": "中時新聞網"
     },
     {
-     "title": "外資左手買股、右手放空！達人直呼： 渣男 曝台股反彈「還差1關鍵」 - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNTms3V1ZKR2djTFNMXzFBcTltMHpUeGtZQUtZTWNFNWNkb0VNUEdCNzIzUXdzU093Q3pOc3gyN0F6Um1rbWRMY1EzWFA5T0I4aVk0X3NfSzBRUHZtenhQMVFlaHFvM2l3eG9xYnc5WGV4WHluOFBSR3NNWUdFUHpmMF9RQzVwNVR6N0xXZS1YQUh5VVBQNDA4OTlnQXZmdHhjd0M0ZW1xMHB1eTFucW9iWjZ5bm1TZmpTUzJzcFFhNFBxQ01FZFBpTFRtS1hwdkkwaFZ1ZGh3RFFTc2lxekxYUTRxazRlSmFyeFZ6MTAyUzRzanpndGZEeFdid1hJTVRhU2xCd0N4Skh1eUhpM0N6RmlyS1FhTnZIaFlKdjZxelBaUmU4MmRfS0Noc0ZPdXFNcTd5ejg4MzgzOVhsZDBKLWhaSFdYckppUE5Dd3puZTlsWXVqOGlLMm5YNEs?oc=5",
-     "time": "2026-12-21 22:00",
-     "source": "Yahoo股市"
+     "title": "台股順利登月集團衝作帳行情- 財經要聞- 工商時報 - 中時新聞網",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82NU42Q0RtQlVkMWZqYVVydkZlbEZESHVjOG5DTHpUM0Y5T2ZkMGYtV3pTcGQyT2tUN1loV1BJbVR1cHpQa2ZYd0JGWkQtYUE4VFJQQVU4YmhIckNhU0ZuVjA3c3Y5U0hpM1Bj?oc=5",
+     "time": "2026-12-22 04:10",
+     "source": "中時新聞網"
     },
     {
-     "title": "台股躍亞洲基金首選！淨加碼50%居冠 35%看好AI最受惠 - TVBS新聞",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ka2kydUZpRWV3WERCVGE5d2hHb3pFRk5TSjh1Ykc2cGRvX0FPbGVMSXBIZGZXd2dWRFlQT1k0b1BLMGhVcWRWVWp1azVPZGM?oc=5",
-     "time": "2026-12-21 22:00",
-     "source": "TVBS新聞"
+     "title": "權值F4齊衝台股年底作帳行情發燒- 財經要聞- 工商時報 - 中時新聞網",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EUVlrQi1LT0szUlRsQUYtWGNDVTMxSzRhcmhhTFZpZkFmYzllN0xiRVRLRjRSM2JFTnZ0aThlbXA1d1NDNUJuSkRraDBWNVMtc1ktQWM3OGpsZjBEOFcyM0JMR2g3X1NFcEp3?oc=5",
+     "time": "2026-12-22 04:10",
+     "source": "中時新聞網"
     },
     {
-     "title": "台股大漲1083點！陳重銘：最擔心美國「這變數」：明天見真章 - Yahoo新聞",
-     "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOVXBvS2VWbVd1Y3NrZ3pRb3RwNnRxekZ6UkFhSDcxLXRxVnVjcG5uSlVDLURQTkhLbzV6QWc4MndMUnozUTVmSFNhZURpbFowLWdaMlA3UGZGNkVTNUZZUzBZSUN3bk1LaE80TmpLLWZXaTJ1VXJ3UXIxZGRyRkZMYUUzbVFUMXFtV2xIZVMwVm1pdktFR2k2cVJiQ3V2OFF5MmY0SDBPZ1NXdEpnWEdLQjlRX2h0Z1NRU1hpaDh4b0FadDBxRzJFMC12Y0hjTEYtMm9qeFF1eWdpaUY0Q2VCeTg0cXF4eE83STdJVVBxR21Uby01TUY4SlUxUG1pLXBiQXk5RjlBdHd3bjUxc0lWUWJuVEFIaUdhWEVTTmhYRDA1a05Fckd5N0ZEcWpua1BzalE0d0VhVFNhcGNiQVJqRnFyU0ZFNUFYM0k1ZEVrRlpTU1BYVTZnWFB3?oc=5",
-     "time": "2026-12-21 21:57",
-     "source": "Yahoo新聞"
+     "title": "台股拚戰…亞系外資沒放假 專家：後市留意期貨淨空單水位及匯率走勢 - UDN",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wQjNRU3RmbUIzSmNodHcyZGJNMlN4VGgzVHo4YURadXBRNWNNNjJacGp4OHc4Z3RnSUlUenVvYXNxNU1nUzJMb2hLdDhCTWg00gFWQVVfeXFMUFlDNmZmeHMtMUdqRm5LZkVxMndhUGtlVE5Dd0NoYUNRVGtwdDhJejhnOHAwYTdheTYwUGo4NkhOelFPcHhYVTZmNUdYdmREMG8zbU9POXc?oc=5",
+     "time": "2026-12-22 04:04",
+     "source": "UDN"
     },
     {
-     "title": "【台股盤中】台積電、聯發科領漲 台股高漲1100點 強勢站回39K - 非凡新聞台",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16N21nXzNTUURseVFMVEZNMjlXTHFXQ3JUay1Jc2xBSnIyZ0kwcUk5amE0UUJjVVgxbFJCaEJEbmlXT3loeDNwWUNYOXpsMW9rTVhlMHhidDVmc0FoclNPdg?oc=5",
-     "time": "2026-12-21 21:45",
-     "source": "非凡新聞台"
+     "title": "法人：台股短線買大不買小看好五大族群| 股市要聞| 股市 - UDN",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYUmpEcEluNEdKOUVsZUVRZlBrODdyVjJfS3lVU0tTX3dwNjROSE1GRnJUazV6cDMyYm1pd1Bnc0xkeDhtM1VZa1FreC1oaGplemRoa3I5Vi1iUzBSbGd5cTZBbl9jZlFfNlkwdnhtSTVoTVk?oc=5",
+     "time": "2026-12-22 03:56",
+     "source": "UDN"
     },
     {
-     "title": "台股收漲1083點 逼近4萬點大關 - 大紀元",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90TjBteklBS0tmcDgzWHgyNjdYX19lQk9tRHNiV2dNMkE3RDF0VHhkaUFhd2J5SHF2RmxQNktUbzlKWDZVazNlRHpRS1hRRTZZVDl0RWc0SElBRnJNT2xqVFhR0gFnQVVfeXFMT2NZTG0yU2ZmeUVBVFVhQjRmVlRVWjRxYWI5d05qLW5qZFZnM2J2cVoyRzVNMlFkd0FhUVBCdWFaR0NEYm82QXNIazlRYlhWUUw2YkRIVTFzWHJwOENSMTVlcWVNbHRiOA?oc=5",
-     "time": "2026-12-21 21:40",
-     "source": "大紀元"
+     "title": "OpenAI趕著上市、投資人卻盼它別急！兆美元IPO面臨哪三大考驗？",
+     "link": "https://news.cnyes.com/news/id/6700971",
+     "time": "2026-12-22 03:50",
+     "source": "鉅亨網・頭條"
     },
     {
-     "title": "0050投資人數突破417萬人再創高 主動式ETF逾7成掉粉",
-     "link": "https://news.cnyes.com/news/id/6700827",
-     "time": "2026-12-21 21:36",
-     "source": "鉅亨網・台股"
+     "title": "權值F4齊衝台股年底作帳行情發燒- 日報 - 工商時報",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RamswRFpZSDN2czRTOTNPaHNvWXBLN2xRTzFOdHlzMEZUTl9ZcnJLQ05yU3hZNkphaVhNNkJ2WW5ITmhVRWFkdTJMSFZ2bW5qMXlPdDNQcFFMM21CajZB?oc=5",
+     "time": "2026-12-22 03:00",
+     "source": "工商時報"
+    },
+    {
+     "title": "台股順利登月集團衝作帳行情- 日報 - 工商時報",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zSjZVeUFBRGdNYXFUUlR1NjcyZTM0MGcwUGRaT3BpOFZhRnlISTdrVzVHcEhLeWcxT1YzSG1JdlJnMkV5Q1hPNGlSdlBQTUN3SlFUbU1OVlpxTjZCQWZV?oc=5",
+     "time": "2026-12-22 03:00",
+     "source": "工商時報"
+    },
+    {
+     "title": "11月台股基金定期定額7檔最夯- 日報 - 工商時報",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLTkZqZXFxcUxkZ211TmQ4b3NMeS1Na2F6bkc1bDJXZXVKUU52TnlFMFpYUFFOZl9IYXJkOGZpUWdHTnpzT2JXQ3BuWWNJNEgyM05aQ3U1YnFhRjNsb3p3?oc=5",
+     "time": "2026-12-22 03:00",
+     "source": "工商時報"
     }
    ],
    "國際與總經": [
     {
-     "title": "全球最大主權基金53%押美國 前執行長示警：該大砍了",
-     "link": "https://news.cnyes.com/news/id/6700783",
-     "time": "2026-12-21 23:27",
+     "title": "ICE砸上億建監控系統！Palantir拿逾2.4億美元 目標每日逮捕3000人",
+     "link": "https://news.cnyes.com/news/id/6701099",
+     "time": "2026-12-22 07:30",
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "盤中速報 - 和康電訊(MTSI-US)大跌5.08%，報258美元",
-     "link": "https://news.cnyes.com/news/id/6700917",
-     "time": "2026-12-21 23:21",
-     "source": "鉅亨網・國際股"
-    },
-    {
-     "title": "〈美股早盤〉年末行情有戲？科技股帶隊走高 三大指數挑戰連四漲",
-     "link": "https://news.cnyes.com/news/id/6700696",
-     "time": "2026-12-21 22:39",
+     "title": "馬斯克與SpaceX送耶誕大禮！已啟用川普帳戶每戶2股入帳 價值約新台幣1萬元",
+     "link": "https://news.cnyes.com/news/id/6701048",
+     "time": "2026-12-22 07:20",
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "最強AI誰先用？OpenAI、Anthropic洽談上億美元合作案",
-     "link": "https://news.cnyes.com/news/id/6700867",
-     "time": "2026-12-21 22:15",
+     "title": "川普祭100%無煙煤關稅！台灣等貿易夥伴設15%上限、英國10%",
+     "link": "https://news.cnyes.com/news/id/6701080",
+     "time": "2026-12-22 07:10",
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "【美股盤前】甲骨文揭露1好消息 外媒嗨喊輝達「無腦買」 - Yahoo新聞",
-     "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNMng5TTZiaVloZUMtMk51LTRsbEtkc3RmNF9qMHpCTDZZRVJ4bUtpTFpHcV9oWWxWOU9jdnVTWDhrMVJ2OVhWQThhal9yZVE4eTEtVkFlVjQ5eFdaVUp6LUdzQ1hQUjd6ZEsxRHhmOExBekVQUll3UG84MTdlX2FMUFBQMVhJRnRiWXRiaktmS191NnQ1WGhGX2d6dGd6QzVtblhweUkzeklyMGtpSU9CRUs0SXA0Nkp6N1gzYzJPazREYWhWY24wUHF2UnY5UDROb0FFRk9nTDUxLVplN3lCRkN1V0lDNms5R3htYjY0Z0FvcjVMMk5pQjRsWWpfVGhDU3pmQUZIZHVfVHUybzFYaXotZjZGeHlzUTh6bWNPQnZHbWQyLVlDRW83ZnJrZGtjeGJraC1UOGNQanFDaWptMUZFYUJpUjYwc2h6QUdzalRDaGM2?oc=5",
-     "time": "2026-12-21 22:15",
-     "source": "Yahoo新聞"
+     "title": "美眾院331比0通過晶片出口管制法案！將送川普簽署 阻技術流向中國 - 自由時報",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55TUhLeEY1MFhaY01sRjgwMnNSMkg2WnRjSlNwRk9TVDJKakNMdTRQdWNIZXBtODJMd1hNdUlkUm5NaXUxbmhaV1p3UXVlUktRS1dMbV9LMVFGeWdQTFhwcmx2WnZYZ9IBa0FVX3lxTFBxRy0tcTJRTUJPNHFqZzI0RmxLOThZMTF3MjBXTV9BcUFzbGg4M19oTVJjQ2dFNFEwSFh0SGpGUVpqWjJ6WllmX2c5SzUwdnh1cTJLOUFUSWhYTzRpQVl1Wnotb01rRDAtSkdB?oc=5",
+     "time": "2026-12-22 06:51",
+     "source": "自由時報"
     },
     {
-     "title": "波克夏達美航空持股升至10.6%！今年持續買入、持股市值達57億美元",
-     "link": "https://news.cnyes.com/news/id/6700278",
-     "time": "2026-12-21 22:10",
+     "title": "索尼打贏關稅退款官司消費者別想分一杯羹！ 法官：付錢買PS也拿到PS了",
+     "link": "https://news.cnyes.com/news/id/6701079",
+     "time": "2026-12-22 06:50",
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "歐盟汽車排放標準與「歐洲製造」規則未達共識　2027年再議",
-     "link": "https://www.cna.com.tw/news/aopl/202612210291.aspx",
-     "time": "2026-12-21 21:49",
-     "source": "中央社・財經"
-    },
-    {
-     "title": "屈臣氏門市生意不好 遭爆中國員工自掏腰包衝KPI",
-     "link": "https://news.cnyes.com/news/id/6700817",
-     "time": "2026-12-21 21:46",
+     "title": "電力成AI最大瓶頸！Anthropic開48.5萬美元年薪挖人 輝達微軟亞馬遜全在招能源專家",
+     "link": "https://news.cnyes.com/news/id/6701069",
+     "time": "2026-12-22 06:40",
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "美參院通過晶片管制法案 中國痛批美築AI版「鐵幕」",
-     "link": "https://news.cnyes.com/news/id/6700796",
-     "time": "2026-12-21 21:21",
+     "title": "美股何時落底？富國銀行揭四階段：輝達必須先止跌",
+     "link": "https://news.cnyes.com/news/id/6701010",
+     "time": "2026-12-22 06:30",
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "【美股盤前】耐吉EPS不夠發股利！穆迪降評警告 分析師喊別為領息買 - Yahoo新聞",
-     "link": "https://news.google.com/rss/articles/CBMikwNBVV95cUxOdXM4aEJBdl91X09sM1EyQkRMSW5vRXdBc1hxVDVhY1JnT2xQd2E1alFocWZ5ZFNjTlZNLTZoT1Y4d21rb1h3cHdmSVBBMXRRbU5uUHlLT1ZqSExvM3BOampzVVZvV2IySUNQeURZZV9ZUEFxd3l0ekl4Skx4TEVJU3JTNzZZWUFSYkxmZEtENk9mRF9tazFCSDNUajF0MjM5d0hielU3eHhZVHBUc1ZCREpVb0lHNXFDZnFJN0hzX0Q0NlhuWDZyNWg4NC1FRzZ0UlYyQ0NUaEJFdVNvRmtoTkVqVTlWbW40WTd2c2RyMEc5OWxCZjl6Z2ZWNF93S0t3UGtGdXVwM2E0WTVTcVlWX0l4QTREdnBZNHVNTXpHeEhzRUN1TFl2RXZmcTNfTEE3ck1ua1FvbVd5M0JDRUtiRHFmYXZsLU01a2h1NlZtSjVGd01VNnhGU29GWVU5Q1oyQ1dpMGthNUdFSlZuSnJRa2p0OThHS3BTdzZYNkthRDk4WHpYSUFZZkVNQm5lMFg5X2FJ?oc=5",
-     "time": "2026-12-21 21:15",
-     "source": "Yahoo新聞"
+     "title": "美眾院331比0通過AI晶片管制法案 送交川普簽署",
+     "link": "https://news.cnyes.com/news/id/6701073",
+     "time": "2026-12-22 06:29",
+     "source": "鉅亨網・頭條"
     },
     {
-     "title": "「智慧國家行動方案」斥資千億美元 國科會：拚10年建置至少2GW主權AI算力",
-     "link": "https://news.cnyes.com/news/id/6700792",
-     "time": "2026-12-21 20:43",
-     "source": "鉅亨網・台股"
+     "title": "〈貴金屬盤後〉美債殖利率突破5% 金價觸近三周低點",
+     "link": "https://news.cnyes.com/news/id/6700797",
+     "time": "2026-12-22 06:20",
+     "source": "鉅亨網・頭條"
     },
     {
-     "title": "日本央行2027年升息面臨政治考驗　夏季後可能按兵不動",
-     "link": "https://www.cna.com.tw/news/aopl/202612210280.aspx",
-     "time": "2026-12-21 20:41",
+     "title": "〈美股盤後〉美眾院通過晶片管制法案！費半逆勢收黑 那指重返25000點 - 鉅亨網",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14SlNlN1hRQjZfdkhYRXl5eWU2YWxXeFNxSTlkdmRQUVdkQlZUY2xCVzhpVWhfWnlNcV9faUdoc2VoakpxOHFHcUJyaU92LU0?oc=5",
+     "time": "2026-12-22 06:04",
+     "source": "鉅亨網"
+    },
+    {
+     "title": "〈紐約匯市〉美元連漲八周後回落 市場緊盯核心PCE",
+     "link": "https://news.cnyes.com/news/id/6700799",
+     "time": "2026-12-22 06:00",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "市場關注中東航運持續遇襲　國際油價小升",
+     "link": "https://www.cna.com.tw/news/afe/202612220009.aspx",
+     "time": "2026-12-22 05:44",
      "source": "中央社・財經"
     }
    ],
    "其他財經": [
     {
-     "title": "擋了ChatGPT、告了Perplexity 亞馬遜卻找24歲創辦人的AI新創合作",
-     "link": "https://news.cnyes.com/news/id/6700909",
-     "time": "2026-12-22 00:52",
+     "title": "Anthropic推Claude 5.6！價格不變 Sonnet免費版編碼勝GPT-6.3",
+     "link": "https://news.cnyes.com/news/id/6701066",
+     "time": "2026-12-22 06:10",
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "鉅亨速報 - Factset 最新調查：Pearson plc - ADRPSO-US的目標價調降至16.76元，幅度約3.5%",
-     "link": "https://news.cnyes.com/news/id/6700965",
-     "time": "2026-12-22 00:15",
-     "source": "鉅亨網・國際股"
+     "title": "房貸大鬆綁1／早點放寬能救5千家庭？專家點名「3種人」成最慘冤大頭 - Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMilANBVV95cUxPOVRDNGQ0N3IxSkwwb1U4MEhqdVpkV0RUSmxqVElGT1J6UGNkeV9WYU5IUGtpWTlqUmo3QzcwRExMUzctVHM0b0swOFRwMkZaUC1MTVJobzVWclBRdUNNTGZSd3cwZGNxcjlJWGpBLVBuYWQ3UDhNMC1LNnl1Z1lYaE1XRW1JUDQ5X2pXaDJONnMyNlY1TkZ0Z2FldGhQTktFeHF6NU8xVVR1ZEU2VXhsb3BBaVhhSkVSdTlza0V6S3hWeFJxanNlX1dZYVpPWjB6TzRDaVBaa1Jnd1QzamU5T2lCOERvdmpJQ19TMjltNkNOMUJXTmJLMExkajBlRWJOenA3MzV5eF9reExqTVZpUThHNEQtd1pacnZnMmp5QWdmUi0ycnFmUVgxTEN5NFdxUHJqal9QREZHbjdxWTBRVGFQUFFVbGVMTkFLRVY5NC00U29BTzM1a0V3Tm5LcFM4dVJPRk5pZGFsS2poaHBKV3RPbVVvU19qNGtROFFtMEs5emlRaHBPaDJGcnpMd3JBVERMTw?oc=5",
+     "time": "2026-12-22 06:00",
+     "source": "Yahoo新聞"
     },
     {
-     "title": "納入那指100首日！Anthropic盤中重挫11% 六連漲恐止步",
-     "link": "https://news.cnyes.com/news/id/6700928",
-     "time": "2026-12-22 00:13",
+     "title": "OpenAI內部模型開放了！Voyager邀請制 GPT-Ada能設計晶片控制機器人",
+     "link": "https://news.cnyes.com/news/id/6701064",
+     "time": "2026-12-22 05:50",
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "輝達GPU價格下跌「不用擔心」？Jefferies：Blackwell再降價48%仍能維持獲利",
-     "link": "https://news.cnyes.com/news/id/6700280",
-     "time": "2026-12-22 00:10",
+     "title": "史上最大發債潮！AI與政府爭搶資金  全球2027年債券發行量恐創新高",
+     "link": "https://news.cnyes.com/news/id/6700595",
+     "time": "2026-12-22 05:40",
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "讓AI替你炒股？Robinhood開放Grok自己下單 券商警告：最慘恐賠光本金",
-     "link": "https://news.cnyes.com/news/id/6700908",
-     "time": "2026-12-21 23:49",
+     "title": "黃仁勳年末致員工信再致歉！承諾不懈努力贏回信任 喊話「我將全力以赴」",
+     "link": "https://news.cnyes.com/news/id/6701035",
+     "time": "2026-12-22 05:27",
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "Jeep母公司省錢不去CES了！Stellantis取消參展、執行長演說也喊卡",
-     "link": "https://news.cnyes.com/news/id/6700885",
-     "time": "2026-12-21 23:30",
+     "title": "【袁志峰專欄】港股沽空比率創逾3個月新低",
+     "link": "https://news.cnyes.com/news/id/6700980",
+     "time": "2026-12-22 04:50",
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "路透：輝達面臨2份股東提案　要求降低罷免董事門檻揭露遊說金額",
-     "link": "https://www.cna.com.tw/news/aopl/202612210309.aspx",
-     "time": "2026-12-21 23:21",
+     "title": "黃仁勳年終信向輝達員工致歉　並敦促在AI保持領先",
+     "link": "https://www.cna.com.tw/news/aopl/202612220006.aspx",
+     "time": "2026-12-22 04:43",
      "source": "中央社・財經"
     },
     {
-     "title": "Anthropic限制Claude協助AI研究惹議！輝達、馬斯克、Sacks加入發聲",
-     "link": "https://news.cnyes.com/news/id/6700178",
-     "time": "2026-12-21 23:10",
-     "source": "鉅亨網・頭條"
+     "title": "鉅亨速報 - Factset 最新調查：本田汽車(HMC-US)EPS預估上修至3.24元，預估目標價為36.18元",
+     "link": "https://news.cnyes.com/news/id/6701040",
+     "time": "2026-12-22 04:15",
+     "source": "鉅亨網・國際股"
     }
    ]
   },
@@ -571,18 +559,18 @@
  },
  "taifex": {
   "night": {
-   "date": "2026/12/21",
+   "date": "2026/12/22",
    "month": "202701",
    "session": "盤後",
-   "open": 38670.0,
-   "high": 39766.0,
-   "low": 38651.0,
-   "close": 39571.0,
-   "chg": 842.0,
-   "pct": "2.17%",
-   "volume": 35406.0,
+   "open": 39921.0,
+   "high": 40074.0,
+   "low": 39514.0,
+   "close": 39880.0,
+   "chg": -12.0,
+   "pct": "-0.03%",
+   "volume": 24099.0,
    "settle": null,
-   "trade_date": "2026/12/21"
+   "trade_date": "2026/12/22"
   },
   "day": {
    "date": "2026/12/21",
@@ -663,12 +651,12 @@
     39974
    ],
    "last": [
-    "2026-12-22 00:57:00+08:00",
-    39574
+    "2026-12-22 05:00:00+08:00",
+    39880
    ],
    "high": 40061,
    "low": 39536,
-   "points": 594
+   "points": 821
   },
   "prev": 39892
  },
@@ -677,115 +665,115 @@
    {
     "symbol": "2330.TW",
     "name": "台積電",
-    "price": 2125.0,
-    "prev": 2090.0,
-    "chg": 35.0,
-    "pct": 1.67,
-    "date": "2026-12-18 09:00",
+    "price": 2195.0,
+    "prev": 2125.0,
+    "chg": 70.0,
+    "pct": 3.29,
+    "date": "2026-12-21 09:00",
     "trend": {
      "first": [
       "2026-11-23 09:00:00+08:00",
       2030.0
      ],
      "last": [
-      "2026-12-18 09:00:00+08:00",
-      2125.0
+      "2026-12-21 09:00:00+08:00",
+      2195.0
      ],
      "high": 2315.0,
      "low": 2000.0,
-     "points": 20
+     "points": 21
     },
     "currency": "TWD"
    },
    {
     "symbol": "2317.TW",
     "name": "鴻海",
-    "price": 222.5,
-    "prev": 216.0,
-    "chg": 6.5,
-    "pct": 3.01,
-    "date": "2026-12-18 09:00",
+    "price": 228.0,
+    "prev": 222.5,
+    "chg": 5.5,
+    "pct": 2.47,
+    "date": "2026-12-21 09:00",
     "trend": {
      "first": [
       "2026-11-23 09:00:00+08:00",
       206.0
      ],
      "last": [
-      "2026-12-18 09:00:00+08:00",
-      222.5
+      "2026-12-21 09:00:00+08:00",
+      228.0
      ],
      "high": 228.0,
      "low": 206.0,
-     "points": 20
+     "points": 21
     },
     "currency": "TWD"
    },
    {
     "symbol": "2454.TW",
     "name": "聯發科",
-    "price": 3630.0,
-    "prev": 3610.0,
-    "chg": 20.0,
-    "pct": 0.55,
-    "date": "2026-12-18 09:00",
+    "price": 3830.0,
+    "prev": 3630.0,
+    "chg": 200.0,
+    "pct": 5.51,
+    "date": "2026-12-21 09:00",
     "trend": {
      "first": [
       "2026-11-23 09:00:00+08:00",
       3685.0
      ],
      "last": [
-      "2026-12-18 09:00:00+08:00",
-      3630.0
+      "2026-12-21 09:00:00+08:00",
+      3830.0
      ],
      "high": 4160.0,
      "low": 3355.0,
-     "points": 20
+     "points": 21
     },
     "currency": "TWD"
    },
    {
     "symbol": "2308.TW",
     "name": "台達電",
-    "price": 1050.0,
-    "prev": 1035.0,
-    "chg": 15.0,
-    "pct": 1.45,
-    "date": "2026-12-18 09:00",
+    "price": 1110.0,
+    "prev": 1050.0,
+    "chg": 60.0,
+    "pct": 5.71,
+    "date": "2026-12-21 09:00",
     "trend": {
      "first": [
       "2026-11-23 09:00:00+08:00",
       990.0
      ],
      "last": [
-      "2026-12-18 09:00:00+08:00",
-      1050.0
+      "2026-12-21 09:00:00+08:00",
+      1110.0
      ],
      "high": 1235.0,
      "low": 919.0,
-     "points": 20
+     "points": 21
     },
     "currency": "TWD"
    },
    {
     "symbol": "2382.TW",
     "name": "廣達",
-    "price": 281.0,
-    "prev": 270.5,
-    "chg": 10.5,
-    "pct": 3.88,
-    "date": "2026-12-18 09:00",
+    "price": 285.5,
+    "prev": 281.0,
+    "chg": 4.5,
+    "pct": 1.6,
+    "date": "2026-12-21 09:00",
     "trend": {
      "first": [
       "2026-11-23 09:00:00+08:00",
       257.0
      ],
      "last": [
-      "2026-12-18 09:00:00+08:00",
-      281.0
+      "2026-12-21 09:00:00+08:00",
+      285.5
      ],
-     "high": 282.5,
+     "high": 285.5,
      "low": 257.0,
-     "points": 20
+     "points": 21
     },
     "currency": "TWD"
    }
@@ -817,10 +805,10 @@
    "tsm": {
     "symbol": "TSM",
     "name": "台積電 ADR",
-    "price": 354.69,
+    "price": 358.04,
     "prev": 355.06,
-    "chg": -0.37,
-    "pct": -0.1,
+    "chg": 2.98,
+    "pct": 0.84,
     "date": "2026-12-21 22:30",
     "trend": {
      "first": [
@@ -829,7 +817,7 @@
      ],
      "last": [
       "2026-12-21 22:30:00+08:00",
-      354.69000244140625
+      358.0400085449219
      ],
      "high": 378.32000732421875,
      "low": 317.4100036621094,
@@ -837,9 +825,9 @@
     },
     "currency": "USD"
    },
-   "fx": 33.02,
-   "equiv": 2342.37,
-   "premium": 10.23
+   "fx": 33.01,
+   "equiv": 2364.14,
+   "premium": 7.71
   },
   "errors": []
  },
@@ -848,89 +836,89 @@
    {
     "symbol": "^DJI",
     "name": "道瓊工業",
-    "price": 49701.24,
+    "price": 49799.83,
     "prev": 49595.67,
-    "chg": 105.57,
-    "pct": 0.21,
-    "date": "2026-12-22 00:56",
+    "chg": 204.16,
+    "pct": 0.41,
+    "date": "2026-12-22 05:00",
     "trend": {
      "first": [
       "2026-12-21 22:30:00+08:00",
       49860.30859375
      ],
      "last": [
-      "2026-12-22 00:56:07+08:00",
-      49701.23828125
+      "2026-12-22 05:00:00+08:00",
+      49799.828125
      ],
      "high": 49890.109375,
-     "low": 49673.828125,
-     "points": 31
+     "low": 49666.671875,
+     "points": 79
     }
    },
    {
     "symbol": "^GSPC",
     "name": "標普 500",
-    "price": 7323.24,
+    "price": 7349.16,
     "prev": 7302.84,
-    "chg": 20.4,
-    "pct": 0.28,
-    "date": "2026-12-22 00:56",
+    "chg": 46.32,
+    "pct": 0.63,
+    "date": "2026-12-22 05:00",
     "trend": {
      "first": [
       "2026-12-21 22:30:00+08:00",
       7358.85009765625
      ],
      "last": [
-      "2026-12-22 00:56:08+08:00",
-      7323.240234375
+      "2026-12-22 05:00:00+08:00",
+      7349.16015625
      ],
      "high": 7358.85009765625,
-     "low": 7322.72021484375,
-     "points": 31
+     "low": 7317.60986328125,
+     "points": 79
     }
    },
    {
     "symbol": "^IXIC",
     "name": "那斯達克",
-    "price": 24902.71,
+    "price": 25017.28,
     "prev": 24885.75,
-    "chg": 16.96,
-    "pct": 0.07,
-    "date": "2026-12-22 00:56",
+    "chg": 131.53,
+    "pct": 0.53,
+    "date": "2026-12-22 05:00",
     "trend": {
      "first": [
       "2026-12-21 22:30:00+08:00",
       25128.4375
      ],
      "last": [
-      "2026-12-22 00:56:05+08:00",
-      24902.70703125
+      "2026-12-22 05:00:00+08:00",
+      25017.283203125
      ],
      "high": 25128.4375,
-     "low": 24902.70703125,
-     "points": 31
+     "low": 24886.3359375,
+     "points": 79
     }
    },
    {
     "symbol": "^SOX",
     "name": "費城半導體",
-    "price": 9965.69,
+    "price": 10125.62,
     "prev": 10196.77,
-    "chg": -231.09,
-    "pct": -2.27,
-    "date": "2026-12-22 00:56",
+    "chg": -71.16,
+    "pct": -0.7,
+    "date": "2026-12-22 05:00",
     "trend": {
      "first": [
       "2026-12-21 22:30:00+08:00",
       10128.04296875
      ],
      "last": [
-      "2026-12-22 00:56:04+08:00",
-      9965.685546875
+      "2026-12-22 05:00:00+08:00",
+      10125.6162109375
      ],
      "high": 10128.04296875,
      "low": 9948.826171875,
-     "points": 31
+     "points": 79
     }
    }
   ],
@@ -938,10 +926,10 @@
    {
     "symbol": "TSM",
     "name": "台積電 ADR",
-    "price": 354.68,
+    "price": 358.04,
     "prev": 355.06,
-    "chg": -0.38,
-    "pct": -0.11,
+    "chg": 2.98,
+    "pct": 0.84,
     "date": "2026-12-21 22:30",
     "trend": {
      "first": [
@@ -950,7 +938,7 @@
      ],
      "last": [
       "2026-12-21 22:30:00+08:00",
-      354.67999267578125
+      358.0400085449219
      ],
      "high": 378.32000732421875,
      "low": 317.4100036621094,
@@ -961,10 +949,10 @@
    {
     "symbol": "NVDA",
     "name": "輝達",
-    "price": 141.39,
+    "price": 141.44,
     "prev": 141.22,
-    "chg": 0.17,
-    "pct": 0.12,
+    "chg": 0.22,
+    "pct": 0.16,
     "date": "2026-12-21 22:30",
     "trend": {
      "first": [
@@ -973,7 +961,7 @@
      ],
      "last": [
       "2026-12-21 22:30:00+08:00",
-      141.38999938964844
+      141.44000244140625
      ],
      "high": 165.0500030517578,
      "low": 119.22000122070312,
@@ -984,10 +972,10 @@
    {
     "symbol": "AAPL",
     "name": "蘋果",
-    "price": 338.92,
+    "price": 342.01,
     "prev": 337.76,
-    "chg": 1.16,
-    "pct": 0.34,
+    "chg": 4.25,
+    "pct": 1.26,
     "date": "2026-12-21 22:30",
     "trend": {
      "first": [
@@ -996,7 +984,7 @@
      ],
      "last": [
       "2026-12-21 22:30:00+08:00",
-      338.9158020019531
+      342.010009765625
      ],
      "high": 358.5400085449219,
      "low": 326.57000732421875,
