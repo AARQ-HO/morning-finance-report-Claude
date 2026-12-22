@@ -1,7 +1,7 @@
 {
  "date": "2026-12-22",
  "mode": "close",
- "generated_at": "2026-12-22 16:44",
+ "generated_at": "2026-12-22 16:58",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
@@ -393,18 +393,36 @@
     38724
    ],
    "last": [
-    "2026-12-22 16:45:00+08:00",
-    38520
+    "2026-12-22 16:59:00+08:00",
+    38600
    ],
    "high": 38725,
-   "low": 38518,
-   "points": 105
+   "low": 38500,
+   "points": 119
   },
   "prev": 38926
  },
  "tw_news": {
   "groups": {
    "台股": [
+    {
+     "title": "三大法人計賣超台股191億元 外資反手摜殺台積電提款逾百億元",
+     "link": "https://news.cnyes.com/news/id/6701605",
+     "time": "2026-12-22 16:54",
+     "source": "鉅亨網・台股"
+    },
+    {
+     "title": "賣壓沉重台股月線繳械 外資提款158億、三大法人賣超191.27億元 - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhTEUzaUZmYXViU3NnTEs3MGd4dmlJb2g2a3lpdmpYMGpQdGFJTF9BN1VBWGJjcEdmNThRYVhFLVhyNE5CZVotaW4tUjNLVUhjbUI3OHNNQ2RqTUNzYVRwSUpTM28?oc=5",
+     "time": "2026-12-22 16:47",
+     "source": "TradingView"
+    },
+    {
+     "title": "八大官股》台股重挫853點！公股銀行大買華南金、兆豐金，卻狂砍這檔金融股逾1.3萬張| 下班經濟學| 財經 - 風傳媒",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05NUFmMjhxVmRTbVVzZ0phR3BCUUhiOFJsMHhXZXJINFd1eDliMGVNRjQyUnZuMWdGZnh0SG44Q0UwSEZKNWhkblJOb09yQQ?oc=5",
+     "time": "2026-12-22 16:46",
+     "source": "風傳媒"
+    },
     {
      "title": "台股套牢賣壓出籠失守月線專家：3大賣壓考驗多頭- 上市櫃 - 旺得富理財網",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3dWN2a1hVSkJ0VzNIZEVVdkVKVWREMndGcUpGNnd5UUIwUi0zNjBwY3ZnN0RVLTRJQzZYaUNGZl91SnpGOXJOUEdQLTdxMW5ZanhkNkRYRnNtN3paTTI1M3NNY1VoUkgycUE?oc=5",
@@ -442,6 +460,12 @@
      "source": "Yahoo新聞"
     },
     {
+     "title": "【即時新聞】南亞擠進台股成交值前十大榜單，受大盤重挫影響股價跌破200元！ - CMoney投資網誌",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaVhhb3FoSEhyR2tBejdBbkJkLWNVSW0tRXlvRHdMaDV1YXg1a19QdGZzczR3SEROQ2QxeDBKcm44c3IyZnVtcGQ4VnRPNHpoVzRsX3gzRTc0bnNaOXhXd1JJVklLWi1nZWdoRHBjUFBFSEsxZ1ktOXRFam41SS15WTNwMktyTndKNkc4TVVPLWQ?oc=5",
+     "time": "2026-12-22 16:29",
+     "source": "CMoney投資網誌"
+    },
+    {
      "title": "三大法人拋售捲191億！台股小跌後重傷掉回3萬8 股民：想不到自營留下洗碗 - Yahoo股市",
      "link": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxNbmpRZ3VObTRNT1RFbnNRUGJFSmZ3ZWJSVFZHdTdWY2IwZXBOZG1OMmdIamNvRjc3OUJ2X0VPYjd5Z1ZMZzA3TmZxZWZjTHBGcWdBQkZZTUQ3RVF4dTNOa1MySGRXZjVwd2lJZjlVSjBxT0dLRWdXM1JuSTF0azZJQW1Md3prbXM1S3QyUnFVZ2t1YWRsa1pEaE5yTFBtVWJMemFyTFdHeGtFdzVKRHN4NlJGVUNVS3dFaVFYMzFuNThINkJxckpSa1dNTEgxSTBoZWM4d3owQmpJY253bU90bXhaYWZxbmwxUUhSeGxLbDdBRTBUZmljUHMzYThPSndJX3JGdnVyeU5VZ3FuWk8yLVh4TFpSRlBaQmQ2d2Fza3pRWlpzOGcyV0tUUk05Wk9Zb2NLQ1Z0ZU14R0k4RU1qeTRlcVJmckllYV9ZSzBoX2ZYYk1FYngyanlHVWdfUnkxdlZrdGdFRnJ1QU1oN0NBVUNYU2Fka1Y2N1FTWkJqVFdMVWlmMUpFTUVZUjJqS2xoTDdBVG1oWXNLdUJiQ1lkeGlVNDZpbUl6N19LdUw5OXRPWUZnd0Fad1l0d3hSbEp3V2c?oc=5",
      "time": "2026-12-22 16:28",
@@ -454,6 +478,12 @@
      "source": "鉅亨網・台股"
     },
     {
+     "title": "【Follow法人】外資提款台積電、鴻海合計逾191億元 再砍聯電、台塑化破2萬張 - Yahoo股市",
+     "link": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxQcHM5aTZpdVlDU0dIOU45SlZBRjJKZHR0T0dmNE5DdGZVcGFTUC04OTNubnZXQXBoaVl0MjlvUnlqcWlod2h4WkliX0w5RW9VMW85eFlpT0lhWTFNX0pjVndCQXBBSEtvSFNSc0VKTWt4SEV1cmcxM2xUOGtEUktHbFpjTk5RX1IxUm02OXNOSktERklRXy1aTHdsSHlELTFxSnp0RWlxaUtiMlhCNTN5MU9BTENfYXpkVmVUTVNzenBVVEs5eW1tRHFrWnhlZHcxT2VsS1BhbThEekpMaTVkNWZKY3Fta3g1V3hQZGlzUkluRGlsYWpIVF9PLXdqZFdVX2hQM3RLSFo3WFk2LVYxZ3NqeHhvTFNSSk5IZEhiXzJweE9iRzZVcmt3VG5HWEpsTXRMUkMxc0RBcnpkdk1aQUN6Ny05SXpoU2FZZ3hmNWhGa0RKSE1hTmNXeTFqSlplRmFGZjlYbHZ0d1p4TVM2eGx4eWRvZXh6TVBjdXhjei1KOXpWUzNLRHBHS2pWcVVqb2Z2UkFNZmdyM2EtMzN3MTR5OGhzSTdlWi1ScHJ1eG12QjZ5ZlA3Z3RBU3FxSjNGLVQtT3lsTHA5c0c5Qkc5Q3JR?oc=5",
+     "time": "2026-12-22 16:22",
+     "source": "Yahoo股市"
+    },
+    {
      "title": "《台股盤後》電子熄火 收跌853點/失守月線及39K - MoneyDJ理財網",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdUV2UFQ0cld2VjFSWGRNdWpaaE90Nmlma2s5ZUJzVHc4djFMNFg5QVFjVHd1UmxVUFNlejJiTmlXRDNWN05vbEFXR2JhOEQwenMzcVo3RVFaM0dnSWY1d0ZZQmFUYzhLVjZ4SUVKN1NQT0REVVdndUV2dW04bk91Ujl5MXVrcW01eDNCcjBCajU?oc=5",
      "time": "2026-12-22 16:11",
@@ -464,36 +494,6 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yMTd6UkJfcVkySjVubVRUcU5QUlZRaDExSzU0UWhtcDNsZURZd2NzSzdjOWVCOXhvNlcwRDI0bkNLN1F1MWljY1QzcDlJTVRQdUpOdldiZFoxbU9FMkM00gFkQVVfeXFMT3IxM1Fwa0pQZmFHRUtWSWNhNG5IX3gtck4zS1BWbi1FYzhZSng1d3c1YmVKMVpsREpCV182VUtBQzJLWFVJQW1QblJWX1c5eFAzWnNfaHRleXJwelpGa2hmdjBCWQ?oc=5",
      "time": "2026-12-22 16:10",
      "source": "自由財經"
-    },
-    {
-     "title": "台股下挫853點！「這檔」遭投信6砍45.87萬張 股價崩逾16％ - 自由時報",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aV1ZBSkRYT3h3akoyNF9JcmYwdkNGZmotYjM1VnpBSllSNVJEaWg2aHoxNU5wbW5lRTFLUGNZOEp4cVVuT1JhQ1VudjBTYTV1bUtWMzA2b20?oc=5",
-     "time": "2026-12-22 16:00",
-     "source": "自由時報"
-    },
-    {
-     "title": "台股重挫1612點…00685L融資竟連16增！有了AI仍追高殺低？揭大腦3偏誤| 存股族愛ETF | 股市 - udn",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0VWE2N2czT09hdnZKTFktWjBLU21DVE4yWDBEVVVLcnktYnBpTE5YSU4ybGVIWTV3ZkRnVmlvamRmdU5XREpRbWJUQUJxX05oRnpB?oc=5",
-     "time": "2026-12-22 15:54",
-     "source": "udn"
-    },
-    {
-     "title": "台股擂台／「低調黑馬」陳奇琛：台股挑戰 4 萬及年線大關 這項指標是關鍵 - 經濟日報",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15TENhWlhtbGhXUjhMb0RIUHhBUzN0Y2FiSHZaVjFtZmJTWURjN3hpaEVzTThNRm9KcjdIbGdYaTAzMEtaWDJkZWh2Q2VEeGV3Q05vOWx5VG5pa0NO?oc=5",
-     "time": "2026-12-22 15:53",
-     "source": "經濟日報"
-    },
-    {
-     "title": "台股午盤變臉殺853點！智邦、欣興慘摜跌停 外資反手提款158億 - Yahoo新聞",
-     "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNUmxyLTQ3SGFTSDY0UExZVmhWOGszb1Znb19HV09sNnR0eGVRWXJWWGpYZjl5UGw2QXpiTDNPU19pdHUteXk3UmFFd2F4MmFOeFQwc3RBbVhPejF1Skp3STFiM0ViYVNUcXdVQTBNMHZyRDJkM3c1OUdaUHY0TFdFR1FiMnB2NHJrYThwV2pjWnlSYXR5ZWxteE9NUlpOazJBaFFFYlQ3RDE0aTM2ZXBiZTlmVW1OWmR3Q0RqV21lRlRYLUozUUJxanNjdTBzcGFUeHZJYW1yQWplWTFEMFNMSUItYlVJdkk0OW4xamVOYXEwZk9uZjVrYTNWbk11T2lCQnpYa2N4aWp0TVEyVHFvdHlqRndJQmxHR0p0UVNiODV5eVdMRWVEZFpPTlJ1OHY1bFpBemRTN2lWT3hxeWx1cDJNWkxWcm56Ym11N3RkMG5ibmN3ZWFlZUM5OTYweWhhOUw4Q2hYOWVuSDVNNWxwWmZaNA?oc=5",
-     "time": "2026-12-22 15:53",
-     "source": "Yahoo新聞"
-    },
-    {
-     "title": "外資又翻臉！台股慘跌853點 網嘆：又被騙進去 - 東森新聞",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4wMU1nV3RLV0ZWbGprMkR3UXlQaWFQLU5EWVFGX0JjQ0VnbWFWN3c3cU9Sdm9tWkNCd1dUQU5DQk5BTndDRkFxUXZac1RNSGcyS0NSLXFJaw?oc=5",
-     "time": "2026-12-22 15:52",
-     "source": "東森新聞"
     }
    ],
    "國際與總經": [
@@ -508,12 +508,6 @@
      "link": "https://news.cnyes.com/news/id/6700816",
      "time": "2026-12-22 16:30",
      "source": "鉅亨網・頭條"
-    },
-    {
-     "title": "【即時新聞】Continental Resources(CLR)砸64億美元重返委內瑞拉，開發300億桶重油區塊 - CMoney投資網誌",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaVhhb3FoSEhyR2tBejdBbkJkLWNVSW0tRXlvRHdMaDV1YXg1a19QdGZzczR3SEROQ2QxeDBKcm44c3IyZnVtcGQ4VnRPNHpoVzRsX3gzRTc0bnNaOXhXd1JJVklLWi1nZWdoRHBjUFBFSEsxZ1ktOXRFam41SS15WTNwMktyTndKNkc4TVVPLWQ?oc=5",
-     "time": "2026-12-22 16:29",
-     "source": "CMoney投資網誌"
     },
     {
      "title": "華爾街看好明年買美債比炒美股更划算 報酬率上看8.5%",
@@ -567,6 +561,12 @@
      "title": "〈焦點股〉美國續收緊AI晶片管制拖累AI股走弱 資金流往生技股",
      "link": "https://news.cnyes.com/news/id/6701444",
      "time": "2026-12-22 13:06",
+     "source": "鉅亨網・台股"
+    },
+    {
+     "title": "研華品牌價值首度突破10億美元 創歷史新高年增22%",
+     "link": "https://news.cnyes.com/news/id/6701359",
+     "time": "2026-12-22 11:36",
      "source": "鉅亨網・台股"
     }
    ],
