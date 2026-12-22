@@ -1,7 +1,7 @@
 {
  "date": "2026-12-22",
  "mode": "close",
- "generated_at": "2026-12-22 22:56",
+ "generated_at": "2026-12-22 23:03",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
@@ -393,18 +393,24 @@
     38724
    ],
    "last": [
-    "2026-12-22 22:57:00+08:00",
-    38313
+    "2026-12-22 23:04:00+08:00",
+    38266
    ],
    "high": 38725,
    "low": 38071,
-   "points": 477
+   "points": 484
   },
   "prev": 38926
  },
  "tw_news": {
   "groups": {
    "台股": [
+    {
+     "title": "盤中速報 - Leverage Shares 1X Short Anthropic Daily ETF(ANSS-US)大漲5.13%，報8.72美元",
+     "link": "https://news.cnyes.com/news/id/6701946",
+     "time": "2026-12-22 23:03",
+     "source": "鉅亨網・國際股"
+    },
     {
      "title": "台股年底5萬遙不可及？網敲碗問「五萬雞排之約」怎麼領 哲哲親曝免排隊關鍵 - Yahoo股市",
      "link": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxNbzJfcG1uZkFTdUJtZThoR0FXLVpXUHprbXlxcFdJd3RVUWloQmRwTjFHMnd2MW1OYk0yWVBjal9aRWVtbXhLVEltaGFjWEhQV1NHNjhHWGowREo4RU5nMzROcXJyV2ozNTRoLUtaeXlFWUZod05mTDdnSVBLR0NwY1ZZem81d3VmZ3M1OXBsbk5kZjFkX1V0aXZ3WE9JU0hUM1p3VmR0b2dWSG5xWVdZRlBZcnFibGJtU2tzUHBXbVMxVXpVNDBCYW50X0FfN3FOMFp2M1lNWDhqbkt0ZzV4eFVqRnAwa2ZkbEE0cEoxVnlCT1ByQTBfZ3cyZ3c2eEZ0R19CTnU2VFJlRUJZR0p0TFhlUVdqYkM4bVlqM2ZkcTkySHZ4ZzJScjQwSTVSZV9Id0NrbU5vQ0ZNbEhhOVktd1VDb2U5VWZuU2JMZkh2aGFVZ1dYeTR5YWgwVnJ6RkhfQ0RzZnU0ZEJ2QkVGTUN1U3JJMjJzOXAzRmNMQU5yc2pZNUxnODdtQldhendXNnZIcDNTR0ZJaEtjVWVBYklzNDh4YkxEX3BqUHZQc2dSa2p0cEZxcU5xQnZZZ0tyVGN3dnhRZTNrYXRQd0wycmhraFRIeXFZdw?oc=5",
@@ -488,21 +494,9 @@
      "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNRDZOT29QYVdfT2xTOWZybTJqaTNtbTYzcGxhOHRfZ2tVeE53WnR5MGUtdDdXdF9FcHVteUVmNnExTlNiNTZzdUNfVk5BUU43TzcxcVFBYWR2LUlPN3dFSEx2NW1jbTl4cVBxRU1FclZGMXh2bWFiLXJjWWhvSEt1SG5MbjhYWVotUHRBS2NZcFludEtkbExSTGpGNm5mN0ZyM2h2UU5TTG9Xd25uQ1pqcWREbkIxb1JiWnUwaklCZ2h4b2xWSjliR0lrV3JuMTBQakgyT1BiRE5LUXNJM01DMGRoUHFvTmVPXzdFd1dMSzNlRm5DZVE2dUVyZVpyclVOMkZNWHA0REFGcmlGN09sZGFyUXdOb2Uyd0IzYUhrNlh6cXBHWm1WcTV0QXZOVEdNaGZNTWQ3QklVYzA3ZUEwTW92VEtaYnFMSjB5QkRBc3pMYlEyS3hZa1BSRTBZNkx0djFkWlVJZnpqR2c?oc=5",
      "time": "2026-12-22 20:34",
      "source": "Yahoo新聞"
-    },
-    {
-     "title": "台股再失守3萬9關卡！台積電淪外資提款機失血142億 聯電成賣超王遭暴砍2.5萬張 - FTNN 新聞網",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzWEFvb1Zha1ZJRFVBVV9Ud0VLejM3QXhMYlBOeV9qTGRxLWE1S0txVC1WSno1MnJ1b18wN3k1TDdaa2phNnRWRjZsaw?oc=5",
-     "time": "2026-12-22 20:30",
-     "source": "FTNN 新聞網"
     }
    ],
    "國際與總經": [
-    {
-     "title": "盤中速報 - 新思科技(SNPS-US)大跌5.02%，報448.86美元",
-     "link": "https://news.cnyes.com/news/id/6701932",
-     "time": "2026-12-22 22:54",
-     "source": "鉅亨網・國際股"
-    },
     {
      "title": "中國半導體協會籲強力反制美國！點名關稅、制裁兩大手段 聲明卻遭下架",
      "link": "https://news.cnyes.com/news/id/6701906",
@@ -568,6 +562,12 @@
      "link": "https://www.cna.com.tw/news/aopl/202612220274.aspx",
      "time": "2026-12-22 19:28",
      "source": "中央社・財經"
+    },
+    {
+     "title": "輝達中國生意遇亂流！英特爾趁勢搶客 220億美元AI晶片商機浮現",
+     "link": "https://news.cnyes.com/news/id/6701725",
+     "time": "2026-12-22 19:13",
+     "source": "鉅亨網・頭條"
     }
    ],
    "其他財經": [
