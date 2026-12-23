@@ -1,7 +1,7 @@
 {
  "date": "2026-12-23",
  "mode": "close",
- "generated_at": "2026-12-23 16:41",
+ "generated_at": "2026-12-23 16:50",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
@@ -418,12 +418,12 @@
     37425
    ],
    "last": [
-    "2026-12-23 16:41:00+08:00",
-    37609
+    "2026-12-23 16:51:00+08:00",
+    37663
    ],
    "high": 37772,
    "low": 37418,
-   "points": 101
+   "points": 111
   },
   "prev": 37364
  },
@@ -431,10 +431,40 @@
   "groups": {
    "台股": [
     {
+     "title": "台股暴跌1396點！聯電只排第2外資賣超第1是「它」4天狠砍9.89萬張 - 自由時報",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91T1NacjZ0TlFMS0tJT1dfLVZ1bDBkYUlyVjZMcS15V25FOWdYU2d1Sl95cE1sMzFWUzJOM1NJeXlESktORlFnclBrbkpnaGtONnBGdXIzLUo?oc=5",
+     "time": "2026-12-23 16:44",
+     "source": "自由時報"
+    },
+    {
+     "title": "今日漲停股｜台股大跌近1400點，資安、網通與生技逆勢突圍，智易、中華資安、東典光電強鎖漲停 1223 - 永豐金證券",
+     "link": "https://news.google.com/rss/articles/CBMixgRBVV95cUxPYWpjUkpTMDdLQjBIazdqX25WcW82RDhYaXIwMjNaTlhDTnhkNlM2aUhWXzNGR3pVNG5BTlNwdkhEZWJzZ3VOLVhySTJJNXBweXA4ZHluWktQa1h0WXZHZjVVTDVmTTBHZmxudGc2aDdaaXc0N2U2M2tJa0FiUWRTRkx2STRBcnByeFZjTXczNFg4RGQxMjVqc1dYQjlVVW1xTDJaeE9UcGNOMG9xOUg4NDR4b3FVLTNFMURtOF9tSk92d2RzSW1QS0QwakppTlRBWDdUYVQxd0ZLWDRQa21TWHN2LURQRy1EOHRKXzVfVDJVT3NKczAzT3BwbEFnakg4UlJGcms2SDZ5XzY1QXJvYktrVElDd25ENnRNYnhkdUF5YjlOZlRGVmlRQ1BrVGVmeEVvOHRpOXlyTE5aaENrcENKRjkxanNCcWJtM3AxeGZWZWJfTW5ZY01rUThaTW8xRnl5Ujd2RkIwM2lrc0wzVEU0cVlpZTBYLUYtV1pTcGxuSm5uUThISUxtblVlTUpaSU9OQzloSjNmb0pRZUFZVEx5RjFCRTF1RE5UaXZYU1lja3FzOWxtc0laUmRFVHQzdzRKa3lPeGxfOFZiM0E3UWRSV3FaZVpoZEZ6QktMRFFCYnJnM0Q0MHRYSWhLWlZBZEhPUGI3NUpSR2tFUnhmYnV5U3pwS3Y2bjlJMXp5TWV1dVJxWGtWSkNlbEppdzNsWWRXOEFvTnN1TklIUTFBbS1Rb3RVQllRLTU3UjVEOUFselNEZFE?oc=5",
+     "time": "2026-12-23 16:44",
+     "source": "永豐金證券"
+    },
+    {
+     "title": "台股今天殺得有點兇！ 專家見數據嘆：果然自己人 - Yahoo股市",
+     "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNNkI3eE9CRmZLa2N2SXZUT2pGYzVJYnFxVldFY2Zwc1ZqMmJkTFRNblN5WUJQNTVVQUdOQUl2VGRhN0pmMjlIeWF4TnJsSVgzOGplVnFxZ05TWXBwODJJQlp2WXNlbFp6NF9IcEpuNkU2RkxIN2NjRUgySTFwaE90WUJvM3hTTWwwN2VHbHkwZDRXZGIxRzFPTTVXNzFrZ0ZPZnI5U08xZ3J0WDMzSDBVZGNEYUtKQzRQdEJYVmZIVUlnVDY4TkRQQmZmVWk0bi15ZnQ5aUdzUkpVNXlyNmNNT2pkNnZWUHRrVjQwZkhLMU1WOXFTN3pDTDkyY1Q3RnZoU0xGUDFSLUdHdFRhZkdnRWZtc0xzNmhKUlRRWXJIS3gwdDZiOENpREdGNXhzSFdNUzRHczlta0xPaEFhV1E4bU5LN0U4Zzk2U2R3eDB3?oc=5",
+     "time": "2026-12-23 16:37",
+     "source": "Yahoo股市"
+    },
+    {
      "title": "台積電跌80元 台股收跌1396點 - Rti 中央廣播電臺",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xc0hWY1k0Q3Y4cGNCZHhVLXFTLXVndWZwNktsUnhlVTBiWVRFZTIxRWo3VEhfNHFRelktOE11ZEZkZDNmVnh1NXpyS3p0bFhhcTNsZEpyMy0?oc=5",
      "time": "2026-12-23 16:35",
      "source": "Rti 中央廣播電臺"
+    },
+    {
+     "title": "台股血崩1396點！兇手竟不是外資 葉育碩揭「自己人」狂倒貨 - Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxObzIySElxRmdBcGRFZ2lac25iSmdiLUx2VWMtZlZPOXFvNmh0LTB6eUV0TnJ4Zk5xUnV6QUhzQU1oMFVVcDRwUVJPdkkwWExHRXdseDZFODl3enR1dnFiXzhQb3ctTVl1N2tDUEd3Z1VMTmRSNGdqN3RwVmI4UV9BbGpzRFcxdmhqMzhRY2xGTXdUZjJFSVNJdWpDR1cyRHF5RmxmQlJwcVhhbTQzYW5ZSWZBdThDZ3VidFZRX1A1QnBJd2FTRzBwb3JQLXczZGhCQkhjZmx3ZUhBdjRzTXJocjF0ZHU3NnpUU1lkblFUeVZZbzVZTmN5eVpKQW1MelYyYUZJZ1NnWkxzWHRNZkowTnJXck1aM2NnMmVyM1hieWZqb09HRmdjb2c1TVcxOFk2a3hPQzRPU1RZcTlzX3pvN1czcmdKYlJIM2k5NVlPc3hxQXAwYVc0UmpBc0lORXNuMHpaNGFB?oc=5",
+     "time": "2026-12-23 16:33",
+     "source": "Yahoo新聞"
+    },
+    {
+     "title": "【Follow法人】外資逆勢買超103億元！狂掃華南金近14萬張 續砍鴻海、廣達 - Yahoo股市",
+     "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQeUJLTHJJdVJXRzdLZVBBZG5xMHQ4Q2tWWnd1OTJRVXVJM29CQ0QyWWJFZ291TE9wbk1pRlloYkc3V2lqRHd6SGlaS1ZaSG9TS3BxR1JGQkNTU0dNcTdxeDZ0YXZRaFdoSzAzX3N3djNmaXdKdVg0NW02cTYwbVk3MU1tOENJTmRsdDFhallRV05yNmZRWlJUY1V1YWtzQVNVOHRjZWxFcU1sVzFzSGxEekhQVnlnWHJXNEZsaU9TLUVnNlFEZ2lqblZobG5ZQlRWaXVTN3JFbl82ODNwbk1lbktQb2NXWENLUlo4ZHVpQ0l4VGZ6bGNpR2p3QjhXM1lVeFNCbUNVVWtPN05jLURLd0ZUaDRCZmZISkgzSFdWQ3Fmcl8xQUFhRW1QVnpOVF9SVERTZGE1dXRtOGVmcllRTS1FRkVWZkRCY0hLTzA2SGZ1cjNVV1V5eFIzMUpiRmdSUFN3MUFNM3l2c3ZkVWpDSHFiZ1pHY21YcFlPNFk5MWNvOUx6XzhXTTlFRkNSZmF6WDVLU2dVcndHNWVPWlhJb1dZYm9KUjg4UENpTFRkM3B2aHdxNnF1MzZWMA?oc=5",
+     "time": "2026-12-23 16:32",
+     "source": "Yahoo股市"
     },
     {
      "title": "台股12月已跌9.4% 恐創2000年以來最差12月表現 - 優分析 UAnalyze",
@@ -443,16 +473,16 @@
      "source": "優分析 UAnalyze"
     },
     {
+     "title": "台股震盪、房市解禁！愛山林董座祝文宇：股票換房產好時機 - Yahoo股市",
+     "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNQXdQV3ZkRy1ZWkhMZFM3dG12RTdSa2g0SzFia1N2Sm9HN005UC1lb0pURXVUdVVTdUJydk9jYlNkVGotM2xweklfZzJDaDlhX2l4amV4VHVFQVJHSUZISWI5eklvYWJjM0thcjE4WnFvNEhYUUNadXlWUXB0NDdSTFkyQjY1QkVNenhsb3dMWmc5bXpvOElTTlVjX1MzYmJ5bnhMV1FwSWZNbzRXOTJudURveHhOUFE3RkQ1WW9ZZjFwRFJuRTNqTFREbUpyQlgyZS1hWnlXUEQ5dlRsRXVJVG0zOTdZaUJYX1I3azdXUEJ1NDVMekRiUXpmd3NiRjFCdzJvZUdTamFzUlQxREMxVVpuanZzQjd0QWhyTEpQSm81Q0Z0WmFaQVE4eHJDSkcxUEhFOTcxSDhudTNhR0NzaFdlTWIxWHI2UzhNVk00WHdMSlZGTUVoaE1ZZ25TZDFOekg5ZWQtbTlEbml0RVd4U3ZlUVlzckR6NHh1UGM3TQ?oc=5",
+     "time": "2026-12-23 16:23",
+     "source": "Yahoo股市"
+    },
+    {
      "title": "台股跌千點主動ETF殺瘋了！葉育碩點名「2檔爭爐主」吊車尾是它：進熊市才是照妖鏡 - Yahoo股市",
      "link": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxPTndzS2pON1JoXzBkZERERnZGa1BYT1Z0QVRSdnhsRmFoX0FxcWV4VFZwclBMaWRTUHN1N2JUbHZLU0Y0bXNZMkRoRW1TUnBRUzFVNXU3SnFMb1VmZ05BSm9zUzlBeXJnYkVCYllLdXZwY2wxa3B3cENOaER1T2ljZWJmQS1JNjBJYmo0azd2ZzVJUk02amdFYWIxMlBIdE05cl9aWDdkRGN6Z1NrcG52R1hLUkJTaUdBZVEzQngtcHY4LURxUUhidDBaS3lzRjVybHRTcGlJOVE1bVlTMmJDM0lPaWxtNkpuZDVScUFQTTZrcUVHcTM1TkxycUhrQXNvSVpQUEFHRXBnY3FET3h3a05UajF6OHZtM2lzUW92Z3MtT2dqcVVQcV9FTjgzaThqQVhIc3JaQlUzMnFIVVl2MUFYbXJPdkZIYlh5Z0F2c2VBZXVBamRLMm9UbE4xazdYTHVTeUVEbG9pVnhHS1BMRXVGaVZwY2hKN1ZpNkR0Z1MzZkFyV3oxNUhYSVgtWHFzT2MtZUJ1UVYyRHg4eGtfNGd2azhZcWE4QUlOUzByeURyU1dRUUNKTnZSLUROeHNYajlwOGhIRjdHcTVnU0xPUUFtalo1cjNIZ1hRRko1YVRDRFVUV3c?oc=5",
      "time": "2026-12-23 16:22",
      "source": "Yahoo股市"
-    },
-    {
-     "title": "12/23 台股盤後觀察 - vocus.cc",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aS2VHWjVoR3dGVlN2aHg0dlltTVdKNzJZTnlTekV1enlfNkxIZDRYVnc1ZFRPaXNsWW9yVTRwOXY2alZaMG8xUnhONG1vdnJQRnN5Mkg4Y0pFMDlNVmfSAWNBVV95cUxPb0s4MnY5LVowS2RKc0hBczRncU9uSG9MdTFHTVJLd2ltdlRQcVdkYWp4aHVFb1Axa29NbS1xeXk1dUk4RUVBcC0zY0hFc1ZCTjdGczVXbHVnZENONUZmcnFHalU?oc=5",
-     "time": "2026-12-23 16:20",
-     "source": "vocus.cc"
     },
     {
      "title": "台股崩跌1396點！投信前10大買超出爐 「這檔」4天狂掃10.75萬張、股價連3漲 - 自由財經",
@@ -473,6 +503,12 @@
      "source": "自由時報"
     },
     {
+     "title": "台股收跌近 1,400 點！外資逆勢買超、三大法人僅小幅賣超32億 - Newtalk新聞",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zdFc4N1FVcHB2a2FkU1QyZElaWHB0d0NQbDl0R1RSaTdUVmYtSVNOc0FlbmIwMWNaeUowc1d1Tl9zMVIzNzdFdUY1OXhvQ2JGWGg3U2UzdUdLTUk?oc=5",
+     "time": "2026-12-23 16:05",
+     "source": "Newtalk新聞"
+    },
+    {
      "title": "台股暴跌1396點！0056棄嬰遭投信狠砍 4天狂倒58萬張「它」竟逆勢漲 - 自由財經",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rNGw3NnVKcjNFQjQ1Ni1vQzU2ZTcxTlZSTEU0WTRMUzBaWjRGRGVobk1zVWRSWkRHeUhtNm9ENmltemlTdmJQQXBsWlZ1QWI2YXVfX2FoMTJ5d282ODQ40gFkQVVfeXFMUFdNVXJuUlZIaE1vUnN5TGNwNkE1Ylo1bnBOdll4YkVqUnpCY0xJUTJuVUJYeGhLZi1UT2FVT2pGREFqdVBPSC1rRTBNYTlYbDZZWjhEUTJudHBqVURnVEdXSEV6NQ?oc=5",
      "time": "2026-12-23 16:04",
@@ -483,42 +519,6 @@
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12Sk9SWFNJcUZrOGd4dHdKUEd5c0xNZ1pEZjB5RkZua0Zhb3hrcVlMdFlVWEZ4T0RWVnV6Q1lzWjVZcXVFVFkzSEZTRVBCYjlsSy1EcnBBMTJzMzF0OFBzVWlBS0tRaW9uWUF1bFc3RFZSS3d1MWplaDBMby1fQQ?oc=5",
      "time": "2026-12-23 16:04",
      "source": "MoneyDJ理財網"
-    },
-    {
-     "title": "才喊別跌「台股崩破千點」！巴逆逆急1操作「竟逆勢攻上漲停」網嚇爛 - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNRzNKdjZmX2U1cEMzVURybkhyRkduZG9ZTl9jUnE0UHNoNkFPR3ZVNHBIeTVJbnFyekNyWWU2MHFZVG9PUnlKMGxHYUVKNjlTVVJFYVg0U3pVOGdvVVcyQ0xTOGlpMnBzZXhQbVJaaFRpNW5RakJBUmhjLWlwelloeUVFV2M5a3VlV3VqcEVQUFB5SjZwLVc1em10M0tGYzFGRXR4bXJUaXpaNC00ekFHTG0wU2c2UUc1c011TWVKZ05GRGZWd0xUcUxIUE1DWEVsUU8zb0ZQTTFhMUIxaVpjYWZZa1QxVmxqQlUyVjdNWlNwMTMwWEgzczhMemNkbm5fa3NuQ0gxZ0RaY0dKX2NOa0wxMEdEZUhpM3hzYkRSSG9VUmZJaFZqQzd5OHpGWU5YMi1UNWlGMDc2U01mRUxvdnJZdVV4aU9MNUxGclRxUk94SUZSYUFZdG9tN3JKUk5hZC0zbzg3SVUtQzByUnJ5dUdhZUdidEljWlJQQUxHOVhCeHd0eG1sRkd0VVM1ZnVFNEs1dWRfR3NPZw?oc=5",
-     "time": "2026-12-23 16:01",
-     "source": "Yahoo股市"
-    },
-    {
-     "title": "台股2天狂殺超過2000點！法人揭歷史勝率100%的反彈訊號，這類股票仍被看好 | 林彥呈 | 財經 - 風傳媒",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9WZE5IdTlRV012N2k2Ymh4SlJOWURLUmdUN2pldnVXSEdsWUx6Y0hCUXhUN1dGUmowVjU4NWhuRnp5Zjk0cnJBWU8waU05dw?oc=5",
-     "time": "2026-12-23 16:00",
-     "source": "風傳媒"
-    },
-    {
-     "title": "台股急殺1396點反該站買方 年底作帳資金移轉，下波接棒看誰？",
-     "link": "https://news.cnyes.com/news/id/6702667",
-     "time": "2026-12-23 15:56",
-     "source": "鉅亨網・台股"
-    },
-    {
-     "title": "外資1人難敵三大法人3手！台股跳水1396點退入37K 股民苦笑：人不是小兒殺的 - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQS0dHd3Nhbk1KN0ZtTmo4WXJiUTUzZUNaRThBUUJEQjJ3andSd1U0NU0wTnNZR1hNbThuT3NqOWNOREZGN1NUSzRDTjcxVmtncU1iX3VjbHdJbkh6TDVoU1Z3dm9vNGxJNVlRMHFZdEU3T0FzY3JkMG5Na3pUTWRFdXRpRzBUbzd5ZW4zaDZrOWN0RUVWYTNYWFloNE5VVndmLVoycnpuc2lCREliSUZMMEhWTDhocWdCN1REWnIxd0ZGMDhDTWdNLUdrTW5FT2FwbWNtN3F4b2dEV3drY2xQX2pIbzQ3b0h2RktRR3lpSUI3cml6N2NCRFQtNFJkUV9Eanl4MzV2eV9ldVkxNzlvLV9yNkJqVUo3NU0tY01wa3VDVnV4SWloZEhhT2dUREJXVXVVNDhYa0JKRnVPX3NuZmJzSF8zT3pUSUJJY0F3ek1ySFEzSnp2NjUySDFhcmE4SThLM0FIbWhSOE8yVWpYaHhlZUZHNFBEMzZ4bnA2V0l4RWZ1VDktOHh0ZnBERzFsMVBhMEJUMnI5SWs1NFA1dFdKeHFZSkVmSlNhTWtoWlE4LWtEUnBWTldXTQ?oc=5",
-     "time": "2026-12-23 15:55",
-     "source": "Yahoo股市"
-    },
-    {
-     "title": "台股慘瀉逾千點 外資反手做多103億、三大法人賣超32.04億元 - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQVnBtcXRjVUt5V1Zfc1htWlFxVGEyLVBfTmlzVmZwV3BxZkJ1cmZCVk1YaGxVdzZRbXNoeGZZR0I3bFpsTEotY0N5TDRWT0RDUDJsUkU3aDFmaC1YTmIyX0huUHJxcUhMaG1JN0tQZjJ4QzIzVGhPWDUyRGJ3UEUwY2ViX1U0LUFBU3M5YUlOZXpyM1NnQ1Y1dWU0Q1UybnlwVkliZ0FsVDFrZHUyX3BTNGtFZGNIemw4YkFFMXFZcWhQQU9xY1pSbFFoZFJmMVlwUUo5T2JGTTgyVThVcy1iSUZ4S2R3MFFYMi1jd19zNGpnYW53U2daanl6VWFTMGdSLURzclJhQmd0ZV9rRHM5MzI3bTRYWHBVVklybktTT0czZjZhc1hsTGIzWnlSRE1EYVJ3X0xrWnJ6ZkJ6dE5iQ1RaRzJiZ0tXVDB2U2l0R2dQRmxYVVJxQTZqXy1BVHJNRUFVUWxQaGE0ZG9XQjJRXw?oc=5",
-     "time": "2026-12-23 15:54",
-     "source": "Yahoo股市"
-    },
-    {
-     "title": "台股重挫千點該買了？張錫喊話「相對底部」：別人恐懼我貪婪 - TVBS新聞",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PX21HWjM1OWNIRW53b2lwWmpVcjRMQmY5RlV0b1RVeVcwT0d4bklZb0VibDFZcGE4bm9nY1FfdVpETFhoeTJicS1scndBZGM?oc=5",
-     "time": "2026-12-23 15:49",
-     "source": "TVBS新聞"
     }
    ],
    "國際與總經": [
@@ -597,6 +597,18 @@
    ],
    "其他財經": [
     {
+     "title": "統一超動員近百家門市和千名人力 推7-11補給站搶跨年商機",
+     "link": "https://news.cnyes.com/news/id/6702719",
+     "time": "2026-12-23 16:47",
+     "source": "鉅亨網・台股"
+    },
+    {
+     "title": "【最新消息】低軌衛星訂單到手，「CCL廠」大漲重返500元！-起漲K線 - CMoney投資網誌",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWjY0c0FBZU1TeHhxSU40ek5lajhSNF9VLXZnWjdaa2VFbW5MOWY1ZzRJWkJYMjlKVkgyYWlrazJuYzZhQktua3JJbzd6c3VkRlRFYUYzcUVNRjNFeHMxamlKRTFnWEFLNC1zR3NYc2lvMElHVkd3N3IxZi1PT21jWGczNjg?oc=5",
+     "time": "2026-12-23 16:44",
+     "source": "CMoney投資網誌"
+    },
+    {
      "title": "〈港股盤後〉強勢反彈 恒指漲1.63% 科技類股與AI概念強勢領漲",
      "link": "https://news.cnyes.com/news/id/6702717",
      "time": "2026-12-23 16:36",
@@ -630,18 +642,6 @@
      "title": "出口暴衝47.4%！台美ART+MOU助攻 葉俊顯證實「AI紅利」外溢電機與化學品",
      "link": "https://news.cnyes.com/news/id/6702622",
      "time": "2026-12-23 15:23",
-     "source": "鉅亨網・台股"
-    },
-    {
-     "title": "保發中心：保險業營運正往好的方向　明年為厚實經營年",
-     "link": "https://www.cna.com.tw/news/afe/202612230186.aspx",
-     "time": "2026-12-23 15:19",
-     "source": "中央社・財經"
-    },
-    {
-     "title": "聚鼎看好明年營運續強 子公司TCLAD訂單充足未來兩年動能無虞",
-     "link": "https://news.cnyes.com/news/id/6702623",
-     "time": "2026-12-23 15:15",
      "source": "鉅亨網・台股"
     }
    ]
