@@ -1,7 +1,7 @@
 {
  "date": "2026-12-23",
  "mode": "close",
- "generated_at": "2026-12-23 22:50",
+ "generated_at": "2026-12-23 22:57",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
@@ -418,18 +418,30 @@
     37425
    ],
    "last": [
-    "2026-12-23 22:51:00+08:00",
-    37899
+    "2026-12-23 22:58:00+08:00",
+    37784
    ],
    "high": 37912,
    "low": 37357,
-   "points": 471
+   "points": 478
   },
   "prev": 37364
  },
  "tw_news": {
   "groups": {
    "台股": [
+    {
+     "title": "盤中速報 - Leverage Shares 1X Short Anthropic Daily ETF(ANSS-US)大跌5.33%，報8.39美元",
+     "link": "https://news.cnyes.com/news/id/6703211",
+     "time": "2026-12-23 22:50",
+     "source": "鉅亨網・國際股"
+    },
+    {
+     "title": "台股跌近1400點，用現金買和借錢買的人處境完全不同 - 鉅亨號",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBJYmNmdDFGNlp3dVFWM2VDSXF3MVpNSms5d3QyWkY4X2hhSlBFMlNzQWNzNG1qSmZ5NTJNanZiWXIzRHZ3YmZSeQ?oc=5",
+     "time": "2026-12-23 22:38",
+     "source": "鉅亨號"
+    },
     {
      "title": "綠色債升溫！櫃買中心補貼永續債最高35萬 再延長至2029年",
      "link": "https://news.cnyes.com/news/id/6703196",
@@ -455,22 +467,16 @@
      "source": "CMoney投資網誌"
     },
     {
-     "title": "輝達發功 台指期夜盤上半場一掃陰霾 - UDN",
+     "title": "輝達發功 台指期夜盤上半場一掃陰霾 - udn",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZQTJ3eHBpQmg2bDVJNmVDR2ZPTFRPUDBvTkFwX1BTY0tISHE3RGI4aXJpTl9PWGdYOExzWGJVUXkzWktuX1dpMnZVU2NzNFNr0gFWQVVfeXFMTXRoT2tZVGNBejdVb05kUGlvNk5mMDJpMEMyT3ZjMmF4cDJ2U2ZBZVpObFRhRVVfSkcxV0dNMHd1MllHYkV5Vm9zX2k2Y1hyN3UxTTBSZFE?oc=5",
      "time": "2026-12-23 21:04",
-     "source": "UDN"
+     "source": "udn"
     },
     {
      "title": "台股Q4跌三成 統計曝光：隔年首季上漲勝率100％ - 中時新聞網",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uS1ZhbWU2bkdJbVM4VzhzSFdhV2lHVEwtaU9nNTVLUTl0S2JxN0NmdG9ic1RqZ0FPalN3d1lTSXFUcDd0dnB0SGZPam1YdFVBbDl4YnJwNGd5R0tuX1ZhczhqS0ktdk1jaFh4THhn?oc=5",
      "time": "2026-12-23 20:57",
      "source": "中時新聞網"
-    },
-    {
-     "title": "又有2檔台股關禁閉！「IC設計股」6天漲52% 一路處置到跨年 - TVBS新聞",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDZXl4YUUyODE5ZnlzLVU5eXdKSHdLcjAwQkgwNmNvb3VGcG5TZGxURnpfdGRXUXhBa1pnZ05mZS00YlMxVnVrOXBlalRMY0U?oc=5",
-     "time": "2026-12-23 20:55",
-     "source": "TVBS新聞"
     },
     {
      "title": "台股重挫拖累週年慶業績 11月百貨營收年減9％ - 自由財經",
@@ -513,12 +519,6 @@
      "link": "https://news.cnyes.com/news/id/6703083",
      "time": "2026-12-23 20:13",
      "source": "鉅亨網・台股"
-    },
-    {
-     "title": "【即時新聞】台積電領軍台股迎封關挑戰，ADR收復月線與現貨收跌50元！ - CMoney投資網誌",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSlJ6eVZGMmFwWmNfNjNxUnR6VXBfSWpjVnpWb3VoTFBsSmgwNWt1T1hrelpqeEJ0c0dISmJicHQtVHZFYmlYOXd6enRTNzdGYlhTdV9VWTZ2ZUVPdlJBVDVUYTNpUExsNWZVZXduYTRDV2twSWM0NXBXNjVRXzh1Mlc4QVAyeUhwUHJISHhGeEE?oc=5",
-     "time": "2026-12-23 20:06",
-     "source": "CMoney投資網誌"
     }
    ],
    "國際與總經": [
@@ -559,12 +559,6 @@
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "美國11月核心PCE超預期年升3.4% 市場仍押注Fed明年1月升息 - 鉅亨網",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KRTVlNUJDNTAzVW1NcnduZm04RVBfQndIbUJDTExsMXVNZkJ6LTZfb2V0ekxBMlNQWkF4dzBnb1d5bDEwSjBON3REYUQ0MGs?oc=5",
-     "time": "2026-12-23 21:39",
-     "source": "鉅亨網"
-    },
-    {
      "title": "Anthropic還能漲三成？花旗喊買目標價185美元 揭兩大看多理由",
      "link": "https://news.cnyes.com/news/id/6703091",
      "time": "2026-12-23 21:10",
@@ -593,6 +587,12 @@
      "link": "https://news.cnyes.com/news/id/6702700",
      "time": "2026-12-23 20:30",
      "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "聯發國際總經理陳聖中升任　3引擎發展策略續行",
+     "link": "https://www.cna.com.tw/news/afe/202612230333.aspx",
+     "time": "2026-12-23 20:24",
+     "source": "中央社・財經"
     }
    ],
    "其他財經": [
