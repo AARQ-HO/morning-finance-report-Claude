@@ -1,0 +1,23 @@
+{
+ "stats": {
+  "all": {
+   "n": 0,
+   "hit": 0,
+   "in_range": 0,
+   "always_up_hit": 0
+  },
+  "day1": {
+   "n": 0,
+   "hit": 0,
+   "in_range": 0,
+   "always_up_hit": 0
+  },
+  "day2": {
+   "n": 0,
+   "hit": 0,
+   "in_range": 0,
+   "always_up_hit": 0
+  }
+ },
+ "results": []
+}
