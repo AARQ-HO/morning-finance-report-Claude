@@ -1,0 +1,31 @@
+name: probe-tmp
+on:
+  push:
+    branches: ["claude/project-thread-2z9eo5"]
+permissions:
+  contents: read
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests
+      - run: |
+          cat > p.py <<'P'
+          import generate as g
+          for s in ("^TWII","2330.TW","2382.TW"):
+              for a in (("10d","1d"),("1mo","1d"),("5d","5m")):
+                  r=g.get("https://query1.finance.yahoo.com/v8/finance/chart/"+g.quote(s),params={"range":a[0],"interval":a[1],"includePrePost":"false"}).json()["chart"]["result"][0]
+                  c=r["indicators"]["quote"][0]["close"]; m=r["meta"]
+                  z=[(str(g.datetime.fromtimestamp(t,g.TPE))[:16],x) for t,x in zip(r["timestamp"],c)]
+                  if a[1]=="5m":
+                      z=[p for i,p in enumerate(z) if i+1==len(z) or z[i+1][0][:10]!=p[0][:10] or p[0][11:]>="13:20"]
+                  print(s,a,z[-14:]); print({k:m.get(k) for k in ("regularMarketPrice","previousClose","chartPreviousClose")})
+          for u in ("https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?response=json","https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?response=json&date=20261101","https://openapi.twse.com.tw/v1/exchangeReport/FMTQIK"):
+              try:
+                  t=g.get(u).text; print(u,t[:350],"...",t[-700:])
+              except Exception as e: print(u,e)
+          P
+          python p.py
