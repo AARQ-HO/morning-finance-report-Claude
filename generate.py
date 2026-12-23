@@ -13,6 +13,7 @@ import json
 import os
 import re
 import sys
+import time
 import traceback
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -21,6 +22,8 @@ from pathlib import Path
 from urllib.parse import quote
 
 import requests
+
+import forecast
 
 TPE = timezone(timedelta(hours=8))
 NOW = datetime.now(TPE)
@@ -86,7 +89,7 @@ def translate_zh(text: str) -> str | None:
                 params={"client": "gtx", "sl": "auto", "tl": "zh-TW", "dt": "t", "q": text[:4500]})
         return "".join(seg[0] for seg in r.json()[0] if seg and seg[0])
     except Exception as e:  # noqa: BLE001
-        log.append(f"[translate] {e}")
+        log.append(f"[translate] {str(e)[:120]}")
         return None
 
 
@@ -215,19 +218,24 @@ def yahoo_chart(symbol: str, rng: str, interval: str):
     return meta, pts
 
 
-def twse_index_closes():
-    """證交所公布的加權指數每日收盤 {日期: 收盤}；本月資料不足兩天時連上個月一起抓。"""
+def twse_index_closes(since=None):
+    """證交所公布的加權指數每日收盤 {日期: 收盤}；本月資料不足兩天時連上個月一起抓。
+
+    給 since（日期）時，一路抓到含 since 的那個月。
+    """
     out = {}
-    first = NOW.replace(day=1)
-    for month in (first, first - timedelta(days=1)):
+    month = NOW.replace(day=1)
+    while True:
         j = get("https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK",
                 params={"response": "json", "date": f"{month:%Y%m}01"}).json()
         for row in j.get("data") or []:
             y, m, d = row[0].split("/")  # 民國年，例如 115/12/22
             out[datetime(int(y) + 1911, int(m), int(d)).date()] = float(row[4].replace(",", ""))
-        if len([d for d in out if d < NOW.date()]) >= 2:
-            break
-    return out
+        first = month.date().replace(day=1)
+        if (first <= since) if since else (len([d for d in out if d < NOW.date()]) >= 2 or first.month != NOW.month):
+            return out
+        month = month.replace(day=1) - timedelta(days=1)
+        time.sleep(2)  # 證交所會擋太密集的查詢
 
 
 def fill_missing_closes(symbol, days, intraday=None):
@@ -578,36 +586,144 @@ def fetch_tw_sectors():
 
 
 @safe("institutional")
-def fetch_institutional():
-    """證交所三大法人買賣金額（約 14:30～15:00 公布）。"""
+def fetch_institutional(day=None):
+    """證交所三大法人買賣金額（約 14:30～15:00 公布）；預設今天。"""
     r = get("https://www.twse.com.tw/rwd/zh/fund/BFI82U",
-            params={"type": "day", "dayDate": NOW.strftime("%Y%m%d"), "response": "json"})
+            params={"type": "day", "dayDate": (day or NOW).strftime("%Y%m%d"), "response": "json"})
     j = r.json()
     if j.get("stat") != "OK" or not j.get("data"):
-        raise RuntimeError("證交所尚未公布今日三大法人資料（通常 15:00 前後）")
+        raise RuntimeError("證交所尚未公布今日三大法人資料（通常 15:00 前後）" if day is None
+                           else f"證交所沒有 {day} 的三大法人資料")
     rows = []
     for row in j["data"]:
         rows.append({"name": row[0], "buy": _num(row[1]), "sell": _num(row[2]), "net": _num(row[3])})
     return {"rows": rows}
 
 
-def market_closed_today() -> str | None:
+_holidays: dict[int, dict] = {}
+KNOWN_HOLIDAYS = {"2026-12-25": "行憲紀念日"}  # 證交所查不到該年度時的備援
+
+
+def twse_holidays(year: int) -> dict[str, str]:
+    """證交所休市日 {YYYY-MM-DD: 名稱}（已排除「開始交易」「最後交易」這種有開盤的日子）。"""
+    if year not in _holidays:
+        out = {}
+        # 年底時證交所預設只回傳明年的休市日，所以要用 date 指定年份
+        for params in ({"date": f"{year}0101"}, {"queryYear": year}):
+            try:
+                j = get("https://www.twse.com.tw/rwd/zh/holidaySchedule/holidaySchedule",
+                        params={"response": "json", **params}).json()
+                for row in j.get("data") or []:
+                    if row[0].startswith(str(year)) and "開始交易" not in row[1] and "最後交易" not in row[1]:
+                        out[row[0]] = row[1]
+            except Exception as ex:  # noqa: BLE001
+                log.append(f"[holiday] {ex}")
+            if out:
+                break
+        if not out:
+            log.append(f"[holiday] 沒有 {year} 年的休市日資料，只能排除週末與已知假日")
+            out = {d: n for d, n in KNOWN_HOLIDAYS.items() if d.startswith(str(year))}
+        _holidays[year] = out
+    return _holidays[year]
+
+
+def closed_reason(day) -> str | None:
     """週末或證交所休市日回傳原因字串，否則 None。"""
-    if NOW.weekday() >= 5:
+    if day.weekday() >= 5:
         return "週末"
-    for y in {NOW.year, NOW.year - 1911}:
+    name = twse_holidays(day.year).get(day.strftime("%Y-%m-%d"))
+    return f"休市（{name}）" if name else None
+
+
+def market_closed_today() -> str | None:
+    return closed_reason(NOW)
+
+
+def next_trading_days(n: int = 2) -> list[str]:
+    out, day = [], NOW
+    while len(out) < n:
+        day += timedelta(days=1)
+        if not closed_reason(day):
+            out.append(day.strftime("%Y-%m-%d"))
+    return out
+
+
+# ---------------------------------------------------------------- 中午走勢預測
+GLOBAL_LIVE = [  # 台灣中午時還在交易、會影響明後天的市場
+    ("ES=F", "標普 500 期貨"), ("NQ=F", "那斯達克 100 期貨"), ("^N225", "日經 225"), ("^KS11", "韓國 KOSPI"),
+    ("TWD=X", "美元/台幣"), ("JPY=X", "美元/日圓"), ("^VIX", "VIX 恐慌指數"), ("^TNX", "美國 10 年期公債殖利率"),
+    ("CL=F", "西德州原油"), ("^SOX", "費城半導體（昨夜收盤）"), ("TSM", "台積電 ADR（昨夜收盤）"),
+]
+
+
+@safe("global_live")
+def fetch_global_live():
+    rows = []
+    for sym, name in GLOBAL_LIVE:
         try:
-            j = get("https://www.twse.com.tw/rwd/zh/holidaySchedule/holidaySchedule",
-                    params={"response": "json", "queryYear": y}).json()
-            for row in j.get("data", []):
-                if row and row[0] == NOW.strftime("%Y-%m-%d"):
-                    name = row[1]
-                    if "開始交易" in name or "最後交易" in name:
-                        return None
-                    return f"休市（{name}）"
+            rows.append(quote_daily(sym, name, "1mo"))
         except Exception as ex:  # noqa: BLE001
-            log.append(f"[holiday] {ex}")
-    return None
+            log.append(f"[global_live] {name}: {ex}")
+    if not rows:
+        raise RuntimeError("國際行情全部沒抓到")
+    return {"rows": rows}
+
+
+@safe("forecast_base")
+def fetch_forecast_base(m):
+    """預測的統計起點：下兩個交易日、機率、區間，以及近 5 日收盤。"""
+    if "error" in m:
+        raise RuntimeError(m["error"])
+    days = fill_missing_closes("^TWII", yahoo_chart("^TWII", "2y", "1d")[1])
+    days = [(t, c) for t, c in days if t.date() < NOW.date()]
+    out = forecast.base_forecast([c for _, c in days], m["twii"]["price"], next_trading_days())
+    out["recent_closes"] = [[f"{t:%Y-%m-%d}", c] for t, c in days[-20:]]
+    return out
+
+
+@safe("institutional_recent")
+def fetch_institutional_recent(base, n: int = 5):
+    """最近幾個交易日的三大法人買賣超（億元），由舊到新。"""
+    if "error" in base:
+        raise RuntimeError("沒有近期交易日清單")
+    out = []
+    for iso, _ in base["recent_closes"][-n:]:
+        r = fetch_institutional(datetime.strptime(iso, "%Y-%m-%d").date())
+        if "error" not in r:
+            out.append({"date": iso, "net_100m": {x["name"]: (x["net"] or 0) / 1e8 for x in r["rows"]}})
+        time.sleep(2)
+    return {"days": out}
+
+
+def update_forecast_scores(today_close=None):
+    """替已收盤的預測對答案。回傳（所有預測, 所有結果）；抓不到官方收盤就等下次再補。"""
+    forecasts, results = forecast.load_forecasts(log), forecast.load_results()
+    since = forecast.pending_since(forecasts, results)
+    if since is None or since >= NOW.date():
+        return forecasts, results
+    try:
+        closes = twse_index_closes(since)
+        official = closes.pop(NOW.date(), None)
+        if today_close and NOW.hour >= 14:  # 結果記下後不再改，收盤前手動執行時不能對今天的答案
+            closes[NOW.date()] = official or today_close
+        results = forecast.score(forecasts, results, closes)
+        forecast.save_results(results)
+    except Exception as ex:  # noqa: BLE001
+        log.append(f"[forecast] 對答案失敗：{type(ex).__name__}: {ex}")
+    return forecasts, results
+
+
+def section_global_live(g):
+    h = ["<section><h2>國際行情（中午）</h2>"]
+    if "error" in g:
+        h.append(err_box("國際行情", g))
+    else:
+        h.append("<table><tr><th>項目</th><th>最新</th><th>漲跌</th></tr>")
+        for r in g["rows"]:
+            h.append(f'<tr><td>{e(r["name"])}</td><td>{r["price"]:,.2f}</td><td>{chg_html(r["chg"], r["pct"])}</td></tr>')
+        h.append("</table>")
+    h.append('<p class="src">來源：Yahoo Finance</p></section>')
+    return "".join(h)
 
 
 def load_morning_optimism():
@@ -619,7 +735,7 @@ def load_morning_optimism():
 
 
 def section_tw_live(m, sectors, mode, inst=None):
-    word = "盤中" if mode == "midday" else "收盤"
+    word = "收盤" if mode == "close" else "盤中"
     h = [f'<section><h2>台股{word}</h2>']
     if "error" in m:
         h.append(err_box("台股報價", m))
@@ -918,11 +1034,33 @@ details.report>summary{list-style:none;cursor:pointer;padding:14px 6px;display:f
 details.report>summary::-webkit-details-marker{display:none}details.report>summary .rt{font-weight:700}
 details.report>summary:after{content:"▸";color:var(--muted);margin-left:8px}details.report[open]>summary:after{content:"▾"}
 details.report section{border-color:var(--line);margin:10px 0}details.report .summary{border:2px solid var(--accent)}
+.fcday{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:10px 0}.fcday.now{border:2px solid var(--accent)}
+.fchead{display:flex;justify-content:space-between;gap:8px;font-weight:700;font-size:1.05rem}
+.fcbar{display:flex;gap:2px;height:12px;border-radius:6px;overflow:hidden;margin:8px 0 4px}.fcbar i{display:block}
+.fcbar .u{background:var(--up)}.fcbar .f{background:var(--muted)}.fcbar .d{background:var(--down)}
+.fcleg{display:flex;justify-content:space-between;font-size:.9rem;font-variant-numeric:tabular-nums}
+.fcday p{margin:6px 0}.fcday ul{padding-left:18px;margin:2px 0 6px}.fcday li{margin:3px 0}
 table.vs td,table.vs th{font-size:.9rem}table.vs tr.big td{font-weight:700}
 footer{color:var(--muted);font-size:.8rem;text-align:center;padding:16px}
 """
 
 JS = """
+const mkEl=(t,c,txt)=>{const x=document.createElement(t);if(c)x.className=c;if(txt!=null)x.textContent=txt;return x};
+const DIR={up:'漲',flat:'盤整',down:'跌'};
+function renderForecast(box,fc,results,today){box.innerHTML='';
+ fc.forEach(f=>{const r=(results||[]).find(x=>x.horizon===f.horizon),target=r?r.target:f.target;
+  const d=new Date(target+'T00:00:00'),best=['up','flat','down'].reduce((a,b)=>f[b]>f[a]?b:a);
+  const c=mkEl('div','fcday'+(target===today?' now':''));
+  const hd=mkEl('div','fchead');hd.append(mkEl('span',null,(d.getMonth()+1)+'/'+d.getDate()+'（'+'日一二三四五六'[d.getDay()]+'）'+(target===today?'今天':'')),
+   mkEl('span',best,'最可能：'+DIR[best]));
+  const bar=mkEl('div','fcbar');[['u',f.up],['f',f.flat],['d',f.down]].forEach(([k,v])=>{const i=mkEl('i',k);i.style.width=v+'%';bar.appendChild(i)});
+  const lg=mkEl('div','fcleg');lg.append(mkEl('span','up','漲 '+f.up+'%'),mkEl('span','flat','盤整 '+f.flat+'%'),mkEl('span','down','跌 '+f.down+'%'));
+  c.append(hd,bar,lg,mkEl('p',null,'預估收盤：'+f.low.toLocaleString()+'～'+f.high.toLocaleString()+' 點'));
+  if(r)c.appendChild(mkEl('p',null,'結果：收 '+r.close.toLocaleString()+' 點，'+(r.pct>0?'+':'')+r.pct.toFixed(2)+'%（'+DIR[r.actual]+'）。方向'+(r.hit?'猜中 ✓':'猜錯 ✗')+'，'+(r.in_range?'落在區間內 ✓':'超出區間 ✗')));
+  [['理由',f.reasons],['什麼情況會失準',f.risks]].forEach(([t,a])=>{if(!(a||[]).length)return;
+   c.appendChild(mkEl('div','muted',t));const ul=mkEl('ul');a.forEach(x=>ul.appendChild(mkEl('li',null,x)));c.appendChild(ul)});
+  box.appendChild(c);});}
+document.querySelectorAll('.fc').forEach(b=>{const d=JSON.parse(b.dataset.fc);renderForecast(b,d.forecasts,d.results,d.today)});
 document.querySelectorAll('.summary').forEach(sec=>{let tries=0;
  const $=c=>sec.querySelector(c);
  const mk=(t,c,txt)=>{const x=document.createElement(t);if(c)x.className=c;if(txt!=null)x.textContent=txt;return x};
@@ -940,6 +1078,11 @@ document.querySelectorAll('.summary').forEach(sec=>{let tries=0;
     top.appendChild(mk('h3',null,'樂觀指數（0～100，50＝中性）'));
     row(Object.assign({name:'台股大盤'},o.market),true);(o.sectors||[]).forEach(x=>row(x,false));
     if(!(o.sectors||[]).length)top.appendChild(mk('div','optwhy','今天沒有特別突出的類股。'));}
+   if(d.forecasts){top.appendChild(mk('h3',null,'接下來兩個交易日'));
+    top.appendChild(mk('div','optwhy','漲跌是跟前一個交易日收盤比，±0.5% 內算盤整。預估收盤的區間，目標是約八成機率收在裡面。'));
+    const fb=mk('div');top.appendChild(fb);renderForecast(fb,d.forecasts,[],null);
+    fetch(sec.dataset.src.replace(/summary\\/.*$/,'data/forecast-log.json')+'?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null)
+     .then(l=>{if(l)renderForecast(fb,d.forecasts,l.results.filter(x=>x.made_on===d.date),null)}).catch(()=>{});}
    const v=d.vs_morning;if(v&&(v.market||(v.sectors||[]).length)){
     top.appendChild(mk('h3',null,'跟早上樂觀指數比'));const tb=mk('table','vs');
     const tr=mk('tr');['項目','早上預期','實際','結果'].forEach(t=>tr.appendChild(mk('th',null,t)));tb.appendChild(tr);
@@ -971,6 +1114,7 @@ document.querySelectorAll('rect.hit').forEach(r=>{
 MODES = {  # 代號: (標題, 預計重點時間, 摘要檔後綴)
     "morning": ("早報", "7:50", ""),
     "midday": ("盤中報告", "10:35", "-midday"),
+    "noon": ("走勢預測", "12:10", "-noon"),
     "close": ("收盤總結", "15:35", "-close"),
 }
 
@@ -987,16 +1131,18 @@ def build_page(date_str, prefix=""):
     """把今天已產生的各份報告組成一頁：最新的在最上面並展開。"""
     parts_dir = DOCS / "parts" / date_str
     blocks = []
-    for mode in ("close", "midday", "morning"):
+    for mode in ("close", "noon", "midday", "morning"):
         f = parts_dir / f"{mode}.html"
         if not f.exists():
             continue
         meta = json.loads((parts_dir / f"{mode}.json").read_text(encoding="utf-8"))
         title = MODES[mode][0]
+        top = parts_dir / f"{mode}-top.html"
+        top_html = top.read_text(encoding="utf-8") if top.exists() else ""
         is_open = " open" if not blocks else ""
         blocks.append(f'<details class="report"{is_open}><summary><span class="rt">{title}</span>'
                       f'<span class="muted">資料 {e(meta["time"])}</span></summary>'
-                      f'{summary_box(mode, date_str, prefix)}{f.read_text(encoding="utf-8")}</details>')
+                      f'{top_html}{summary_box(mode, date_str, prefix)}{f.read_text(encoding="utf-8")}</details>')
     d = datetime.strptime(date_str, "%Y-%m-%d")
     wd = "一二三四五六日"[d.weekday()]
     arch_dir = DOCS / "archive"
@@ -1057,8 +1203,10 @@ def detect_mode():
         return m
     if NOW.hour < 9:
         return "morning"
-    if NOW.hour < 13:
+    if NOW.strftime("%H:%M") < "11:45":
         return "midday"
+    if NOW.strftime("%H:%M") < "13:30":
+        return "noon"
     return "close"
 
 
@@ -1075,9 +1223,15 @@ def main():
         print(f"今天{closed}，不產生報告")
         return 0
 
+    if mode == "noon" and (DOCS / "summary" / f"{today}-noon.json").exists():
+        print("今天的走勢預測已經寫好，保留當時的資料，不重新產生")
+        return 0
+
+    top_part = ""  # 放在「重點」上方的區塊
     if mode == "morning":
         trump, news, tx = fetch_trump(), fetch_news(), fetch_taifex()
         intra, weights, us = fetch_tx_intraday(), fetch_weights(), fetch_us()
+        top_part = forecast.section_previous(*update_forecast_scores(), today)
         html_part = (section_trump(trump) + section_news(news) +
                      section_taifex(tx, intra, weights) + section_us(us))
         optimism = {"market": compute_market_score(tx, intra, weights, us), "sector_data": fetch_sectors(),
@@ -1094,17 +1248,31 @@ def main():
         sectors = fetch_tw_sectors()
         intra = fetch_tx_intraday()
         inst = fetch_institutional() if mode == "close" else None
-        news = fetch_news(hours=4 if mode == "midday" else 7)
+        news = fetch_news(hours={"midday": 4, "noon": 6, "close": 7}[mode])
         html_part = section_tw_live(m, sectors, mode, inst) + section_tx_day(intra) + section_news(news)
         data = {"morning_optimism": load_morning_optimism(), "tw_market": m, "tw_sectors": sectors,
                 "tx_intraday": intra, "tw_news": news}
         if inst is not None:
             data["institutional"] = inst
+        if mode == "close":
+            _, results = update_forecast_scores(m["twii"]["price"] if "error" not in m else None)
+            data["forecast_results"] = {"today": [r for r in results if r["target"] == today],
+                                        "stats": forecast.stats(results)}
+            html_part = forecast.section_record(results, today) + html_part
+        if mode == "noon":
+            _, results = update_forecast_scores()
+            live, base = fetch_global_live(), fetch_forecast_base(m)
+            data.update(forecast_base=base, global_live=live, institutional_recent=fetch_institutional_recent(base),
+                        taifex=fetch_taifex(), trump=fetch_trump(hours=12),
+                        forecast_results={"recent": results[-10:], "stats": forecast.stats(results)})
+            html_part = forecast.section_record(results) + section_global_live(live) + html_part
         blocks = (m, sectors, news)
 
     parts = DOCS / "parts" / today
     parts.mkdir(parents=True, exist_ok=True)
     (parts / f"{mode}.html").write_text(html_part, encoding="utf-8")
+    if top_part:
+        (parts / f"{mode}-top.html").write_text(top_part, encoding="utf-8")
     (parts / f"{mode}.json").write_text(json.dumps({"time": NOW.strftime("%H:%M")}), encoding="utf-8")
     export_data(today, mode, data)
 
