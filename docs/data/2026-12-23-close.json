@@ -1,7 +1,7 @@
 {
  "date": "2026-12-23",
  "mode": "close",
- "generated_at": "2026-12-23 18:58",
+ "generated_at": "2026-12-23 19:02",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
@@ -418,18 +418,24 @@
     37425
    ],
    "last": [
-    "2026-12-23 18:59:00+08:00",
-    37718
+    "2026-12-23 19:03:00+08:00",
+    37753
    ],
    "high": 37772,
    "low": 37418,
-   "points": 239
+   "points": 243
   },
   "prev": 37364
  },
  "tw_news": {
   "groups": {
    "台股": [
+    {
+     "title": "AI利空頻傳台股重挫　新台幣逆勢收升2.4分 - 經濟日報",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdkl6MVphUGRXMEQtcGZjU1JuY1Q2SldlWmFteUk5TzhTOXI5THZpb2JTb2tpQlZ4djR3Si1kd2g1SmtrT0RYV25sWVVqVHROVjFpRE16N2lCcDF1ejVlV1BvRGY3OU9lM2xGR1dkOGpoSW81S1dVeWowX19LNVdmd9IBX0FVX3lxTE9wY2xycHFUR0VWeEZxSks5cDAtVS05UDFKNW1hSXJQLW5RQl8wbnR5MVF4dDFqUVV0ZEhMUjJ2aGlxU1ZKbC01OTFSaXNLQ3RmS2xFUjZpa2V0bWljYUVJ?oc=5",
+     "time": "2026-12-23 18:54",
+     "source": "經濟日報"
+    },
     {
      "title": "買房真的「睡覺都在賺」？祝文宇看淡台股震盪、點名這區將起飛 - 自由時報",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9uYk84T0dVOFRjdE5PVmdWWUJvaWxTbGlmSTJmQnljWlZNUm5XOVR2OGpDZWdMQkkzRUJ2MGVKY1BnelYxd2F4NDZFUEY4Snpi?oc=5",
@@ -485,12 +491,6 @@
      "source": "ETtoday財經雲"
     },
     {
-     "title": "台股跳水近1400點失守38K 科技股賣壓難逃 生技資安逆勢撐盤 | 股匯投資 | 財經 - NOWnews今日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ISUNCczdEUXdQbXpoQnJTR09NRzAtWm42V0tJRjFPUWFGWEU1eEp0OGlSUENvcjFiaEE5OGlhVmFyZXZ1bjhhWThWMVQ?oc=5",
-     "time": "2026-12-23 17:54",
-     "source": "NOWnews今日新聞"
-    },
-    {
      "title": "台股2天血洗2249點還能抱嗎？專家曝4大止穩訊號：滿倉要等「這群人」回來 | 下班經濟學 | 財經 - 風傳媒",
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95RnJ5LUdrajYyN1hoSW9WaFVyRHFIamRQOXlpdE1OU1FCLUY0cVhOTnc4X3RUMndQdW8welpQcXdoWW9LclBxdk1PMHZJUQ?oc=5",
      "time": "2026-12-23 17:48",
@@ -522,6 +522,12 @@
     }
    ],
    "國際與總經": [
+    {
+     "title": "多頭空頭都在等！美核心PCE今晚出爐　小數點後第二位將決定Fed升息是否接近尾聲",
+     "link": "https://news.cnyes.com/news/id/6702718",
+     "time": "2026-12-23 19:00",
+     "source": "鉅亨網・頭條"
+    },
     {
      "title": "泰國央行按兵不動維持利率於1% 暗示明年可能調整",
      "link": "https://news.cnyes.com/news/id/6702866",
@@ -587,12 +593,6 @@
      "link": "https://www.cna.com.tw/news/afe/202612230213.aspx",
      "time": "2026-12-23 16:05",
      "source": "中央社・財經"
-    },
-    {
-     "title": "AI投資週期支撐牛市延續！大摩、小摩、高盛與富國齊唱旺美股2027年行情",
-     "link": "https://news.cnyes.com/news/id/6702621",
-     "time": "2026-12-23 16:00",
-     "source": "鉅亨網・頭條"
     }
    ],
    "其他財經": [
