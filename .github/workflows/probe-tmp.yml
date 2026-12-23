@@ -15,17 +15,25 @@ jobs:
       - run: |
           cat > p.py <<'P'
           import generate as g
-          for s in ("^TWII","2330.TW","2382.TW"):
-              for a in (("10d","1d"),("1mo","1d"),("5d","5m")):
-                  r=g.get("https://query1.finance.yahoo.com/v8/finance/chart/"+g.quote(s),params={"range":a[0],"interval":a[1],"includePrePost":"false"}).json()["chart"]["result"][0]
-                  c=r["indicators"]["quote"][0]["close"]; m=r["meta"]
-                  z=[(str(g.datetime.fromtimestamp(t,g.TPE))[:16],x) for t,x in zip(r["timestamp"],c)]
-                  if a[1]=="5m":
-                      z=[p for i,p in enumerate(z) if i+1==len(z) or z[i+1][0][:10]!=p[0][:10] or p[0][11:]>="13:20"]
-                  print(s,a,z[-14:]); print({k:m.get(k) for k in ("regularMarketPrice","previousClose","chartPreviousClose")})
-          for u in ("https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?response=json","https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?response=json&date=20261101","https://openapi.twse.com.tw/v1/exchangeReport/FMTQIK"):
-              try:
-                  t=g.get(u).text; print(u,t[:350],"...",t[-700:])
-              except Exception as e: print(u,e)
+          from datetime import datetime
+          def show(tag):
+              for q in (g.tw_quote("^TWII","x"), g.tw_quote("2330.TW","x"), g.quote_daily("^TWII","x"), g.quote_daily("2330.TW","x")):
+                  print("RES",tag,q["symbol"],q["date"],q["price"],q["prev"],round(q["pct"],2),len(q["series"]),q["series"][0][0],[(str(t)[:10],c) for t,c in q["series"][-3:]])
+              print("RES log",g.log); g.log.clear()
+          show("官方")
+          ok=g.twse_index_closes
+          def bad(): raise RuntimeError("模擬證交所故障")
+          g.twse_index_closes=bad; show("備援"); g.twse_index_closes=ok
+          real=g.NOW
+          for d in ((2026,12,1),(2026,12,2),(2026,12,23)):
+              g.NOW=datetime(*d,7,45,tzinfo=g.TPE); c=g.twse_index_closes(); b=[x for x in sorted(c) if x<g.NOW.date()]
+              print("RES 月初",d,b[-2:],[c[x] for x in b[-2:]])
+          g.NOW=real.replace(hour=7); 
           P
           python p.py
+          for m in midday morning; do REPORT_MODE=$m python generate.py > /tmp/$m.log 2>&1; echo "RES exit $m $?"; done
+          python - <<'P'
+          import json
+          for f,k in (("latest-midday","tw_market"),("latest","tw_weights")):
+              d=json.load(open(f"docs/data/{f}.json")); print("RES",f,d[k]["twii"],[(r["symbol"],r["prev"],r["pct"]) for r in d[k]["rows"]],d["log"])
+          P

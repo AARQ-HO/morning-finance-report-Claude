@@ -215,9 +215,58 @@ def yahoo_chart(symbol: str, rng: str, interval: str):
     return meta, pts
 
 
+def twse_index_closes():
+    """證交所公布的加權指數每日收盤 {日期: 收盤}；本月資料不足兩天時連上個月一起抓。"""
+    out = {}
+    first = NOW.replace(day=1)
+    for month in (first, first - timedelta(days=1)):
+        j = get("https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK",
+                params={"response": "json", "date": f"{month:%Y%m}01"}).json()
+        for row in j.get("data") or []:
+            y, m, d = row[0].split("/")  # 民國年，例如 115/12/22
+            out[datetime(int(y) + 1911, int(m), int(d)).date()] = float(row[4].replace(",", ""))
+        if len([d for d in out if d < NOW.date()]) >= 2:
+            break
+    return out
+
+
+def fill_missing_closes(symbol, days, intraday=None):
+    """補上日線缺的收盤價。
+
+    Yahoo 的加權指數日線，前一個交易日的收盤常是空值（隔天晚一點才補），直接用會拿到前兩天的收盤。
+    加權指數以證交所官方收盤為準；證交所抓不到時，用該日最後一筆 5 分鐘線代替（可能差幾點）。
+    """
+    closes = {t.date(): (t, c) for t, c in days}
+
+    def put(day, close):
+        t = datetime(day.year, day.month, day.day, 9, 0, tzinfo=TPE)
+        closes[day] = (t, close)
+
+    if symbol == "^TWII":
+        try:
+            start = min(closes) if closes else None
+            for day, c in twse_index_closes().items():
+                if day < NOW.date() and (start is None or day >= start):
+                    put(day, c)
+        except Exception as ex:  # noqa: BLE001
+            log.append(f"[twse_index] {type(ex).__name__}: {ex}")
+        if intraday is None:
+            try:
+                intraday = yahoo_chart(symbol, "5d", "5m")[1]
+            except Exception as ex:  # noqa: BLE001
+                log.append(f"[fill_missing] {symbol} 5 分鐘線: {ex}")
+    for day, c in {t.date(): c for t, c in intraday or []}.items():
+        if day < NOW.date() and day not in closes:
+            put(day, c)
+            log.append(f"[fill_missing] {symbol} {day} 日線缺收盤，改用當日最後一筆 5 分鐘線 {c:,.2f}")
+    return [closes[d] for d in sorted(closes)]
+
+
 def quote_daily(symbol: str, name: str, rng: str = "1mo"):
     """日線：最新收盤、漲跌（跟前一個交易日比）、近期走勢。"""
     meta, pts = yahoo_chart(symbol, rng, "1d")
+    if symbol == "^TWII":
+        pts = fill_missing_closes(symbol, pts)
     if len(pts) < 2:
         raise RuntimeError(f"{symbol} 資料不足")
     last_t, last = pts[-1]
@@ -476,19 +525,20 @@ TW_SECTORS = [  # 名稱需與 SECTORS 相同，方便跟早上樂觀指數比�
 
 def tw_quote(symbol: str, name: str):
     """台股當日 5 分鐘走勢；回傳最新價、對昨收漲跌。最後一筆不是今天就丟錯（休市）。"""
-    meta, pts = yahoo_chart(symbol, "1d", "5m")
-    if not pts:
+    meta, recent = yahoo_chart(symbol, "5d", "5m")
+    if not recent:
         raise RuntimeError(f"{symbol} 沒有今日資料")
+    pts = [p for p in recent if p[0].date() == recent[-1][0].date()]
     if pts[-1][0].date() != NOW.date():
         raise RuntimeError(f"{symbol} 最新資料是 {pts[-1][0]:%m/%d}，今天可能休市")
     # 昨收用日線找「今天之前最後一根」的收盤；Yahoo 的 chartPreviousClose 收盤後常會錯成前兩天
-    prev = None
+    days = []
     try:
         _, days = yahoo_chart(symbol, "10d", "1d")
-        before = [c for t, c in days if t.date() < NOW.date()]
-        prev = before[-1] if before else None
     except Exception as ex:  # noqa: BLE001
         log.append(f"[tw_quote] {symbol} 日線: {ex}")
+    before = [c for t, c in fill_missing_closes(symbol, days, recent) if t.date() < NOW.date()]
+    prev = before[-1] if before else None
     prev = prev or meta.get("previousClose") or meta.get("chartPreviousClose")
     last = meta.get("regularMarketPrice") or pts[-1][1]
     return {"symbol": symbol, "name": name, "price": last, "prev": prev, "chg": last - prev,
