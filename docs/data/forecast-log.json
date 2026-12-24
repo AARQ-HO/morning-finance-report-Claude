@@ -1,16 +1,16 @@
 {
  "stats": {
   "all": {
-   "n": 0,
-   "hit": 0,
-   "in_range": 0,
-   "always_up_hit": 0
+   "n": 1,
+   "hit": 1,
+   "in_range": 1,
+   "always_up_hit": 1
   },
   "day1": {
-   "n": 0,
-   "hit": 0,
-   "in_range": 0,
-   "always_up_hit": 0
+   "n": 1,
+   "hit": 1,
+   "in_range": 1,
+   "always_up_hit": 1
   },
   "day2": {
    "n": 0,
@@ -19,5 +19,21 @@
    "always_up_hit": 0
   }
  },
- "results": []
+ "results": [
+  {
+   "made_on": "2026-12-23",
+   "horizon": 1,
+   "target": "2026-12-24",
+   "call": "up",
+   "prob": 44,
+   "low": 35750,
+   "high": 38950,
+   "close": 38040.02,
+   "pct": 2.06,
+   "actual": "up",
+   "hit": true,
+   "in_range": true,
+   "always_up_hit": true
+  }
+ ]
 }
