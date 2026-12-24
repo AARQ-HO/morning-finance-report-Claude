@@ -1,7 +1,7 @@
 {
  "date": "2026-12-24",
  "mode": "close",
- "generated_at": "2026-12-24 16:43",
+ "generated_at": "2026-12-24 16:54",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
@@ -418,18 +418,24 @@
     38232
    ],
    "last": [
-    "2026-12-27 16:42:00+08:00",
-    38276
+    "2026-12-27 16:55:00+08:00",
+    38297
    ],
    "high": 38351,
    "low": 38204,
-   "points": 100
+   "points": 108
   },
   "prev": 38287
  },
  "tw_news": {
   "groups": {
    "台股": [
+    {
+     "title": "外資放長假、內資唱主戲：年底台股共識三族群（低軌衛星、資安、機器人）",
+     "link": "https://news.cnyes.com/news/id/6703972",
+     "time": "2026-12-24 16:44",
+     "source": "鉅亨網・台股"
+    },
     {
      "title": "台北君悅今年住房率破8成 營收將創高 明年商務吃住需求續熱",
      "link": "https://news.cnyes.com/news/id/6703970",
@@ -441,6 +447,12 @@
      "link": "https://news.cnyes.com/news/id/6703969",
      "time": "2026-12-24 16:38",
      "source": "鉅亨網・台股"
+    },
+    {
+     "title": "台股站回38K別急著追！上檔壓力區、2027年五大利多、六大利空一次看 - Newtalk新聞",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mSDVKcFpuUVhvdHFUNV9Vc0xFTzhEZnhUakhyNUJ4XzdDRTdWYzV2bmllV0ZWWU44bFFLRXVKejBfbC1tYzBNNXJnWFhBcmVvQjZyUUFqdVp1WTQ?oc=5",
+     "time": "2026-12-24 16:23",
+     "source": "Newtalk新聞"
     },
     {
      "title": "台指期夜盤狹幅震盪- 證券 - 工商時報",
@@ -455,12 +467,6 @@
      "source": "Yahoo股市"
     },
     {
-     "title": "台股連假前站回3萬8 外資加碼253億、三大法人買超246.59億元 - TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10UVFUbGNvSDhWV0U3b3RaODhMSEtzRXpfU2tKREZvM1VuYk02NVdnMDBFYzZOSGU3WXllN2c4bEdqblZpd1pwSUZzU2NsUkxCMk1HaW9YYjNrb0pxNXBOU0xtc0k?oc=5",
-     "time": "2026-12-24 16:06",
-     "source": "TradingView"
-    },
-    {
      "title": "台股上市櫃周線翻黑！五大權值靠鴻海獨撐 華芸周漲65%、信驊重挫22% - UDN",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE05OFpONXBobGl1cDJTR09ENnhYRFJFTlZJS2J1aGtobVktckRJM2M4SF9fSUR4bUdRTkZTb1E0b04zdksxVEJXc3FHUW0teV82VUFRU3lZTTF6RmFkS242c3pSdlNDUjNfMENKQ3BxbXJ5UdIBVkFVX3lxTFBsSGxOQURTZUhWYXVrTUNiRmMwUDh0N3N5bENaOUhzUG1RRVBMa3MtQkVLZjE2anBvTWpXZ1BEb0FMbHlSUjdBV2Fja3YtdXFnU3lUTmd3?oc=5",
      "time": "2026-12-24 16:01",
@@ -471,6 +477,12 @@
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MdHNJUEJPTlNBTXRhODhVTEd0ZURPWEY2WVFScGhpVkJ1dWdrMFRVd01ZRFJDalZXZTVFY0FvaFlrUEhZbTBqNWNacDVOS2tCbU1RM1ZhemhFTE5iTXIzaTk4Rl9Jai1XRmVyZW9kNA?oc=5",
      "time": "2026-12-24 15:55",
      "source": "理財周刊"
+    },
+    {
+     "title": "台股連假前站回3萬8 外資加碼253億、三大法人買超246.59億元 - Yahoo股市",
+     "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPaEluVVdWY1dlS3YtbWRqRTMwaTBLU09MTlQ3VEhDVXJXRW9xeW5oWkRBc2IxaTdRRElzemdxUlR1QUxFYWFZT1Ryb24wcFNTYUt2Snd5WXdxRzJwUEE4N1dyYU15bHM5Z1BNTEZKMFZUTlpqckdaX255QjQ5NzZUX216VzRQZkNRZ0NuYnV6WFNNcFlGNjZjTWVJTkxHNTJ5c1I1b2ZFSEgtYU56Q1dPRFR1V3IwQzN3QzlIcXltX3J6QklNTExBTWlDTlZ3dmt2b2Z4eW9fMzNfYWtYN3RmNGNNcEwtQmI1bGRXN0lOem1Db0FKMlhYZ2dPaFpOM1RPcDdaMDhsSm5ydE1GcXp2WU9HQThDTWR0Z1MzeV9obmdJaThxVi15UFBfMVVReHZxX0lReE1pWmE0aEFVbEMxUFNBeUh1dlN3cmdhTlhXcGkya0gzUHYweE96M1FCWTZoOE91M296R3E?oc=5",
+     "time": "2026-12-24 15:52",
+     "source": "Yahoo股市"
     },
     {
      "title": "《台股盤後》假前量縮上漲768點，三大法人買超246億 - 頭條新聞 - 新聞 - MoneyDJ理財網",
@@ -507,18 +519,6 @@
      "link": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxNdVpiYncyNGhmZkdCUm1xSkI1WTNDMll6Y3lqUzZ0cTVhNjRxd2pJQkhtbC1Yc2p3QWtPZ1hSQ1dQelNnc0lQRjFqQjVOLXZmOVRoUGlGUmpPcF9wRmd1eW5ZbXNUZ2RELUVhci1JZTBJM01ISVE0S3ZwaXpYTFp1WUt1YlYzQ2RJZTBmODhHQXJ6b1pzSVpmSWdHRWZwczh6eGdTWi0yajZnSklTUkdkWno1eDR6eXFzb044NWVFaTRFNlZXMy1KVUtUVmVPUFl5MjU5Y3NxdkRIWDIwUFFGOUx3OG5zUV9uc3I5SnVnLW1MWWMybE93QjdvWnB5TnA3Z2VJV3Y2cTN4SHdwbUFIaE53UGNhckFTWThoSWc5a2ZTWHlLTno4RDZkZ3E1ZHRBLXA5cU1XSC1hNkFLbXpBdi1tTXhlcWt5SFgtY1dpVmZqS19SS0FRZy1YWG5yeVpuMjM0eG5PakhEY0pudFFWV1JleTVsMzVMR2hKb1E4X2FmSzhTTEpTdW1qcFdmSVpsOGY5TmxwX281TlhmM0wtUU1JNS1ZekdQYmgwbUgzNTN0QndaVjhrY0xDemxKYnVCMnc?oc=5",
      "time": "2026-12-24 15:45",
      "source": "Yahoo股市"
-    },
-    {
-     "title": "2026台股你賺到了嗎？網友苦笑：每波行情都買在高點 - 自由財經",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WZUxtdmk3a2trVHg0SmYyb1A2OHZpRDcyV1ZnWnZPaEUyNDZSMGw1bllIa2hkNWhRa2Eza00wRmtFa24yZlRWR1ZoV1hmcGdNODJwRUE5N2c5VzRDbTZ30gFkQVVfeXFMTUMydUN3RFgzOW5aVjUyU1liWXJTbUgxRV90RWRSeVFCSlhPdjNGaUpMZ1RMVnBUY252T1IxZVY2MFJnNE1iVWxtWnFLTEIzS1Z1WDRVVWdSMDdQRVQ3dFZqcFFLRg?oc=5",
-     "time": "2026-12-24 15:44",
-     "source": "自由財經"
-    },
-    {
-     "title": "【即時新聞】輝達題材發威帶動台股強彈768點，川湖列居成交值大且上漲指標股！ - CMoney投資網誌",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbFRBc1owQURocGZhTkNxSHlnYWtmblpRUGUxeUxqcmlBeTQzMWdCNnZnd0xfN2M2SE9LYlpyZkdEOXBDUjFXa2ZNczZNY08xNVRjcngycmQxQUNKYk8tUXMtY3NqeFV3eG82eTJHVUZNWFgxUUFPZjE5aFF6MFMydXNQRzhNX2ZiYkdiV1Z2dWQ?oc=5",
-     "time": "2026-12-24 15:42",
-     "source": "CMoney投資網誌"
     }
    ],
    "國際與總經": [
