@@ -558,6 +558,8 @@ def fetch_score_inputs(tx, intra, weights):
         day = tx.get("day") if "error" not in tx else None
         if day and day["date"] == f'{twii["date"]:%Y/%m/%d}':
             basis = ((day["settle"] or day["close"]) / twii["price"] - 1) * 100
+        elif "error" in tx and "error" not in intra and intra.get("prev"):  # 期交所抓不到時，用奇摩附的日盤結算價
+            basis = (intra["prev"] / twii["price"] - 1) * 100
         after = futures_since_night(twii["date"].date())
         closes = [c for t, c in fill_missing_closes("^TWII", yahoo_chart("^TWII", "3mo", "1d")[1])
                   if t.date() <= twii["date"].date()]
