@@ -49,13 +49,14 @@ def yahoo_diag():
                 out[f"{s}|{rng}|{iv}"] = {"meta": m, "rows": rows[-7:]}
             except Exception as e: out[f"{s}|{rng}|{iv}"] = str(e)
     save("diag", out)
-def taifex():
-    out, d = [], date(2018, 1, 1); bad = 0
-    while d <= date.today():
+def taifex(year):
+    out, d = [], date(year, 1, 1); bad = 0; end = min(date(year, 12, 31), date.today())
+    while d <= end:
         e = min((d.replace(day=28) + timedelta(days=5)).replace(day=1) - timedelta(days=1), date.today())
         for a in range(3):
             try:
-                r = S.post("https://www.taifex.com.tw/cht/3/futDataDown", data={"down_type": "1", "commodity_id": "TX", "commodity_id2": "", "queryStartDate": f"{d:%Y/%m/%d}", "queryEndDate": f"{e:%Y/%m/%d}"}, headers=UA, timeout=60)
+                r = S.post("https://www.taifex.com.tw/cht/3/futDataDown", data={"down_type": "1", "commodity_id": "TX", "commodity_id2": "", "queryStartDate": f"{d:%Y/%m/%d}", "queryEndDate": f"{e:%Y/%m/%d}"}, headers=UA, timeout=45)
+                print(d, len(r.content), round(r.elapsed.total_seconds(), 1), flush=True)
                 rd = csv.reader(io.StringIO(r.content.decode("big5", "replace"))); h = [x.strip() for x in next(rd)]
                 ix = {k: h.index(k) for k in ("交易日期", "到期月份(週別)", "開盤價", "最高價", "最低價", "收盤價", "結算價", "成交量", "交易時段")}
                 n = 0
@@ -68,7 +69,7 @@ def taifex():
                 break
             except Exception as ex: bad += 1; print("taifex", d, type(ex).__name__, str(ex)[:100]); time.sleep(8)
         d = e + timedelta(days=1); time.sleep(2)
-    save("taifex", out)
+    save(f"taifex{year}", out)
 def finmind():
     out = {}
     jobs = [("TaiwanStockPrice", "TAIEX"), ("TaiwanStockTotalInstitutionalInvestors", None), ("TaiwanStockTotalMarginPurchaseShortSale", None), ("TaiwanFuturesInstitutionalInvestors", "TX")]
@@ -97,6 +98,12 @@ def twse_probe():
             else: out[n] = t[:6000]
         except Exception as e: out[n] = "ERR " + str(e)[:200]
     save("probe", out)
+def verify_fix():
+    """用真實資料跑修好的 quote_daily。"""
+    sys.path.insert(0, str(Path(__file__).parent.parent)); import generate as g
+    for s in [x for _, l in g.SECTORS for x, _ in l] + [x for x, _ in g.WEIGHT_STOCKS] + ["TSM", "NVDA", "AAPL", "TWD=X", "JPY=X", "ES=F", "^N225", "^TNX"]:
+        q = g.quote_daily(s, s, "5d"); print(s, q["date"], round(q["price"], 2), round(q["prev"], 2), round(q["pct"], 2), [(f"{t:%m-%d %H}", round(c, 2)) for t, c in q["series"]])
+    print("\n".join(g.log))
 def sec():
     """美股重要公司的財報公布日（8-K 2.02 項）。"""
     out = {}
@@ -111,5 +118,5 @@ def sec():
         time.sleep(0.5)
     save("sec", out)
 for f in sys.argv[1:] or ["yahoo_diag", "yahoo", "finmind", "twse_probe", "sec", "taifex"]:
-    try: globals()[f]()
+    try: taifex(int(f[6:])) if f.startswith("taifex") else globals()[f]()
     except Exception: traceback.print_exc()
