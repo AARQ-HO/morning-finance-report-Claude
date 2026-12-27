@@ -125,7 +125,7 @@ def verify_fix():
     for s in [x for _, l in g.SECTORS for x, _ in l] + [x for x, _ in g.WEIGHT_STOCKS] + ["TSM", "NVDA", "AAPL", "TWD=X", "JPY=X", "ES=F", "^N225", "^TNX"]:
         q = g.quote_daily(s, s, "5d"); print(s, q["date"], round(q["price"], 2), round(q["prev"], 2), round(q["pct"], 2), [(f"{t:%m-%d %H}", round(c, 2)) for t, c in q["series"]])
     print("\n".join(g.log))
-def taifex_probe():
+def probe_taifex():
     for m in ("get", "post"):
         r = getattr(requests, m)("https://www.taifex.com.tw/cht/3/futDataDown", data={"down_type": "1", "commodity_id": "TX", "commodity_id2": "", "queryStartDate": "2026/12/23", "queryEndDate": "2026/12/24"} if m == "post" else None, headers=UA, timeout=30)
         print(m, r.status_code, r.headers.get("server"), len(r.content), r.content[:300].decode("big5", "replace")); time.sleep(3)
