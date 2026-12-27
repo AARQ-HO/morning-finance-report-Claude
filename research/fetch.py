@@ -91,6 +91,19 @@ def fmtx():
             j = [r for r in j if len(str(r["contract_date"])) == 6]; print(y, h, len(j), j[-1:], flush=True)
             rows += [[r["date"], str(r["contract_date"]), r["trading_session"], r["open"], r["max"], r["min"], r["close"], r.get("settlement_price"), r["volume"]] for r in j]
     save("fmtx", rows)
+def hourly():
+    out = {}
+    for s in ["NQ=F", "ES=F", "NVDA", "TSM", "MU", "AMD", "AVGO", "AAPL", "SMH", "^TWII", "NIY=F", "JPY=X"]:
+        try:
+            r = get(f"https://query1.finance.yahoo.com/v8/finance/chart/{quote(s)}", params={"range": "730d", "interval": "1h", "includePrePost": "true"}).json()["chart"]["result"][0]
+            q = r["indicators"]["quote"][0]; out[s] = [[t, o, c] for t, o, c in zip(r["timestamp"], q["open"], q["close"]) if c]
+            print(s, len(out[s]), datetime.fromtimestamp(out[s][0][0], timezone.utc))
+        except Exception as e: print("hourly", s, e)
+        time.sleep(1)
+    save("hourly", out)
+def tsm6k():
+    r = requests.get("https://data.sec.gov/submissions/CIK0001046179.json", headers={"User-Agent": "research-script"}, timeout=40).json()["filings"]["recent"]
+    save("tsm6k", [[a, t, d] for a, t, d, f in zip(r["filingDate"], r["acceptanceDateTime"], r["primaryDocDescription"], r["form"]) if f == "6-K"])
 def twse_probe():
     out = {}
     for n, u in {"rev_openapi": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L", "eps_openapi": "https://openapi.twse.com.tw/v1/opendata/t187ap14_L", "conf_openapi": "https://openapi.twse.com.tw/v1/opendata/t187ap46_L_1",
