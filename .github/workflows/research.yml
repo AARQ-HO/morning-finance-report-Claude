@@ -1,0 +1,21 @@
+name: 研究資料（暫時）
+on:
+  push:
+    branches: [claude/project-thread-r5ac8g]
+    paths: ["research/*.py", "research/run.txt"]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests
+      - run: python -u research/fetch.py $(cat research/run.txt) 2>&1 | tee research/log.txt
+      - run: |
+          git config user.name "morning-report-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research && git commit -m "研究資料" && git pull --rebase && git push
