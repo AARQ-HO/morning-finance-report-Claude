@@ -24,6 +24,7 @@ from urllib.parse import quote
 import requests
 
 import forecast
+import optimism
 
 TPE = timezone(timedelta(hours=8))
 NOW = datetime.now(TPE)
@@ -270,11 +271,57 @@ def fill_missing_closes(symbol, days, intraday=None):
     return [closes[d] for d in sorted(closes)]
 
 
+def repair_daily(symbol, meta, pts):
+    """補上日線最近缺的收盤，避免把兩天的漲跌算成一天。
+
+    Yahoo 日線有時缺最新一天或前一天（12/24 早報的美股個股與 ETF 就缺 12/22）。
+    最新一天用報價本身的最新成交價補；前一個平日缺的話，用報價附的昨收補，
+    昨收看起來是更早以前的價格時，改用那天最後一筆 5 分鐘線（台股不含最後撮合，可能差一點）。
+    日期一律用交易所當地時間，因為美股一個交易日在台北會跨兩天。
+    """
+    local = timezone(timedelta(seconds=meta.get("gmtoffset") or 8 * 3600))
+    days = {t.astimezone(local).date(): (t, c) for t, c in pts}
+    if not days:
+        return pts
+    price, at = meta.get("regularMarketPrice"), meta.get("regularMarketTime")
+    if price and at:
+        t = datetime.fromtimestamp(at, local)
+        if t.date() > max(days) and t.weekday() < 5:
+            log.append(f"[repair_daily] {symbol} 日線缺最新的 {t:%m/%d}，改用最新成交價 {price:,.2f}")
+            days[t.date()] = (t.astimezone(TPE), price)
+    order = sorted(days)
+    if len(order) >= 2:
+        gap = {order[-2] + timedelta(days=i) for i in range(1, (order[-1] - order[-2]).days)}
+        gap = {d for d in gap if d.weekday() < 5}
+        if gap:
+            found, future = {}, symbol.endswith("=F")
+            try:
+                meta5, five = yahoo_chart(symbol, "5d", "5m")
+                for t, c in five:
+                    t = t.astimezone(local)
+                    if t.date() in gap and not (future and t.hour >= 17):  # 期貨 17 點後算隔天
+                        found[t.date()] = (t.astimezone(TPE), c)
+                official, old = meta5.get("previousClose"), days[order[-2]][1]
+                if found and official and not future and abs(official / old - 1) > 0.0002:
+                    d = max(found)
+                    if abs(official / found[d][1] - 1) < 0.03:
+                        found[d] = (found[d][0], official)
+            except Exception as ex:  # noqa: BLE001
+                log.append(f"[repair_daily] {symbol} 5 分鐘線: {ex}")
+            days.update(found)
+            for d in sorted(gap):
+                log.append(f"[repair_daily] {symbol} 日線缺 {d:%m/%d}，" + (
+                    f"用 {found[d][1]:,.2f} 補上" if d in found else "也沒有盤中資料（多半是休市）"))
+    return [days[d] for d in sorted(days)]
+
+
 def quote_daily(symbol: str, name: str, rng: str = "1mo"):
     """日線：最新收盤、漲跌（跟前一個交易日比）、近期走勢。"""
     meta, pts = yahoo_chart(symbol, rng, "1d")
     if symbol == "^TWII":
         pts = fill_missing_closes(symbol, pts)
+    else:
+        pts = repair_daily(symbol, meta, pts)
     if len(pts) < 2:
         raise RuntimeError(f"{symbol} 資料不足")
     last_t, last = pts[-1]
@@ -363,9 +410,8 @@ def _num(s):
         return None
 
 
-@safe("taifex")
-def fetch_taifex():
-    """期交所「期貨每日交易行情」CSV，取台指期(TX)近月的一般與盤後時段。"""
+def taifex_rows():
+    """期交所「期貨每日交易行情」CSV 的台指期各月份、各時段。"""
     start = (NOW - timedelta(days=20)).strftime("%Y/%m/%d")
     end = NOW.strftime("%Y/%m/%d")
     r = requests.post("https://www.taifex.com.tw/cht/3/futDataDown",
@@ -398,6 +444,36 @@ def fetch_taifex():
         })
     if not rows:
         raise RuntimeError("期交所沒有回傳台指期資料（欄位：" + ",".join(header[:8]) + "）")
+    return rows
+
+
+def finmind_rows():
+    """期交所擋下連線時的備援：FinMind 整理的同一份期交所資料。"""
+    j = get("https://api.finmindtrade.com/api/v4/data", params={
+        "dataset": "TaiwanFuturesDaily", "data_id": "TX",
+        "start_date": (NOW - timedelta(days=20)).strftime("%Y-%m-%d")}).json()
+    rows = []
+    for x in j["data"]:
+        if len(str(x["contract_date"])) != 6:  # 跳過價差與週契約
+            continue
+        rows.append({
+            "date": x["date"].replace("-", "/"), "month": str(x["contract_date"]),
+            "session": "盤後" if x["trading_session"] == "after_market" else "一般",
+            "open": x["open"] or None, "high": x["max"] or None, "low": x["min"] or None, "close": x["close"] or None,
+            "chg": x["spread"], "pct": f'{x["spread_per"]}%', "volume": x["volume"], "settle": x["settlement_price"]})
+    if not rows:
+        raise RuntimeError("FinMind 沒有回傳台指期資料")
+    return rows
+
+
+@safe("taifex")
+def fetch_taifex():
+    """台指期(TX)近月的一般與盤後時段。"""
+    try:
+        rows = taifex_rows()
+    except Exception as ex:  # noqa: BLE001
+        log.append(f"[taifex] 期交所抓不到（{type(ex).__name__} {str(ex)[:60]}），改用 FinMind")
+        rows = finmind_rows()
 
     # 每個日期、時段取最近月（月份字串最小者）
     def nearest(rs):
@@ -470,8 +546,62 @@ def label(score):
     return "很悲觀"
 
 
+def night_change(tx, intra):
+    """台指期夜盤收盤對前一個日盤結算價的漲跌 %；抓不到回 None。"""
+    base = tx["day"]["settle"] if "error" not in tx and tx.get("day") else None
+    if "error" not in intra and intra.get("series"):
+        base = base or intra.get("prev")
+        return (intra["series"][-1][1] / base - 1) * 100 if base else None
+    if "error" not in tx and tx.get("night") and base:
+        return (tx["night"]["close"] / base - 1) * 100
+    return None
+
+
+def futures_since_night(last_tw_day):
+    """台指期夜盤收盤（台股最近交易日的隔天 05:00）到現在，美股期貨的漲跌 %。
+
+    夜盤收盤後才出現的消息會反映在這裡：美股盤後財報、週末新聞、台股連假期間的美股漲跌。
+    """
+    cut = datetime(last_tw_day.year, last_tw_day.month, last_tw_day.day, 5, tzinfo=TPE) + timedelta(days=1)
+    out = {}
+    for sym in ("ES=F", "NQ=F"):
+        try:
+            meta, pts = yahoo_chart(sym, "1mo", "15m")
+            before = [c for t, c in pts if t + timedelta(minutes=15) <= cut]
+            now = meta.get("regularMarketPrice") or pts[-1][1]
+            out[sym] = (now / before[-1] - 1) * 100
+        except Exception as ex:  # noqa: BLE001
+            log.append(f"[futures_since_night] {sym}: {type(ex).__name__} {ex}")
+    if len(out) == 2 and abs(out["ES=F"] - out["NQ=F"]) > 2:
+        log.append(f"[futures_since_night] 兩種美股期貨差很多，可能剛好換月：{out}")
+    return sum(out.values()) / len(out) if out else None
+
+
+@safe("score_inputs")
+def fetch_score_inputs(tx, intra, weights):
+    """大盤與類股分數共用的因素。"""
+    twii = None if "error" in weights else weights.get("twii")
+    night = night_change(tx, intra)
+    basis = after = vol = None
+    if twii:
+        day = tx.get("day") if "error" not in tx else None
+        if day and day["date"] == f'{twii["date"]:%Y/%m/%d}':
+            basis = ((day["settle"] or day["close"]) / twii["price"] - 1) * 100
+        elif "error" in tx and "error" not in intra and intra.get("prev"):  # 期交所抓不到時，用奇摩附的日盤結算價
+            basis = (intra["prev"] / twii["price"] - 1) * 100
+        after = futures_since_night(twii["date"].date())
+        closes = [c for t, c in fill_missing_closes("^TWII", yahoo_chart("^TWII", "3mo", "1d")[1])
+                  if t.date() <= twii["date"].date()]
+        vol = optimism.volatility(closes)
+    out = {"night": night, "basis": basis, "after": after, "vol": vol}
+    missing = [k for k, v in out.items() if v is None]
+    if missing:
+        log.append(f"[score_inputs] 缺少 {missing}，分數會比較不準")
+    return out
+
+
 @safe("sectors")
-def fetch_sectors():
+def fetch_sectors(inputs):
     out = []
     for name, syms in SECTORS:
         comps = []
@@ -484,37 +614,31 @@ def fetch_sectors():
         if not comps:
             continue
         avg = sum(c["pct"] for c in comps) / len(comps)
-        score = round(_clip(50 + avg * 8))  # 平均漲跌 1% ≈ 8 分，漲跌約 5% 封頂
-        out.append({"name": name, "score": score, "label": label(score), "avg_pct": avg, "drivers": comps})
+        score, pushes = optimism.score(
+            optimism.SECTORS[name], [inputs.get(k) for k in ("night", "basis", "after")] + [avg], inputs.get("vol"))
+        out.append({"name": name, "score": score, "label": label(score), "avg_pct": avg, "drivers": comps,
+                    "points_from_market": round(sum(pushes[:3]), 1), "points_from_drivers": pushes[3]})
     return {"sectors": out}
 
 
-def compute_market_score(tx, intra, weights, us):
-    """台股大盤樂觀指數（0～100，50＝中性）。
-    依據：台指期夜盤對日盤結算漲跌（權重最大）、費半、那斯達克、台積電 ADR。"""
-    parts = []
-    try:
-        base = tx["day"]["settle"] if "error" not in tx and tx.get("day") else None
-        if "error" not in intra and intra.get("series"):
-            base = base or intra.get("prev")
-            last = intra["series"][-1][1]
-            if base:
-                parts.append(("台指期夜盤", (last / base - 1) * 100, 10))
-        elif "error" not in tx and tx.get("night") and base:
-            parts.append(("台指期夜盤", (tx["night"]["close"] / base - 1) * 100, 10))
-    except Exception as ex:  # noqa: BLE001
-        log.append(f"[score] 夜盤: {ex}")
-    if "error" not in us:
-        for r in us["indices"]:
-            if r["symbol"] in ("^SOX", "^IXIC"):
-                parts.append((r["name"], r["pct"], 4))
-    if "error" not in weights and weights.get("adr"):
-        parts.append(("台積電 ADR", weights["adr"]["tsm"]["pct"], 4))
-    if not parts:
-        return {"error": "沒有足夠資料計算"}
-    score = round(_clip(50 + sum(p * w for _, p, w in parts)))
-    return {"score": score, "label": label(score),
-            "components": [{"name": n, "pct": p, "points": round(p * w, 1)} for n, p, w in parts]}
+def compute_market_score(inputs, weights, us):
+    """台股大盤樂觀指數（0～100，50＝中性），比重見 optimism.py。"""
+    vol = inputs.get("vol")
+    if inputs.get("night") is not None:
+        coef, names = optimism.MARKET, ("台指期夜盤", "期貨與現貨價差", "夜盤收盤後的美股期貨")
+        values = [inputs["night"], inputs["basis"], inputs["after"]]
+    else:  # 夜盤抓不到，改用美股推估
+        idx = {} if "error" in us else {r["symbol"]: r["pct"] for r in us["indices"]}
+        adr = None if "error" in weights else weights.get("adr")
+        coef, names = optimism.MARKET_NO_NIGHT, ("費城半導體", "那斯達克", "台積電 ADR")
+        values = [idx.get("^SOX"), idx.get("^IXIC"), adr["tsm"]["pct"] if adr else None]
+        if all(v is None for v in values):
+            return {"error": "沒有足夠資料計算"}
+        log.append("[score] 沒有夜盤資料，大盤分數改用美股推估，會比較不準")
+    score, pushes = optimism.score(coef, values, vol)
+    return {"score": score, "label": label(score), "volatility": vol,
+            "components": [{"name": n, "pct": v, "points": p}
+                           for n, v, p in zip(names, values, pushes) if v is not None]}
 
 
 # ---------------------------------------------------------------- 台股盤中 / 收盤
@@ -1234,10 +1358,12 @@ def main():
         top_part = forecast.section_previous(*update_forecast_scores(), today)
         html_part = (section_trump(trump) + section_news(news) +
                      section_taifex(tx, intra, weights) + section_us(us))
-        optimism = {"market": compute_market_score(tx, intra, weights, us), "sector_data": fetch_sectors(),
-                    "note": "0～100，50 中性；大盤＝台指期夜盤×10＋費半×4＋那指×4＋台積電ADR×4（各為漲跌%）；"
-                            "類股＝相關美股/商品平均漲跌%×8，上下限 5～95"}
-        data = {"optimism": optimism, "trump": trump, "tw_news": news, "taifex": tx,
+        inputs = fetch_score_inputs(tx, intra, weights)
+        scores = {"market": compute_market_score(inputs, weights, us), "sector_data": fetch_sectors(inputs),
+                  "note": "分數＝歷史上類似的早上，當天收盤上漲的比例×100，50 中性，上下限 5～95。大盤看台指期夜盤、"
+                          "期貨與現貨價差、夜盤收盤後的美股期貨；類股再加上相關美股/商品平均漲跌。"
+                          "漲跌幅都除以近 20 日大盤波動（volatility）。points 是各因素大約推升或拉低幾分"}
+        data = {"optimism": scores, "trump": trump, "tw_news": news, "taifex": tx,
                 "tx_intraday": intra, "tw_weights": weights, "us": us}
         blocks = (trump, news, tx, weights, us)
     else:
