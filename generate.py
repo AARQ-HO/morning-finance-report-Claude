@@ -274,7 +274,8 @@ def repair_daily(symbol, meta, pts):
     """補上日線最近缺的收盤，避免把兩天的漲跌算成一天。
 
     Yahoo 日線有時缺最新一天或前一天（12/24 早報的美股個股與 ETF 就缺 12/22）。
-    最新一天用報價本身的最新成交價補；前一個平日缺的話，用那天最後一筆 5 分鐘線補（可能差一點點）。
+    最新一天用報價本身的最新成交價補；前一個平日缺的話，用報價附的昨收補，
+    昨收看起來是更早以前的價格時，改用那天最後一筆 5 分鐘線（台股不含最後撮合，可能差一點）。
     日期一律用交易所當地時間，因為美股一個交易日在台北會跨兩天。
     """
     local = timezone(timedelta(seconds=meta.get("gmtoffset") or 8 * 3600))
@@ -292,18 +293,24 @@ def repair_daily(symbol, meta, pts):
         gap = {order[-2] + timedelta(days=i) for i in range(1, (order[-1] - order[-2]).days)}
         gap = {d for d in gap if d.weekday() < 5}
         if gap:
-            found = {}
+            found, future = {}, symbol.endswith("=F")
             try:
-                for t, c in yahoo_chart(symbol, "5d", "5m")[1]:
+                meta5, five = yahoo_chart(symbol, "5d", "5m")
+                for t, c in five:
                     t = t.astimezone(local)
-                    if t.date() in gap and not (symbol.endswith("=F") and t.hour >= 17):  # 期貨 17 點後算隔天
+                    if t.date() in gap and not (future and t.hour >= 17):  # 期貨 17 點後算隔天
                         found[t.date()] = (t.astimezone(TPE), c)
+                official, old = meta5.get("previousClose"), days[order[-2]][1]
+                if found and official and not future and abs(official / old - 1) > 0.0002:
+                    d = max(found)
+                    if abs(official / found[d][1] - 1) < 0.03:
+                        found[d] = (found[d][0], official)
             except Exception as ex:  # noqa: BLE001
                 log.append(f"[repair_daily] {symbol} 5 分鐘線: {ex}")
             days.update(found)
             for d in sorted(gap):
                 log.append(f"[repair_daily] {symbol} 日線缺 {d:%m/%d}，" + (
-                    f"用當天最後一筆 5 分鐘線 {found[d][1]:,.2f} 補上" if d in found else "也沒有盤中資料（多半是休市）"))
+                    f"用 {found[d][1]:,.2f} 補上" if d in found else "也沒有盤中資料（多半是休市）"))
     return [days[d] for d in sorted(days)]
 
 

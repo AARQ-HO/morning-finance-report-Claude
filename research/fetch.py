@@ -83,6 +83,14 @@ def finmind():
         except Exception as e: print("finmind", ds, i, str(e)[:200])
         time.sleep(2)
     save("finmind", out)
+def fmtx():
+    rows = []
+    for y in range(2018, 2027):
+        for h in (("01-01", "06-30"), ("07-01", "12-31")):
+            j = get("https://api.finmindtrade.com/api/v4/data", params={"dataset": "TaiwanFuturesDaily", "data_id": "TX", "start_date": f"{y}-{h[0]}", "end_date": f"{y}-{h[1]}"}).json()["data"]
+            j = [r for r in j if len(str(r["contract_date"])) == 6]; print(y, h, len(j), j[-1:], flush=True)
+            rows += [[r["date"], str(r["contract_date"]), r["trading_session"], r["open"], r["max"], r["min"], r["close"], r.get("settlement_price"), r["volume"]] for r in j]
+    save("fmtx", rows)
 def twse_probe():
     out = {}
     for n, u in {"rev_openapi": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L", "eps_openapi": "https://openapi.twse.com.tw/v1/opendata/t187ap14_L", "conf_openapi": "https://openapi.twse.com.tw/v1/opendata/t187ap46_L_1",
