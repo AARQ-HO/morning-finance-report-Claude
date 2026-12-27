@@ -132,7 +132,7 @@ def probe_taifex():
 def live_score():
     sys.path.insert(0, str(Path(__file__).parent.parent)); import generate as g
     tx, intra, w, us = g.fetch_taifex(), g.fetch_tx_intraday(), g.fetch_weights(), g.fetch_us()
-    i = g.fetch_score_inputs(tx, intra, w); print("inputs", i)
+    print(g.section_taifex(tx, intra, w)[:900]); i = g.fetch_score_inputs(tx, intra, w); print("inputs", i)
     print("night row", tx.get("night"), "day row", tx.get("day"), "intra last", intra["series"][-1], "twii", w["twii"]["price"], w["twii"]["date"])
     print(json.dumps(g.compute_market_score(i, w, us), ensure_ascii=False)); print(json.dumps(g.compute_market_score({}, w, us), ensure_ascii=False))
     for x in g.fetch_sectors(i)["sectors"]: print(json.dumps(x, ensure_ascii=False))

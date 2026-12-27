@@ -410,9 +410,8 @@ def _num(s):
         return None
 
 
-@safe("taifex")
-def fetch_taifex():
-    """期交所「期貨每日交易行情」CSV，取台指期(TX)近月的一般與盤後時段。"""
+def taifex_rows():
+    """期交所「期貨每日交易行情」CSV 的台指期各月份、各時段。"""
     start = (NOW - timedelta(days=20)).strftime("%Y/%m/%d")
     end = NOW.strftime("%Y/%m/%d")
     r = requests.post("https://www.taifex.com.tw/cht/3/futDataDown",
@@ -445,6 +444,36 @@ def fetch_taifex():
         })
     if not rows:
         raise RuntimeError("期交所沒有回傳台指期資料（欄位：" + ",".join(header[:8]) + "）")
+    return rows
+
+
+def finmind_rows():
+    """期交所擋下連線時的備援：FinMind 整理的同一份期交所資料。"""
+    j = get("https://api.finmindtrade.com/api/v4/data", params={
+        "dataset": "TaiwanFuturesDaily", "data_id": "TX",
+        "start_date": (NOW - timedelta(days=20)).strftime("%Y-%m-%d")}).json()
+    rows = []
+    for x in j["data"]:
+        if len(str(x["contract_date"])) != 6:  # 跳過價差與週契約
+            continue
+        rows.append({
+            "date": x["date"].replace("-", "/"), "month": str(x["contract_date"]),
+            "session": "盤後" if x["trading_session"] == "after_market" else "一般",
+            "open": x["open"] or None, "high": x["max"] or None, "low": x["min"] or None, "close": x["close"] or None,
+            "chg": x["spread"], "pct": f'{x["spread_per"]}%', "volume": x["volume"], "settle": x["settlement_price"]})
+    if not rows:
+        raise RuntimeError("FinMind 沒有回傳台指期資料")
+    return rows
+
+
+@safe("taifex")
+def fetch_taifex():
+    """台指期(TX)近月的一般與盤後時段。"""
+    try:
+        rows = taifex_rows()
+    except Exception as ex:  # noqa: BLE001
+        log.append(f"[taifex] 期交所抓不到（{type(ex).__name__} {str(ex)[:60]}），改用 FinMind")
+        rows = finmind_rows()
 
     # 每個日期、時段取最近月（月份字串最小者）
     def nearest(rs):
