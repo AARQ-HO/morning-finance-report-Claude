@@ -1,0 +1,36 @@
+2024-01-01 5493 0.1
+taifex 2024-01-01 ValueError '交易日期' is not in list
+2024-01-01 5493 0.0
+taifex 2024-01-01 ValueError '交易日期' is not in list
+2024-01-01 5496 0.2
+taifex 2024-01-01 ValueError '交易日期' is not in list
+2024-02-01 5488 0.1
+taifex 2024-02-01 ValueError '交易日期' is not in list
+2024-02-01 5493 0.0
+taifex 2024-02-01 ValueError '交易日期' is not in list
+2024-02-01 5496 0.0
+taifex 2024-02-01 ValueError '交易日期' is not in list
+2024-03-01 5493 0.0
+taifex 2024-03-01 ValueError '交易日期' is not in list
+2024-03-01 5495 0.1
+taifex 2024-03-01 ValueError '交易日期' is not in list
+2024-03-01 5497 0.1
+taifex 2024-03-01 ValueError '交易日期' is not in list
+2024-04-01 5497 0.0
+taifex 2024-04-01 ValueError '交易日期' is not in list
+2024-04-01 5494 0.1
+taifex 2024-04-01 ValueError '交易日期' is not in list
+2024-04-01 5493 0.0
+taifex 2024-04-01 ValueError '交易日期' is not in list
+2024-05-01 5490 0.0
+taifex 2024-05-01 ValueError '交易日期' is not in list
+2024-05-01 5498 0.0
+taifex 2024-05-01 ValueError '交易日期' is not in list
+2024-05-01 5493 0.0
+taifex 2024-05-01 ValueError '交易日期' is not in list
+2024-06-01 5493 0.1
+taifex 2024-06-01 ValueError '交易日期' is not in list
+2024-06-01 5487 0.1
+taifex 2024-06-01 ValueError '交易日期' is not in list
+2024-06-01 5494 0.2
+taifex 2024-06-01 ValueError '交易日期' is not in list
