@@ -125,6 +125,14 @@ def verify_fix():
     for s in [x for _, l in g.SECTORS for x, _ in l] + [x for x, _ in g.WEIGHT_STOCKS] + ["TSM", "NVDA", "AAPL", "TWD=X", "JPY=X", "ES=F", "^N225", "^TNX"]:
         q = g.quote_daily(s, s, "5d"); print(s, q["date"], round(q["price"], 2), round(q["prev"], 2), round(q["pct"], 2), [(f"{t:%m-%d %H}", round(c, 2)) for t, c in q["series"]])
     print("\n".join(g.log))
+def live_score():
+    sys.path.insert(0, str(Path(__file__).parent.parent)); import generate as g
+    tx, intra, w, us = g.fetch_taifex(), g.fetch_tx_intraday(), g.fetch_weights(), g.fetch_us()
+    i = g.fetch_score_inputs(tx, intra, w); print("inputs", i)
+    print("night row", tx["night"], "day row", tx["day"], "intra last", intra["series"][-1], "twii", w["twii"]["price"], w["twii"]["date"])
+    print(json.dumps(g.compute_market_score(i, w, us), ensure_ascii=False)); print(json.dumps(g.compute_market_score({}, w, us), ensure_ascii=False))
+    for x in g.fetch_sectors(i)["sectors"]: print(json.dumps(x, ensure_ascii=False))
+    print("\n".join(g.log))
 def sec():
     """美股重要公司的財報公布日（8-K 2.02 項）。"""
     out = {}
