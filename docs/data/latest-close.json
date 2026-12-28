@@ -1,7 +1,7 @@
 {
  "date": "2026-12-28",
  "mode": "close",
- "generated_at": "2026-12-28 17:40",
+ "generated_at": "2026-12-28 17:52",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
@@ -400,12 +400,12 @@
     37983
    ],
    "last": [
-    "2026-12-28 17:41:00+08:00",
-    37771
+    "2026-12-28 17:52:00+08:00",
+    37802
    ],
    "high": 38036,
    "low": 37506,
-   "points": 161
+   "points": 172
   },
   "prev": 37983
  },
@@ -413,16 +413,28 @@
   "groups": {
    "台股": [
     {
+     "title": "低軌衛星傳輸概念股廌家科技暫訂以每股135元上櫃掛牌",
+     "link": "https://news.cnyes.com/news/id/6706679",
+     "time": "2026-12-28 17:43",
+     "source": "鉅亨網・台股"
+    },
+    {
+     "title": "【即時新聞】和大受惠機器人題材攻上漲停！台股震盪下殺逾800點逆勢突圍 - CMoney投資網誌",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSXFneTRUNjhlT1d0WDhiazNSbU8tSDE3T0Fwem5ncmlWcmZwdXA1TjRfYlRaS2thOUFhWEw5TjV4ejFYek9mcV9KVG9PWFNCMnlYTXFQTS1GcDliNjN2ZEZ3dlA1Vmd0X0dDeDVadjJmNDBMMm9XczFQZmRnOGJlcTFBdFhHQUI0aEJlVVpDQ08?oc=5",
+     "time": "2026-12-28 17:42",
+     "source": "CMoney投資網誌"
+    },
+    {
      "title": "饗賓公開申購凍結市場資金137億元 中籤率不到2% 1/5上市",
      "link": "https://news.cnyes.com/news/id/6706664",
      "time": "2026-12-28 17:31",
      "source": "鉅亨網・台股"
     },
     {
-     "title": "台股回檔秉持股神精神25檔ETF受益人創高| 金融 - 非凡新聞台",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZZWRjNlZlV0JOc1hOSkF4LVM2NTUxdVF6YjAxa2JqWUZYek5HejR6bzc2YTVHdE4xTWgzUGtvLVQtZjNzN1FCNjFraXdHcnBseVdtR2ZNZHlDMGhC?oc=5",
-     "time": "2026-12-28 17:30",
-     "source": "非凡新聞台"
+     "title": "AI需求創高難掩估值與資金壓力 台股2027年進入獲利驗證與價值投資新階段 | 行家心法 | 理財 - 經濟日報",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyV2hHNWlndWlTOXRUSGZocmdWZHhpY3RDeVJtTkpDYXNXVUU1bGppaTRNR1hrUlVWYkswRTFqVVFITEp2QjVJVE9xUFI5QkVXMFlna0tLMFFkVjNB?oc=5",
+     "time": "2026-12-28 17:26",
+     "source": "經濟日報"
     },
     {
      "title": "「要嘛畢業，要嘛套牢」成交量急凍！台股V轉收黑丟3萬8｜Yahoo財經掃描 - Yahoo股市",
@@ -489,18 +501,6 @@
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBURmNYWXpPOXM2WXZIV0hLN3hVWVFYNjZnbWdyeW1kWGs3b3FRVEw5WjFFMjYzVVlral9pUUlnWkE0NzdLczFSQ0xvTkVnZXlf0gFWQVVfeXFMTl9yYkNUdVBIcF8wdUlGc0RXV3VEcGs2aHVwOEVOS2U3NDRwWXViMTA3VTdUUHp2Q3hnNDlHWXc2c3h6eUJaT3NGcHRIcjlSR1UwXzF1aHc?oc=5",
      "time": "2026-12-28 17:01",
      "source": "聯合新聞網"
-    },
-    {
-     "title": "【台股盤後】羅昇強攻漲停，加權震盪跌169點-CMoney研究員發文 - CMoney投資網誌",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSUNxaTlxWDFsR1JmVDhRSUF3SS1USHFRQm84YThPUHM3cHc5alB2Tkg5U0gxZGRIWUhPdmFSYmlZLVRpZ3hfN2lHM2Q0ODFzSHM1dUc1R3N6SnRwMmVFRnpaYXZpZGZ4NWgxSFdvMTlqN2Y5OXBGOXV3TnV3NjdqUEI2RUVFdnUwRGc?oc=5",
-     "time": "2026-12-28 17:00",
-     "source": "CMoney投資網誌"
-    },
-    {
-     "title": "惠特攻CPO設備已打入逾10家客戶 明年營收拚倍增",
-     "link": "https://news.cnyes.com/news/id/6706639",
-     "time": "2026-12-28 16:55",
-     "source": "鉅亨網・台股"
     }
    ],
    "國際與總經": [
@@ -544,7 +544,7 @@
      "title": "Megaspeed遭新加坡起訴！涉處理犯罪所得、曾進口至少46億美元輝達硬體",
      "link": "https://news.cnyes.com/news/id/6706371",
      "time": "2026-12-28 15:00",
-     "source": "鉅亨網・頭條"
+     "source": "鉅亨網・國際股"
     },
     {
      "title": "歐元恐創2015年來最差年度表現　日圓徘徊干預警戒區",
@@ -579,7 +579,19 @@
    ],
    "其他財經": [
     {
-     "title": "國發基金撒260億撬動千億！生醫百億方案2027年Q1起跑 運動基金隨後",
+     "title": "豐興廢鋼、鋼筋、型鋼平盤 - 經濟日報",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa2pFbE1KWnJTcGJNTHlPNWdOcW9uTVJ0V2hTeGN0Tk5MZDBwZEd6TGJBalBmdWRZMjNjTU5VcW4xOFZFMTE2NXI5TUhqbVVhaUdKUjJfUVQzRmFXQVg5d3F1ZFNlWUZoUEFGMzZzR0tjSWhSMDRHM0gwOTRRMXlrMm41QzEtRHZkcHBsRXYwdETSAV9BVV95cUxONlUwVXRxR182QXJESGNfc3hLdXpsUk5UYXB3dkVKN2F1alZtM1RTLTBPQ1Q5WVBELWYxVHZYYXUzRFpPeXRVc01yNkxOeHFXa2gxSC1tTkpNZWRvUVQ1VQ?oc=5",
+     "time": "2026-12-28 17:48",
+     "source": "經濟日報"
+    },
+    {
+     "title": "跨年封關倒數計時、資安漲多整理、網通及機器人接棒大漲",
+     "link": "https://news.cnyes.com/news/id/6706681",
+     "time": "2026-12-28 17:45",
+     "source": "鉅亨網・台股"
+    },
+    {
+     "title": "國發基金撒260億撬動千億！生醫百億明年Q1收件 運動基金接力",
      "link": "https://news.cnyes.com/news/id/6706665",
      "time": "2026-12-28 17:35",
      "source": "鉅亨網・台股"
@@ -613,18 +625,6 @@
      "link": "https://news.cnyes.com/news/id/6706640",
      "time": "2026-12-28 17:01",
      "source": "鉅亨網・台股"
-    },
-    {
-     "title": "福衛八號第2顆衛星FS-8B起運赴美　拚明年2月升空",
-     "link": "https://www.cna.com.tw/news/afe/202612280190.aspx",
-     "time": "2026-12-28 16:59",
-     "source": "中央社・財經"
-    },
-    {
-     "title": "黃仁勳稱輝達將進軍AI模型領域！不只賣晶片、更要成為頂尖AI模型公司",
-     "link": "https://news.cnyes.com/news/id/6706050",
-     "time": "2026-12-28 16:40",
-     "source": "鉅亨網・頭條"
     }
    ]
   },
