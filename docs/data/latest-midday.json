@@ -1,38 +1,20 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-28",
  "mode": "midday",
- "generated_at": "2026-12-24 11:39",
+ "generated_at": "2026-12-28 10:32",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
-   "score": 78,
-   "label": "偏樂觀",
-   "reason": "台指期夜盤漲 2.14%，費半漲 1.74%、那斯達克漲 1.16%。程式算出 74 分，但台積電 ADR 誤用兩天前的價格比較（顯示跌 2.29%），改和前一天收盤 347.09 美元比，其實漲約 0.8%，重算是 86 分。AI 晶片禁令還沒定論，台股又剛連跌兩天、明天起連假，所以下調 8 分到 78 分。"
+   "score": 38,
+   "label": "偏悲觀",
+   "reason": "台指期夜盤跌 0.78%，是拉低分數的主因（約 -14.5 分）；夜盤收盤後美股期貨又跌 0.46%（約 -4.3 分），期貨比現貨高 0.65% 只幫忙加約 2.3 分。川普今早說會讓晶片管制法生效，但美股期貨在消息後已有交易，算是反映過了，所以沒有另外調整分數。"
   },
   "sectors": [
    {
-    "name": "AI 伺服器",
-    "score": 85,
-    "label": "很樂觀",
-    "reason": "和前一天收盤比，美超微漲約 5.5%、輝達漲約 4.4%、戴爾漲約 3.5%。程式原本顯示 62 分，是因為比到兩天前的價格，這裡已重算。"
-   },
-   {
-    "name": "鋼鐵・原物料",
-    "score": 64,
-    "label": "偏樂觀",
-    "reason": "銅期貨漲 2.13%，美國鋼鐵 ETF 漲約 1.5%（和前一天收盤比，已重算，原本 65 分）。"
-   },
-   {
     "name": "半導體",
-    "score": 63,
-    "label": "偏樂觀",
-    "reason": "費半漲 1.74%、超微漲約 2.5%、台積電 ADR 漲約 0.8%。程式原本顯示 27 分，是把前一天的大跌也算進來，這裡已重算。晶片禁令未定，波動可能還是很大。"
-   },
-   {
-    "name": "塑化・油價",
-    "score": 36,
+    "score": 38,
     "label": "偏悲觀",
-    "reason": "西德州原油跌 3.71%，吐回前一天的漲幅；美國能源股 ETF 只漲約 0.2%（已重算，原本 42 分）。不過油價下跌也會降低塑化廠的原料成本，不一定每家都受害。"
+    "reason": "主要是被大盤氣氛拖累（約 -11.3 分），相關美股只占約 -1.4 分：費半跌 0.88%、超微跌 1.34%、台積電 ADR 跌 0.5%。晶片管制法直接關係到這個類股，開盤後的波動可能比較大。"
    }
   ]
  },
@@ -40,147 +22,147 @@
   "twii": {
    "symbol": "^TWII",
    "name": "加權指數",
-   "price": 38058.94,
-   "prev": 37271.13,
-   "chg": 787.81,
-   "pct": 2.11,
-   "date": "2026-12-24 11:19",
+   "price": 37819.43,
+   "prev": 38040.02,
+   "chg": -220.59,
+   "pct": -0.58,
+   "date": "2026-12-28 10:12",
    "trend": {
     "first": [
-     "2026-12-24 09:00:00+08:00",
-     37874.51171875
+     "2026-12-28 09:00:00+08:00",
+     38220.83984375
     ],
     "last": [
-     "2026-12-24 11:19:20+08:00",
-     38058.94140625
+     "2026-12-28 10:12:20+08:00",
+     37819.4296875
     ],
-    "high": 38121.3515625,
-    "low": 37597.83984375,
-    "points": 29
+    "high": 38220.83984375,
+    "low": 37295.53125,
+    "points": 16
    },
-   "high": 38121.35,
-   "low": 37597.84
+   "high": 38220.84,
+   "low": 37295.53
   },
   "rows": [
    {
     "symbol": "2330.TW",
     "name": "台積電",
-    "price": 2130.0,
-    "prev": 2065.0,
-    "chg": 65.0,
-    "pct": 3.15,
-    "date": "2026-12-24 11:19",
+    "price": 2110.0,
+    "prev": 2120.0,
+    "chg": -10.0,
+    "pct": -0.47,
+    "date": "2026-12-28 10:12",
     "trend": {
      "first": [
-      "2026-12-24 09:00:00+08:00",
-      2105.0
+      "2026-12-28 09:00:00+08:00",
+      2120.0
      ],
      "last": [
-      "2026-12-24 11:19:17+08:00",
-      2130.0
+      "2026-12-28 10:12:22+08:00",
+      2110.0
      ],
-     "high": 2135.0,
-     "low": 2100.0,
-     "points": 29
+     "high": 2120.0,
+     "low": 2090.0,
+     "points": 16
     },
-    "high": 2135.0,
-    "low": 2100.0
+    "high": 2120.0,
+    "low": 2090.0
    },
    {
     "symbol": "2317.TW",
     "name": "鴻海",
-    "price": 224.5,
-    "prev": 219.5,
-    "chg": 5.0,
-    "pct": 2.28,
-    "date": "2026-12-24 11:19",
+    "price": 224.0,
+    "prev": 225.0,
+    "chg": -1.0,
+    "pct": -0.44,
+    "date": "2026-12-28 10:12",
     "trend": {
      "first": [
-      "2026-12-24 09:00:00+08:00",
-      220.5
-     ],
-     "last": [
-      "2026-12-24 11:19:24+08:00",
+      "2026-12-28 09:00:00+08:00",
       224.5
      ],
-     "high": 225.0,
-     "low": 219.0,
-     "points": 29
+     "last": [
+      "2026-12-28 10:12:04+08:00",
+      224.0
+     ],
+     "high": 224.5,
+     "low": 221.5,
+     "points": 16
     },
-    "high": 225.0,
-    "low": 219.0
+    "high": 224.5,
+    "low": 221.5
    },
    {
     "symbol": "2454.TW",
     "name": "聯發科",
-    "price": 3540.0,
-    "prev": 3510.0,
-    "chg": 30.0,
-    "pct": 0.85,
-    "date": "2026-12-24 11:19",
+    "price": 3505.0,
+    "prev": 3515.0,
+    "chg": -10.0,
+    "pct": -0.28,
+    "date": "2026-12-28 10:11",
     "trend": {
      "first": [
-      "2026-12-24 09:00:00+08:00",
-      3610.0
+      "2026-12-28 09:00:00+08:00",
+      3590.0
      ],
      "last": [
-      "2026-12-24 11:19:21+08:00",
-      3540.0
+      "2026-12-28 10:11:30+08:00",
+      3505.0
      ],
-     "high": 3635.0,
-     "low": 3540.0,
-     "points": 29
+     "high": 3590.0,
+     "low": 3415.0,
+     "points": 16
     },
-    "high": 3635.0,
-    "low": 3540.0
+    "high": 3590.0,
+    "low": 3415.0
    },
    {
     "symbol": "2308.TW",
     "name": "台達電",
-    "price": 1050.0,
-    "prev": 990.0,
-    "chg": 60.0,
-    "pct": 6.06,
-    "date": "2026-12-24 11:19",
+    "price": 1045.0,
+    "prev": 1035.0,
+    "chg": 10.0,
+    "pct": 0.97,
+    "date": "2026-12-28 10:12",
     "trend": {
      "first": [
-      "2026-12-24 09:00:00+08:00",
-      1015.0
+      "2026-12-28 09:00:00+08:00",
+      1055.0
      ],
      "last": [
-      "2026-12-24 11:19:25+08:00",
-      1050.0
+      "2026-12-28 10:12:11+08:00",
+      1045.0
      ],
-     "high": 1060.0,
-     "low": 1005.0,
-     "points": 29
+     "high": 1055.0,
+     "low": 1010.0,
+     "points": 16
     },
-    "high": 1060.0,
-    "low": 1005.0
+    "high": 1055.0,
+    "low": 1010.0
    },
    {
     "symbol": "2382.TW",
     "name": "廣達",
-    "price": 293.0,
-    "prev": 289.5,
-    "chg": 3.5,
-    "pct": 1.21,
-    "date": "2026-12-24 11:19",
+    "price": 287.0,
+    "prev": 296.0,
+    "chg": -9.0,
+    "pct": -3.04,
+    "date": "2026-12-28 10:12",
     "trend": {
      "first": [
-      "2026-12-24 09:00:00+08:00",
-      291.5
-     ],
-     "last": [
-      "2026-12-24 11:19:25+08:00",
+      "2026-12-28 09:00:00+08:00",
       293.0
      ],
-     "high": 293.5,
-     "low": 291.0,
-     "points": 29
+     "last": [
+      "2026-12-28 10:12:05+08:00",
+      287.0
+     ],
+     "high": 293.0,
+     "low": 285.0,
+     "points": 16
     },
-    "high": 293.5,
-    "low": 291.0
+    "high": 293.0,
+    "low": 285.0
    }
   ],
   "errors": []
@@ -189,127 +171,49 @@
   "sectors": [
    {
     "name": "電動車",
-    "avg_pct": 5.6,
+    "avg_pct": 3.66,
     "members": [
      {
       "symbol": "2201.TW",
       "name": "裕隆",
-      "price": 24.0,
-      "pct": 0.84
+      "price": 23.75,
+      "pct": -0.42
      },
      {
       "symbol": "1536.TW",
       "name": "和大",
-      "price": 42.15,
-      "pct": 9.91
+      "price": 46.35,
+      "pct": 9.96
      },
      {
       "symbol": "2308.TW",
       "name": "台達電",
       "price": 1050.0,
-      "pct": 6.06
-     }
-    ]
-   },
-   {
-    "name": "AI 伺服器",
-    "avg_pct": 3.21,
-    "members": [
-     {
-      "symbol": "2382.TW",
-      "name": "廣達",
-      "price": 293.0,
-      "pct": 1.21
-     },
-     {
-      "symbol": "3231.TW",
-      "name": "緯創",
-      "price": 147.5,
-      "pct": 2.79
-     },
-     {
-      "symbol": "6669.TW",
-      "name": "緯穎",
-      "price": 1660.0,
-      "pct": 7.44
-     },
-     {
-      "symbol": "2356.TW",
-      "name": "英業達",
-      "price": 40.35,
-      "pct": 1.38
-     }
-    ]
-   },
-   {
-    "name": "半導體",
-    "avg_pct": 2.21,
-    "members": [
-     {
-      "symbol": "2330.TW",
-      "name": "台積電",
-      "price": 2130.0,
-      "pct": 3.15
-     },
-     {
-      "symbol": "2303.TW",
-      "name": "聯電",
-      "price": 82.4,
-      "pct": 0.37
-     },
-     {
-      "symbol": "3711.TW",
-      "name": "日月光",
-      "price": 512.0,
-      "pct": 3.12
+      "pct": 1.45
      }
     ]
    },
    {
     "name": "蘋果供應鏈",
-    "avg_pct": 1.33,
+    "avg_pct": 1.98,
     "members": [
      {
       "symbol": "2317.TW",
       "name": "鴻海",
-      "price": 224.5,
-      "pct": 2.28
+      "price": 224.0,
+      "pct": -0.44
      },
      {
       "symbol": "4938.TW",
       "name": "和碩",
-      "price": 84.2,
-      "pct": 1.32
+      "price": 87.2,
+      "pct": 4.06
      },
      {
       "symbol": "3008.TW",
       "name": "大立光",
-      "price": 3860.0,
-      "pct": 0.39
-     }
-    ]
-   },
-   {
-    "name": "金融",
-    "avg_pct": 0.86,
-    "members": [
-     {
-      "symbol": "2881.TW",
-      "name": "富邦金",
-      "price": 124.5,
-      "pct": -0.8
-     },
-     {
-      "symbol": "2882.TW",
-      "name": "國泰金",
-      "price": 95.5,
-      "pct": 1.38
-     },
-     {
-      "symbol": "2891.TW",
-      "name": "中信金",
-      "price": 56.3,
-      "pct": 1.99
+      "price": 3960.0,
+      "pct": 2.33
      }
     ]
    },
@@ -321,91 +225,169 @@
       "symbol": "2603.TW",
       "name": "長榮",
       "price": 257.5,
-      "pct": 0.39
+      "pct": 0.59
      },
      {
       "symbol": "2609.TW",
       "name": "陽明",
-      "price": 60.7,
-      "pct": 0.83
+      "price": 60.5,
+      "pct": 0.17
      },
      {
       "symbol": "2615.TW",
       "name": "萬海",
-      "price": 103.0,
-      "pct": 0.49
+      "price": 104.0,
+      "pct": 0.97
      }
     ]
    },
    {
     "name": "鋼鐵・原物料",
-    "avg_pct": 0.26,
+    "avg_pct": -0.68,
     "members": [
      {
       "symbol": "2002.TW",
       "name": "中鋼",
-      "price": 17.35,
-      "pct": -0.0
+      "price": 17.3,
+      "pct": -0.29
      },
      {
       "symbol": "2027.TW",
       "name": "大成鋼",
-      "price": 47.1,
-      "pct": 0.43
+      "price": 46.75,
+      "pct": -0.21
      },
      {
       "symbol": "1605.TW",
       "name": "華新",
-      "price": 28.9,
-      "pct": 0.35
+      "price": 28.55,
+      "pct": -1.55
      }
     ]
    },
    {
     "name": "塑化・油價",
-    "avg_pct": 0.12,
+    "avg_pct": -1.06,
     "members": [
      {
       "symbol": "1301.TW",
       "name": "台塑",
       "price": 58.6,
-      "pct": 0.69
+      "pct": -0.68
      },
      {
       "symbol": "1303.TW",
       "name": "南亞",
-      "price": 178.0,
-      "pct": -3.0
+      "price": 182.5,
+      "pct": -0.54
      },
      {
       "symbol": "6505.TW",
       "name": "台塑化",
-      "price": 77.0,
-      "pct": 2.67
+      "price": 75.1,
+      "pct": -1.96
+     }
+    ]
+   },
+   {
+    "name": "半導體",
+    "avg_pct": -1.24,
+    "members": [
+     {
+      "symbol": "2330.TW",
+      "name": "台積電",
+      "price": 2110.0,
+      "pct": -0.47
+     },
+     {
+      "symbol": "2303.TW",
+      "name": "聯電",
+      "price": 81.0,
+      "pct": -1.58
+     },
+     {
+      "symbol": "3711.TW",
+      "name": "日月光",
+      "price": 499.5,
+      "pct": -1.67
      }
     ]
    },
    {
     "name": "記憶體",
-    "avg_pct": -1.24,
+    "avg_pct": -1.3,
     "members": [
      {
       "symbol": "2408.TW",
       "name": "南亞科",
-      "price": 271.0,
-      "pct": -1.99
+      "price": 268.0,
+      "pct": -0.74
      },
      {
       "symbol": "2344.TW",
       "name": "華邦電",
-      "price": 99.1,
-      "pct": -0.9
+      "price": 97.3,
+      "pct": -0.82
      },
      {
       "symbol": "2337.TW",
       "name": "旺宏",
-      "price": 59.0,
-      "pct": -0.84
+      "price": 58.0,
+      "pct": -2.36
+     }
+    ]
+   },
+   {
+    "name": "金融",
+    "avg_pct": -1.86,
+    "members": [
+     {
+      "symbol": "2881.TW",
+      "name": "富邦金",
+      "price": 121.5,
+      "pct": -2.41
+     },
+     {
+      "symbol": "2882.TW",
+      "name": "國泰金",
+      "price": 94.0,
+      "pct": -1.57
+     },
+     {
+      "symbol": "2891.TW",
+      "name": "中信金",
+      "price": 55.5,
+      "pct": -1.6
+     }
+    ]
+   },
+   {
+    "name": "AI 伺服器",
+    "avg_pct": -1.9,
+    "members": [
+     {
+      "symbol": "2382.TW",
+      "name": "廣達",
+      "price": 287.0,
+      "pct": -3.04
+     },
+     {
+      "symbol": "3231.TW",
+      "name": "緯創",
+      "price": 145.0,
+      "pct": -1.36
+     },
+     {
+      "symbol": "6669.TW",
+      "name": "緯穎",
+      "price": 1590.0,
+      "pct": -5.07
+     },
+     {
+      "symbol": "2356.TW",
+      "name": "英業達",
+      "price": 40.75,
+      "pct": 1.88
      }
     ]
    }
@@ -414,235 +396,217 @@
  "tx_intraday": {
   "trend": {
    "first": [
-    "2026-12-23 15:01:00+08:00",
-    37425
+    "2026-12-27 15:01:00+08:00",
+    38232
    ],
    "last": [
-    "2026-12-24 11:40:00+08:00",
-    38216
+    "2026-12-28 10:33:00+08:00",
+    38100
    ],
-   "high": 38470,
-   "low": 37357,
-   "points": 1009
+   "high": 38745,
+   "low": 37331,
+   "points": 923
   },
-  "prev": 37364
+  "prev": 38287
  },
  "tw_news": {
   "groups": {
    "台股": [
     {
-     "title": "台股平安夜攻勢飆800點奪38K！「瑤池金母」漲破3.7%噴11萬 00406A重返6元炸近40萬張 - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNcHdYeUhwR3ZmcU42OEltVUQtTmVVU245RllxZXJrUTJVdXR0ZUc3UVBTQXFGUGRtRlB4d3N5WEhCZHk4LVpCU21hX0ZsaWxsaVNPSVpKZnVSUTNZUXI5QlBHMGlQMXNsT05jcmR1OG90MTRBQXB3SXZVUGFMYTM2NWppejlBNU9BQWZOdFVWeUlWcjQtRUpVX2NEYVpZNUFwcFBBSWFRb0h2MjVKcV9BNzF6djVtZlZYUFJrcFplMTlIZ1dmczJKRUhrcVd2MmJVYV9COURhd01xckJWdXAwenNUVFdoM21HcHB3Wnp2WHFSbThHWS1QQUFQSGFlTGJZZEN5NnJEUVlqYmpWbmFFUnBMc3c3ejEtT1c5ckxEOEdESDJ5dlNZNzhRcGxKRUJwWnhfT0VHUG1zRUJ1WkVUQk5rakZFZw?oc=5",
-     "time": "2026-12-24 11:33",
-     "source": "Yahoo股市"
-    },
-    {
-     "title": "台股8萬點不是夢？杜金龍解析「破底翻」行情 明年第一季先看5萬5 - FTNN 新聞網",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Va3FjRlZGdHZtVXo1WFljNW1DZzFTNUtRREE3ekZSU0xlTTdLNVFONGg2UzFpMjhUWkRxWm8xdm9YOWtCOWUyRUtFMA?oc=5",
-     "time": "2026-12-24 11:32",
-     "source": "FTNN 新聞網"
-    },
-    {
-     "title": "台股大崩逆砸3600萬進場！他退休9年「資產猛滾10倍」操作曝 - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPS2k2SmlVU2ZaSENLdndIZ3E3cjk5dXNvSHBFODRHRlYtWWZsanIyd0pFbTQ0ZDN3TndNQUtxSVVaTEp5R3k0WGtjeTNyUlBfak54TV80RWRweW5Udm1obnRyQlFoYVZKZy15RTlIWTE2Z0xpT3RFUXJHM3ZJVVpPa0JtZ1lqaXEtSlNUNGROQWd2aXdTd0dtdl9qSWRSOU1HS3FnNVFpT3R0LS1DUHpSU3k4Z3kwbEswVVlULWRLMEM2S0xMWTM3OFhFV2tSdzNmdmwwQS1Rd2dkQzNOYUhibWlzNllWemVfUkZaM1ZkVnVLbkx2SThQQzRlZTFaYkZwT25ENzlwcHhGQ1YzeS1sOWNQLU1VTkNUcU41d2toU196RE9GQ3ZWWDdRRElIdUViQWw0QUw5bE5xQWpXcFlURzFQMm5iQ0VoYWsxV3ctWXFaWmFKQndSUUh5dUpuSXFoUzN2bg?oc=5",
-     "time": "2026-12-24 11:28",
-     "source": "Yahoo股市"
-    },
-    {
-     "title": "台股聖誕紅！盤中大漲近千點重返38K 年底作帳行情蓄勢待發- 證券 - 工商時報",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KUXlLQU0xc25BVE9qWThWNGx0R0FySFNyOE9GNXI1b0gzWlFFLXNKdnNsX2tHU3g4d25kWDMzeEIzSU9FS1ZIaHZ4QklnMloyYVRHM1dZUmpWQ1NTMzlN?oc=5",
-     "time": "2026-12-24 11:28",
-     "source": "工商時報"
-    },
-    {
-     "title": "台股明年上看5.5萬點！杜金龍卻準備出場 曝「這3檔」才是留股名單 - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQdDJ2a0M2MlBXRlFwUXlCT0xIZXRET0FFeU1VNGhWWE44MmRTV1FNTEFzemxOUEg2UHBLWkp2VGpMSk94Ym44TlZpeno0WUtycFZ6X0REVFJZdFJWbm40d3VyLU83bG1jUFkzSGk4WTNvekFCeDhlUGNQbDE5bEowSzdiRjlsZXNhbTM1ZFNvWFo5MW9VUVR1c3FyUXZYcU9zeFh3dHpvVE5TdU10ZkMtZTJtT2ZTeXZBOHR5NEhlRjR2WVEtR3kzbkhRam5XaVlpeTVRd0x0akpqYjdaUXRyTjFzNHlmMFBaZEFyVUxoNmxVWUNpRGV3Q3lVNjFHWFZoYWk2UmFhT1pYR25iSzQwejVGVjdJSjFDQTZSWEdOQ0ctbU15NVlGejVkMDJlVFd1ZnROa055TWVpbG11T3ozbENNNDBlN1BN?oc=5",
-     "time": "2026-12-24 11:23",
-     "source": "Yahoo股市"
-    },
-    {
-     "title": "耶誕行情來了？台股重返3萬8、上漲逾800點 台積電直攻2,140元 - Yahoo新聞",
-     "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQLURoTFQtRHJEZGxCM2tZckItR1pXdFI2b29PaXhKbUlSUV9kWnByR3hrTXJQaXNza01KcnNSbmxYOURFYWh2VlFNeDd2T0NFeGJqMDBXekFtZVBsaW81OXZJd2hHY0NRRHRTQ0VEZXo0Si1jcUZDZW02dnVGSGRZV3pDMVNSU2M2UWlDbFFublp4UXVDeUN1c0FVM29sX1hrMFRtTUhsMEs3VGFXTktUdE9Hems3aV9ySVpHUFZzLURaMzJOM2hTVUpmbU8zWFlJbDAwT2pGa3lxZ2RGbmlSU3hKaGw1Qm4zd1h1ek53dUU4eWhwaWl4VjhLR1lBNW9FT19wZ3pnOWRoMjZwejNGbzJ5NUZ4WmFGVGVrcWVyNHVxblpKSFZCWjc0TFNPVjNjYmV1OUJtNUJpUQ?oc=5",
-     "time": "2026-12-24 11:22",
-     "source": "Yahoo新聞"
-    },
-    {
-     "title": "台股午盤／反彈逾700點逼近3萬8 電子權值股領漲 - 優分析 UAnalyze",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ETUU4aG5kTDlKdC1jODhJNkR2bVhmdU0wanhoeWNPMFl0R0hZUFdTN3RGODBBY0d5bDJMVTFPTXJhc21zdFh0NWdmR291MjJHTnFPVzRR?oc=5",
-     "time": "2026-12-24 11:13",
-     "source": "優分析 UAnalyze"
-    },
-    {
-     "title": "台股盤中站上38000點 台積電漲75元 - Yahoo新聞",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbFhKWHJldDc4RU1qTkwwZ3M1S2NXcGVvNjJtenJEU2E4ZFgzNXNac2dnSHBCSFZ0YS1JakZRa0xfY0R6ZkIzSTB3ZmZKdDZXYldGQ2ZaNGxWdDNab1ZfZUZhZklyc25HdjgyWGhRcDFQM25Bb3l6TVhfSGQ1bHZtVTdSemRCVFB6Ym5OTU5TUVBzOGxkVE5UbFFzeVFDYUpZaV9vWDJLZWFWRm1Dc2RRTjd0X1VtMlJqS3Q5blBTc2JMNW9fVVF6OFVCSDlFNF84MXB5cUN3YUdmaHNISnUzVDBMdnhUMUUtdUdraV9B?oc=5",
-     "time": "2026-12-24 11:11",
-     "source": "Yahoo新聞"
-    },
-    {
-     "title": "台股年底布局趁現在？法人：AI 核心供應鏈、台灣50強成焦點 - UDN",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIRWNOR3hrS1JCaFNmZmRHXzQ5VWhiN3RZZzZuZnh6TFo0RFhLdDdIa0JGTWg0aGFJc0dWR3pXek9wUGZqYU9BTEt0RENKcnBB0gFWQVVfeXFMUHNpbkRsd2R1SEtZZTAwZGVMbk45dVVVYklrenJJMklGRTQ1QUk2UkRJdVMtU01VYWNibFF4WkJNY1B0aUtGUHJVZXZrTEloZHlDUUpzNUE?oc=5",
-     "time": "2026-12-24 11:10",
+     "title": "台股早盤重挫逾830點、失守3萬8 美中晶片戰升溫、Fed 升息陰霾籠罩 - UDN",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aOTNZanZ3TVhTMjlPdlV0YkNEU1VkeHlJeXJVUXJmckMyZDc0LUVVLUJjTlZVVmNhLUFhOGhPNHJLSXlGdDN2MktFcmZET0Rk0gFWQVVfeXFMTnNrM1JXX0J4Vzd0bUM2MTRGMlM5eXNrbDZVRE5SaWxRblhKNTIwNnZaei1wNF9rczNEQlIzRVNONHdFQUs5ek9HR3JnZDMzUEJwQzhod1E?oc=5",
+     "time": "2026-12-28 10:20",
      "source": "UDN"
     },
     {
-     "title": "台股盤中／飆逾870點重返3萬8！台積電漲65元、信驊逆勢跌破萬元 - TVBS新聞",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54eTNfVFE5WjhTSkJvLWhsaHFiZ0dVMFVRamFlMXJzdVJqRk9xbGZtWGNxbEsyTW1FZG1TRTFTN2c5eEN2UE1yWTRVVTNvWG8?oc=5",
-     "time": "2026-12-24 11:04",
-     "source": "TVBS新聞"
+     "title": "Agility Digit 5將登CES，能率亞洲攻漲停 - 台股 - 新聞 - MoneyDJ理財網",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyU2E0U1RfM1ExSnpmRkpRMHk0ZlhSbXdqakpwbnl0eTltUlpsa3ZDYnZXaTBRdUl1anQ4Ri04M2M3NU4tbzFPRTNCbW0wX01FelhYRHB0dnpnWnpHQTN3Y2wtTmxpajhCOC1vZ1Y1TzlNbk1XaklZQ2FMTQ?oc=5",
+     "time": "2026-12-28 10:15",
+     "source": "MoneyDJ理財網"
     },
     {
-     "title": "台積電盤中漲55元 台股站上38000點 - 中央社 CNA",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1OS2ZldEdxNmJ3NFFLYkhkX0pLTlNfSTB1bHR0UTdBRkpFT2ZPRGE0QVNNRmJDeHZDcVhjeDgyc21PYnRtdEFZMVBWVDFLcTNNRzlMWDZlYWJiZWFXNWc?oc=5",
-     "time": "2026-12-24 11:03",
-     "source": "中央社 CNA"
-    },
-    {
-     "title": "台股大崩逆勢砸3600萬進場！他昔慘賠7百萬「退休9年資產猛滾10倍」超狂操作曝 - 民視財經網",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45SzdpNUoxNEpSWHRjWHI0Y0dNZTFlRjh4b2FrRDVBdE1hRUczV0NEaVVVb3MzYk9nNVRsZnVyMUdReUYtdWdqNEFsYkNIZHE4RTZPZG9obGREMFFncXBUZHNLLUxhdw?oc=5",
-     "time": "2026-12-24 10:52",
-     "source": "民視財經網"
-    },
-    {
-     "title": "《基金》台股Q4大回檔 瀚亞投信：2027年首季掌握反彈機會 - 富聯網",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQckl3dkl0QUpSTnlWb3dGa3RKd1pKc1JJNW9NUDhtRWN5WGl2Nl82QjhERXJScU9zeXdRWnlGbzAtMnlsNGdBOFNrRFdiYk12ZDBTVmVpRllDQmZrVExoMlltZGVVR3NWRHpDdVJNUjk1WFhUR2RkTGJoNmFzbkU1ajF4TlNoOVpY?oc=5",
-     "time": "2026-12-24 10:46",
+     "title": "《通網股》台股震盪它不慌！中華電抗跌有底氣、法人喊價193元 - 富聯網",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa0dIWERLSGFaRDFGNzd4TWxDWGlYZVA5VkVsb2JEamh4UnRJcGRTTkFraGM0bFJQaHBQcHluOV9jQ0xWa2ptTGtNYkEtbHdvV3N1elFzWjVwcklkS1g5akVzdUZ0Vm9xRzhzWS1KT0pzQkNGXzBhaVJyMXdoZEc5V2plQkNjQ3Nt?oc=5",
+     "time": "2026-12-28 10:11",
      "source": "富聯網"
     },
     {
-     "title": "台股2天暴跌2249點！ 多頭總司令看好「這類股」：價值逐漸浮現 - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQcGlrNU1hWHJQRjdwYzBqLW9VSUFMVUg2NnF0aDd0UnZBYl9KbXJUcEtWc1pWUmxlenhONVNMZ2VPa2gzY1JRMVF2MFdRVGE2dFo2U01sRTZtSkFZZmhoQ05tNXpSRHhRLUVuclBWdk9leV9PSEtRZDhnU25qZ3VTYjRIYTNjSUNhMURfQmdhN0RCTTBOd28yOVVnM2FJdmxwTV9XWG5meVFNWTU2ZGtSTmpTSmdUa1lCMXJ2RzJoemJNZHR1aXZOTE90YUEwMlNVdVlZT3NoZG5kQ0ttS2lLcXF2Q3FFZ1kwcm0wZW9yUVBiWHdXbzl2N3AwX2hwclZHYjQwTVNsa2VmVkttZXpKblVIUk53M2Uyd2ZDX2F0UlctRlV6Wk5VNks4eVVSMEN1OGpsWXJpeFJMZVN5VnBjUFVkOGthTGFHTlRqekV3RDIyVXYtVlo4NFlpNzNlT0YxX3FpaDZaQzhnVGR5eGc?oc=5",
-     "time": "2026-12-24 10:43",
+     "title": "【焦點速報】川普放行晶片法案、台股急殺！和碩逆勢漲逾4%、微星跌逾4%，8檔AI PC股差在哪？-起漲K線 - CMoney投資網誌",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLU1nSjd1M0x1cjd1YlNDVXdLYmNjZVpQOTd3SU5rbjFCVnFsdE5LR0V5TUxHTTBlZ0FseHZvQlBkcUxXejRkeFczTnpWN2JGUGRNTmsycWtqX01IQ2d6eW1ZTHhlam1vX190SlpvOXpMR2FFaEQwQlJ1THJEY1JCSjA4VHM?oc=5",
+     "time": "2026-12-28 10:03",
+     "source": "CMoney投資網誌"
+    },
+    {
+     "title": "台股早盤震盪最多跌逾800點 台積電跌30元 - Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNSk5BOTlQNmd2Q2pJcG82a0lIdmlWVHB5QmQyLUdLak83a01INWY0OVpjalAyb1hLVElON2JZZEE4VkNEMFJab3dyckhTb0tnOTRBdlZ3M0FEd3lPX0g2QkRQUTByZFkzSmdqSzhwbTlkYmVWVk9Qcm9FRy1Ia1o4Ymx1alRDR1JTNGl4RExkbmllVWY1QXRkUW9vTE5FWW1rYmhyeXY3Z1hRV1BLTzNId2hJenlvbnk2NEtVcjdmb3dNQ2xpMDJkXy1TSEtxNDlucWpOY1JOdUtTc3dTNGlaVUhIWlh5Nml2dEtaVTRIRG0yUWtSVjBscGtWM2VTM1hvb2FoRDRsUGdzTkZlNV81cHZlNzg1T2paRG9F?oc=5",
+     "time": "2026-12-28 10:00",
+     "source": "Yahoo新聞"
+    },
+    {
+     "title": "快訊／封關倒數 台股開盤「跌逾300點」一路下跌 - Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPazhLaHJiNVdOeHRhdmVURjBxa1hfTWZYeU55SmRoR3Z1T0xvVUZrNVpEdkhRaERiaWhad1Q2V3VGanFUNWFreWc2WmpmT1hyeXktUVpTUTJ0S3JfbjNPZDBycjZKUmhyVDJUMUMyclA2TjNRcERaX3BzU1ZBMl9tQVBDVzRmcGE1dHh0V3dRNm9pMEZwRElTcVFmeHVvb0R1ZzNHOEZ4QkM4TnB2cmJSS1pMcUpaR2NwbUthcFF4ZTZaSjU2cks0ZGVYVXlzR2FYcDdhYUtJTEhRc191Y2RVTTdlYWpOQ1VjbkpvbFoxNDZ5Ym5wS2FjbkEtTXNtV2M5NEtxaXZsQTA4a0JJTHBBQUFNMjFPNDlLZERCSA?oc=5",
+     "time": "2026-12-28 09:57",
+     "source": "Yahoo新聞"
+    },
+    {
+     "title": "晶片法案衝擊 台股一度重挫超過800點 國安基金進場點火跌幅收斂 - UDN",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xZTZNNUlweFhpeHdpY1JqaGVxS1F0Y0xnR24zdEU1d056a2pXdzNwSExEbElGR1NLREIyalFFakJjdUxybG9Nc3Q2elVHbGtz0gFWQVVfeXFMTXl5SnB0dHBVSVM0VjRwMzllRE12V2ZXME12R0t6c1dYeGRVal9zOWZ6VGhvLUVVTzFiN2VZXzFvaUowTm4tb1FiTWJKMkhac3dOb3ltZGc?oc=5",
+     "time": "2026-12-28 09:54",
+     "source": "UDN"
+    },
+    {
+     "title": "台股震盪債市夯! 7檔百億A級債券ETF大增二位數 - Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNMlRUYXo1NU9pN2hoal9qbEJmVmVTYTM1M3E5TnR0XzBDeXEtVzJPYkZCb1NINkl2ZFR2cWxVcldOLTc3T0FPazRkd1NlUHh1eEtrTU9RcTA4eE1aSkN3NW9mdHZwWWZwaUNhNVdYVkxwc1JwQjQtMGhFR3hGbnVjeHdvWEdEQ2pLWmxmd01jWEJXdmxNdVFDM2k1aUdZUHNWa04yOV9wSGFBRUtNUTV5amdYSjBuVjEtaUphVXlHY1VseEhyY3BsQlh6dlBOdzhWeW1ITVBYNVY4djR6WVlpd2dlQ1dXTXFtaWJmVjdlcWVmbFk5U1l4cjRuZ0VkeVBqNzF0a19xblF5SllWNlNiM1RycHFXSFZDUU56bjA0bEpWdUszenVsWWZMLVlxVnBNVlF3?oc=5",
+     "time": "2026-12-28 09:54",
+     "source": "Yahoo新聞"
+    },
+    {
+     "title": "台股早盤跌780點 科技股領跌 - Rti 中央廣播電臺",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16VGpUSHFIVnROeHNmbGtPeTY4WFEzekhSNFhxeVMtbTFHS2prVE5BSlFUb0dDd1VsY0VWT01IU21PYnpRdXJLZ25jcEtZaE9nMnRzYlRLaGg?oc=5",
+     "time": "2026-12-28 09:51",
+     "source": "Rti 中央廣播電臺"
+    },
+    {
+     "title": "台股震盪考驗ETF體質！009816報酬、回撤表現勝配息ETF 揭開不配息投資優勢 - 商傳媒 - SUN MEDIA",
+     "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxQYTMxMGdjZGw1VkFLeVhmRUl0eTh1bURPT0JMQWFfR2lfSGk0QmtIeTdpZW5HeWxZcVVZV2Q3djk0Q0JUTjhBeUtMaGEwYXZUTnJqQ20xUGR5TDFvVWNRVWVFQUhYcVg0YW9rak5TQXpaNDhXZkhpZG0tRU05WkN5UVZwRUhpNEJlUTNLanZvM014SWlTOHJPX0xGbUgxSnc4aGtvZWY2Nkw0UHlWOVhscjRhOWVNLXFxb1FtbmFDSjJadmdrYkpWbkhGa0hfLTlBTHNCRW1OZVRXMGNHS2pHRkhlR2VhNHFWX1VraHJCQUswNm9JdmNUSUF3eFpfWHBrWTFoQ0podWFZVmNEX0JHYWxsZWgzNHFqQlo1ZDdpVWJ1eDFwQW00a1M4bm9nQWJWai1UZVpOWHpZTFM2bXhVYWRsVVZHb0ZleTNUem5rWFN2TGJiUlZfX1NWb0lPSW1Ud0VmQ05xZnVXMV9FbzFNUHFObXpwRXJEVHRpWFlhbWo1TkpoSnE1dHBWNGt4bWdqZDJZT3pKZnAwTEdhNG4xTFRhVUFnVUtnUW43SHgwXzdfV2hmb3BORjJkbC0?oc=5",
+     "time": "2026-12-28 09:51",
+     "source": "商傳媒 - SUN MEDIA"
+    },
+    {
+     "title": "超秦擬明年 1/8上市IPO  新股今起接受公開申購",
+     "link": "https://news.cnyes.com/news/id/6706216",
+     "time": "2026-12-28 09:46",
+     "source": "鉅亨網・台股"
+    },
+    {
+     "title": "年末行情冷清仍有亮點！台股跌逾400點續戰3萬8 「這檔」持機器人題材熱度飆漲停 - Yahoo股市",
+     "link": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxQRy14eEdYbVJiWDhjSXpaSnIxMHNPaEQ0NUFib0lJNU9DbFN6VjIydTRnd0tkSm9Pa0NUT2lRZnJ2c2VVN1Jadm1KUWtkbzFGTzVERkU5NlZMYzhxV3NaZ09fcXRnWTJldF9BSGNCb2hvaGZMX0dvNlY1cHktRVQ3c1loV2NET1lwRmsyemlDeEdIX3FHZlFURDl4RmJiWW5PN05nSi1rMVpYZmFIYW9yNWZFVEdhT3JXaU1LOFIyVUdpZDRiYkQ3dXRnaUpTakpYdFI5dU1vRWFCUlJONTNVVFRCYjNKcDY3Z3RKWS1QczhUV3Z3amdVZXJFUnRLcE1nT0RSTDI3SGM1WGszOUpDRHNmcjBHVkpyak92eTR2MjBvaXQ3cjhJUWdaYUxDa0FrTGtYLVNiTERQQVZ6QkRlNmN1ajhzem83WFNwQ0lpR0RrZjl0SzRudmZoZzE3Y1BycXcyR0s4M29tTlY1emxna2I0Zkk2RHdmWkE4MHhLbTRBbGlOcUlIM2VnZ29NT2lxTlRmZTFPRENoOGMxenVyT1RtakVFUmlMZEFxTmh2QXRfQlpPZFRwbjJ6dkRLSW50RzlERWFPUm1ueGkyUS04bDQyREJDaUdKQ1E?oc=5",
+     "time": "2026-12-28 09:46",
      "source": "Yahoo股市"
     },
     {
-     "title": "台股2026封關倒數！　「多頭總司令」張錫：布局 1類型ETF - ETtoday財經雲",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56U2ZUTS1xelBnVGFTeUNmUkU0QkRENWNoSWl3bTBvLTNfVTlZUm1GVEhnbVpvZEluOTdDdzdCQUh4Y0lJQThqN0dVbVpaUmp6WXfSAVBBVV95cUxNQ3ZyYUsxSDdXVmh1RW5sLW4xWkV5VDRjUTVLWFlJaThLMldNWW92UVlJWWJKTU54cEE0UzI3TF9ZR0NkUDNnT0M2ZlZXbnBIbA?oc=5",
-     "time": "2026-12-24 10:34",
-     "source": "ETtoday財經雲"
+     "title": "2026封關倒數！台股早盤於3萬8千點附近震盪 台積電最高漲至2130元 - Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNSHB6dko3ZnNmTzNtVG00MzZuM3hKZDdqMVBEU0tYY0ZqTlhiSDlpWUpCcnphZGNkWm53Nmg1cmxhbUNTVnAwVTBleUF6bnQ0MlBzT3g2N0ZnYURicEtjTlJYNHR4ZmUzYThrSmVRdUVQWVNsQmpwNmF0WEh0b0dHN2ZTX0JjWmYtNDJGMVJkYU4yUzlmNWZmazR0cW1xV1NyYlhPMlpiVlB0YkZ5U2NzZ2VaMWNDU051aG9IdHgxeHZudnQyWC1Nd1YzRE5oNkZxMXRCaDFTamNfUHAxU0JfUFh1aW1PN1J3ZHhTdEo2T0RvR3NIMk1rcVBBY1JSUmpheHNGUkFqRHNJR1ktRXRkdTRNekYzNGxWd2hJLU4yMElJSmJoTmZqNGxSUlBWcEVmTzNVdzN2Y2lVZVotaFoxNGNtRFVIeEpVLUFfcUVyT0QzaGlNT0pqZlZORFZLNmhjOXVDaDJZbldmcnpDeFktR0JHdVc3S0pkRkdqMDh4bzRwU3c?oc=5",
+     "time": "2026-12-28 09:44",
+     "source": "Yahoo新聞"
+    },
+    {
+     "title": "晶片管制法案衝擊 台股早盤下跌近350點 台積電跌25元 - Yahoo股市",
+     "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQaW41aTBRdjVzNHl4b1U1ZzRXOVJhQkIyTm9VdHpkcVdSeHlnRGJfNTAya2luQlBpbG5KWTJZNzg3X2JWRS0taVVPYjFra1VQbEg0WGs5UHpUT1JzU3dwb1RQUkwyVlM4bUpjY2FjMThVV1RNMXJtakNWZDdLNUlTZVNPM2hvUlZkYV9od0RGVWNyWDlqUnNoQXZURFZjTTZVQUJjWGVHTkpSaTljNTEyaTJ0cnM3S3UwZHR1ZEZCWFc4UmJ6NFpUTGNJZ3QyNnFlek9WcHNvam5id1BaUWljNllDcFUwc255MjUxelJmaHFqbFE0RVpkSnBWRkF1d3FsYUo4MHBzWVdYRURZeU53bWxzQXNObXhVSlMzZ2NzM2ZtYUlFV0xuZjU5Y2RiNXRwRFhkZjRSYVUwQUVFbzFka1QxcGVlMEtHOUFGdHdjWTExR0FpUE0yS05lbkVMZXRl?oc=5",
+     "time": "2026-12-28 09:41",
+     "source": "Yahoo股市"
+    },
+    {
+     "title": "高股息逾7成靠價差！台股回檔怎麼辦？00983T股債雙收 穩息兼搶反彈",
+     "link": "https://news.cnyes.com/news/id/6703890",
+     "time": "2026-12-28 09:40",
+     "source": "鉅亨網・台股"
     }
    ],
    "國際與總經": [
     {
-     "title": "物價上漲民眾壓力巨大 耶誕季歐洲人捂緊錢包",
-     "link": "https://news.cnyes.com/news/id/6703442",
-     "time": "2026-12-24 11:11",
+     "title": "美國前防長：美軍對古巴動手 不會如委內瑞拉那般簡單",
+     "link": "https://news.cnyes.com/news/id/6706061",
+     "time": "2026-12-28 09:52",
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "美銀每季多燒2億美元防AI網攻 執行長首曝具體帳單：每花3美元1美元自保",
-     "link": "https://news.cnyes.com/news/id/6703614",
-     "time": "2026-12-24 11:00",
+     "title": "自詡唯一理性人！川普拒簽《2026年出口管制現代化法案》 稱將嚴重損害美中關係與農民利益",
+     "link": "https://news.cnyes.com/news/id/6706144",
+     "time": "2026-12-28 09:40",
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "美國強迫勞動清單再增台灣「3類產品」！經濟部急發聲：非貿易禁令 - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMixANBVV95cUxQVVRUSS13djlRUmNIVGlZcnlMSWczNG01SWcyMV9OdmNBVmdOQk5ibWppQmFRRzZsTnZfeVNmY3ZHN0EwN0QwNzkxdExFY1U3SmpGM0REYUJSemd5LUF5eFJkcGg0WDN6eHFjTmNHajZZNjNGbU5QZ2tUTkhuTk5oZi1fWW5ZU0E5NkhhdlV6UWZQN1BvbjVhOGd4c1dEb2hWWTBrckxVYzJXUUVIbFhqNG55a0lUeFB5aG4wbG1rbE8xd0hYV3FRLWVBZHV3TVNvV1F3bkhFWElzbnhUOWtWX183MFRqdTh2eThYS3VYN1dlckxON2xCTDVSckhab3FfenFiT1RJYnlTd0xzbFVMeWRpdVl0elpvOGk5YXNWY1FHMVZiazAwbGRBZ014VUwxU1NTUDNEVDZtay14VXNpakYwU1FzN0F4NlZrRk9iTXBjenhEd0o2ak80a1RpSjdFcDJFSUxKNURlZXBnaVJpMU1Hbng3V0JUdnJGUUZWbTNrend0RDhMWFhPUkNVcEdOQmt1MERVZzFYX2ZvdEM5ZVJyRlJ1ZTgySG5ua2ZkYktqN0JvNkFMWjI4M0dCWUE5RFg5QQ?oc=5",
-     "time": "2026-12-24 10:52",
-     "source": "Yahoo股市"
+     "title": "川普表態：古巴增加飛彈、無人機數量 美國有機會解放古巴",
+     "link": "https://news.cnyes.com/news/id/6706068",
+     "time": "2026-12-28 09:22",
+     "source": "鉅亨網・頭條"
     },
     {
-     "title": "〈焦點股〉博晟愛膝康進軍美國市場 跳空漲停",
-     "link": "https://news.cnyes.com/news/id/6703611",
-     "time": "2026-12-24 10:21",
-     "source": "鉅亨網・台股"
+     "title": "中國稀土處罰新規 北京戰術性亮劍 反制美國晶片管制",
+     "link": "https://news.cnyes.com/news/id/6706051",
+     "time": "2026-12-28 09:06",
+     "source": "鉅亨網・頭條"
     },
     {
-     "title": "川普一句話引爆賣壓 國際油價一夕變天 - 自由財經",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsN2JsQ1dieGhaZExjZjdhZG1kOW52T1F2Ym5nbXhNaFNmczFLYk43dDVCdFQtX3Z5QkwtZ2RnMjNDTXFyRkxxR0kyWjVQcWhZMEdFOXJyVmJTWW1VWVdZ0gFkQVVfeXFMT3dpMWtOUWpHOWdNd2tOY1NHWE5zdHpvZTB6R1RpcUJFUXZFckFZWlpmM3g3MGpVb1BsOTZfMVhITWxHQk55RVVrVXhfbUNheEdfeU15SUlVU2NJbFZaWWFqUTVjWQ?oc=5",
-     "time": "2026-12-24 10:09",
+     "title": "川普稱將放行中國AI晶片管制法案！白宮：恐使中國攻擊台灣成「不可避免」結果、引發第三次世界大戰",
+     "link": "https://news.cnyes.com/news/id/6706049",
+     "time": "2026-12-28 08:16",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "川普不簽署也不否決 晶片管制法案逾「10天期限」將自動生效 - 自由財經",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DZ1hjR2JRRXZiOVBHeUxQQzFLR19FYU5pTnQwM0dSOTZXdi1PTm5EUDRTTEhSZjRpaHNiY25US1owU0RZZ3djLWRYLUo5VlNubW5mdzlWc0xtejV1bExJ0gFkQVVfeXFMUG9wRkpjX0RNbm02SWE5SHNMbkZ1eW0yOWFBYnNOU25BTEZPUlFmWTJCMDRyUmEtZlhCY1dLb25vSVRSdHNXdHUwTFo5UTNpYVdIMVJvM0xvc2hpSzRKQ1Bidkx6Zw?oc=5",
+     "time": "2026-12-28 08:01",
      "source": "自由財經"
     },
     {
-     "title": "美國通膨居高不下 聯準會2027年升息計畫料繼續推進",
-     "link": "https://news.cnyes.com/news/id/6703405",
-     "time": "2026-12-24 10:00",
+     "title": "DeepSeek攜手華為 中國AI加速擺脫輝達依賴 - Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVl9ubURlbG0tQ3MwMGhvQm5TbzBVTHBFYWZZODl1djhCRm9sVTNXRWVFMnpiT3Z3NHNYV0xuSG9zamlvVmhkaEU4Ry1lT1o1TlJhbVpkOVBPRzhweEppMjlkZ1lick9lTWxLNmFxd2xVNU44TFlJbjEtWGRCbzZPUVF6cEZMdjFyQ09lRlZKZmhHSE9jdVI1YXR2M1ZQazJsNVpCWFBGSEZSdHlwdmpfc1h3ZHpmbnVZajZiamN5Q3Q1QUZJa3pOR2VZajZYUUlWRTB0RjhXdnNKMDVPclF1dW9Qa1F0bjB1czRIa3pWWTN6NXNPQVdhc2pUd0k5YjRfa0dJNkgwS3BsZw?oc=5",
+     "time": "2026-12-28 07:47",
+     "source": "Yahoo新聞"
+    },
+    {
+     "title": "970起！今年AI網攻事件暴增15.7倍  2027年全球資安支出上看860億美元",
+     "link": "https://news.cnyes.com/news/id/6705967",
+     "time": "2026-12-28 07:30",
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "兆赫北美客戶去庫存拖累下半年出貨明年難預測 歐洲、中南美洲評估升級1.8GHz",
-     "link": "https://news.cnyes.com/news/id/6703545",
-     "time": "2026-12-24 09:45",
-     "source": "鉅亨網・台股"
-    },
-    {
-     "title": "川普發出最後通牒 歐洲必須與俄羅斯就歐洲大陸新安全秩序達成共識",
-     "link": "https://news.cnyes.com/news/id/6703457",
-     "time": "2026-12-24 09:39",
+     "title": "美國2027電力市場關鍵看SpaceX！Jefferies：明年新增10GW用電、占全美新增需求37%",
+     "link": "https://news.cnyes.com/news/id/6705454",
+     "time": "2026-12-28 06:40",
      "source": "鉅亨網・頭條"
-    },
-    {
-     "title": "日產、本田傳重啟合併談判！日股開盤飆14% 豐田稱未考慮資金結盟",
-     "link": "https://news.cnyes.com/news/id/6703384",
-     "time": "2026-12-24 09:10",
-     "source": "鉅亨網・頭條"
-    },
-    {
-     "title": "審計獨立性遭疑！FT：黃仁勳婚外情醜聞爆發前幾周  PwC美國主管與其同台暢飲威士忌",
-     "link": "https://news.cnyes.com/news/id/6703472",
-     "time": "2026-12-24 09:10",
-     "source": "鉅亨網・頭條"
-    },
-    {
-     "title": "900萬頁申報文件揭露　中企3年採購5億美元輝達受管制晶片",
-     "link": "https://www.cna.com.tw/news/aopl/202612240026.aspx",
-     "time": "2026-12-24 08:59",
-     "source": "中央社・財經"
-    },
-    {
-     "title": "美國能源部祭新規　擬限制中俄等電網設備進口",
-     "link": "https://www.cna.com.tw/news/aopl/202612240025.aspx",
-     "time": "2026-12-24 08:58",
-     "source": "中央社・財經"
     }
    ],
    "其他財經": [
     {
-     "title": "臺鹽永續勇奪雙獎項  TCSA累計九金一銀並蟬聯幸福企業銀獎",
-     "link": "https://news.cnyes.com/news/id/6703669",
-     "time": "2026-12-24 11:33",
-     "source": "鉅亨網・台股"
-    },
-    {
-     "title": "琥珀 時間的另一種形狀 | 風格時尚 | 品味 - 經濟日報",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwWEFzUFJDQ19nY1hzRFlrUElTWmg2TDVyV2ctalJwc3haQ1RHc3VmaGYxN19jRWVvcWwzUGVDQ04yUzdwSXI4XzFaZlRLelItZjJ5STJrS2ZCM2F3WE5SZ1ZOcndCM0RGcUEyRWh2QQ?oc=5",
-     "time": "2026-12-24 11:32",
-     "source": "經濟日報"
-    },
-    {
-     "title": "輝達、CoreWeave便宜到不能忽視？華爾街投資人看法分歧",
-     "link": "https://news.cnyes.com/news/id/6703370",
-     "time": "2026-12-24 11:30",
+     "title": "美光、SanDisk仍有下行風險！法巴示警2027年記憶體寒冬  看好希捷、威騰電子",
+     "link": "https://news.cnyes.com/news/id/6705540",
+     "time": "2026-12-28 10:10",
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "12／24盤中熱門焦點股- 證券 - 工商時報",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Dc2ZvMGltZHJSRXhmeEh1dm1zRFVxd2FkN0c5VDg5VW82VUZGdDFNcm1ZemtuS0s3d0U0NHVObktTUU5rVUFpV3AzbFoyTVprWmQ4Q1RpYTh1dWV1VUZB?oc=5",
-     "time": "2026-12-24 11:24",
-     "source": "工商時報"
-    },
-    {
-     "title": "1月三大變數來襲！掌握「利空測底三大訊號」，鎖定五大強勢主流與2027新布局",
-     "link": "https://news.cnyes.com/news/id/6703665",
-     "time": "2026-12-24 11:22",
+     "title": "〈焦點股〉GOGOLOOK看企業資安是明年重頭戲 亮燈漲停",
+     "link": "https://news.cnyes.com/news/id/6706233",
+     "time": "2026-12-28 10:08",
      "source": "鉅亨網・台股"
     },
     {
-     "title": "〈台經院看景氣〉11月服務業營業氣候跌至1年來低點 證券業較悲觀",
-     "link": "https://news.cnyes.com/news/id/6703630",
-     "time": "2026-12-24 10:51",
+     "title": "國產建材全集團三箭齊發 取得首批循環標誌授證",
+     "link": "https://news.cnyes.com/news/id/6706222",
+     "time": "2026-12-28 09:58",
      "source": "鉅亨網・台股"
     },
     {
-     "title": "烏克蘭襲擊煉油廠 俄羅斯今年油氣收入估降至六年低點",
-     "link": "https://news.cnyes.com/news/id/6703440",
-     "time": "2026-12-24 10:42",
+     "title": "機器人逆勢撐盤！和大、穎漢3檔飆漲停 盟立爆量擠入成交量前十大 - Yahoo股市",
+     "link": "https://news.google.com/rss/articles/CBMiugNBVV95cUxNRWhUSGNsLUpwSXAxd29rdUdOakNfcXFzbnNKeHZVdkUxUnhoRXN6UkdNS19FdkJfb3lHUl85d2QtclJsbjBWV3Y5MmZXdUM1ZFE0WENSVjc3ZjZFN2VfaTczbWNLWjNnMDFrSXhPdmRfZmxsLVNEVjN6SmZ2eGVyLTB4aGtkRTU4ekJxeHJGVk9rT2x6S08wZ3I2OW1xZExnWDd4ckkwbkdYTGZZcEVfUS01VjhWeGNZQmlmbUF1bU55bWs3bG1YMWFXd09kLXZJQmFFZEdhTXRBUTE5TXQ4NDBWRXhycTgyNVRlN1FwQWc0NEVpWFNwaWlIUG8xRXh6UUp6OHF2Z0pzTXZFVExCdUhuN29DcW9yUHFId2o5RDVVR0I3U1h4RkEzZGplTmpHN2J0LThFc2VjSmptNk5RSnhuNnZyUWVKcTg3QkJUM0lDVVpPTk5EYTVQVExtNl9kdVVzNXFHakdwWnVUcW5GNzJTbEh5aWVfb3JSODdJNXpCYkpZdS0tV2NTbGZId0JJa1A0SjJDRmhHOHY5dW1NLUdJVWYwTXFjM0NLMEsyOXg0TzAxUXVWZnRR?oc=5",
+     "time": "2026-12-28 09:54",
+     "source": "Yahoo股市"
+    },
+    {
+     "title": "2027房價真的會跌嗎？20年數據派清流君對決40年房市老將帥過頭：股房終極資產配置辯論《雅筑會客室》EP78｜清流君、帥過頭、張雅筑｜豐雲學堂2026 年 12 月 - 永豐金證券",
+     "link": "https://news.google.com/rss/articles/CBMi3wVBVV95cUxPcjhVUXBYQ0ZBT1dlMWJHSTBXVFpJZnA0OXZINkFDUHhWWlo2ZUZPQ0RHQWFqc3VqLXlRZ1hSa3pwVmZHTkZJMVdIYk1yV096RmNSLVIyNHkwZkt3S3F5Y0Fqb2k1amYxVElyR1NDMzUwSS00emdLUmtHLW1NQjcyMkNNQ3ZWdDJZRzhuZXJDM29BYm9zdlVCN1hJTy1yLWhCZnotbEx0aXplOVJ3V2M2dndxVU55Yy1qZGpMSExBS0dVemVablVkanl6Mk9KREVxa3U3Q1Y3eENmT0twS0cxQlk0Q3A2ckJaNS13OVNrZnB1cmMwY2ZkUmhhRWI5ZDhMU1RCRU5tMGRvek1WRm1lV3E4V2c3bmk4aE53SUhvclRjZlEwUWctYi16R1BoZUhDcXI3ejR5SmdGTGxSMTJUeEpBcFRQc2Z5WEFkVjZVbUp1TnlpdWR0cVBhMTFzYlQwZFYta1dmTlhvU0gxMlB5VDliTURuTmktZGFvcWZwUWZ4U3NSVm9vVXlfQzJZRHhtTW96WHhOY1BfcGZzcVVEVHFxV19aZDh3bmxhNzR2UHQ3M1JUTkFKeDdxcmFHWDNkeU1WV0xTOEkwcnpydDJrOVhVV1lteC1GVWdkbXpFQWpnQTVEOThKTndhZV85YnRHM19wTGJVOUhubnF5RE5LbFlDLTdESWxhZF9IWWEzLURkSENWYjlCUFBwS1hCYzVKWkxoSG5pSFJ6TkpobEFFX0FobWpabXp5T3RoSkRMVE0xQ1ViZkVpZ1NOTThTSzBfLTdGck5NOHNzM3U0RlV0MW9nN0pCUUszajVzc0xMejVuVW1UYThEYkIwb3BGU2NNZ3gxaWViQUtHYmVNRDNXam5IUEhCcEI3NXZFZ01aaHlNSHRSRHhNbHUwcnJsbmZsdWxOenplcHc2d1d6a2cyVmNLd0tZM1FjQWVNcFJITzEyS1NlREZmekFraVhDWDg?oc=5",
+     "time": "2026-12-28 09:35",
+     "source": "永豐金證券"
+    },
+    {
+     "title": "憂AI產業財務惡化　超大雲端業者違約避險成本飆新高",
+     "link": "https://www.cna.com.tw/news/afe/202612280022.aspx",
+     "time": "2026-12-28 09:14",
+     "source": "中央社・財經"
+    },
+    {
+     "title": "《大賣空》原型貝瑞轉買博通！清倉輝達持股、看好客製化AI晶片成下一波贏家",
+     "link": "https://news.cnyes.com/news/id/6705998",
+     "time": "2026-12-28 09:10",
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "韓分析師：AI邁向物理AI階段  記憶體需求將爆炸式成長",
-     "link": "https://news.cnyes.com/news/id/6703613",
-     "time": "2026-12-24 10:40",
-     "source": "鉅亨網・頭條"
+     "title": "新台幣開盤升0.3分　為32.04元",
+     "link": "https://www.cna.com.tw/news/afe/202612280020.aspx",
+     "time": "2026-12-28 09:06",
+     "source": "中央社・財經"
     }
    ]
   },
