@@ -1,7 +1,7 @@
 {
  "date": "2026-12-28",
  "mode": "close",
- "generated_at": "2026-12-28 20:32",
+ "generated_at": "2026-12-28 20:39",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
@@ -400,18 +400,24 @@
     37983
    ],
    "last": [
-    "2026-12-28 20:33:00+08:00",
-    37742
+    "2026-12-28 20:40:00+08:00",
+    37755
    ],
    "high": 38036,
    "low": 37506,
-   "points": 332
+   "points": 339
   },
   "prev": 37983
  },
  "tw_news": {
   "groups": {
    "台股": [
+    {
+     "title": "〈眾達-KY法說〉搭上AI網通商機 馬來西亞廠力拚2027年放量出貨",
+     "link": "https://news.cnyes.com/news/id/6706958",
+     "time": "2026-12-28 20:35",
+     "source": "鉅亨網・台股"
+    },
     {
      "title": "台股跌破3萬8！郭哲榮拉單槓請罪 曝明年第一季行情喊話「逢低布局」 - Yahoo新聞",
      "link": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPNFZQcHVHZkRBR29VcjhrMlRxLWptYWJTLWQ1TFRWOHMzVTZpZEphZEV2UXRwMjU1dU1lNUctSzR5emYyWjNYcUFwcmFJMUdLUHFBZzEtTEZ1WlNJWUhBczREdVYwZVZVUGtHVWpHNjhwY3NIUjZhMktMcTVyR1VzRDMyWURPX1N4blJmaXNjRDJzZGJNanY2VGx4a1hSRVEzd3ZOTzFfZDd3TjBUbEZIMXQ0LTh1VEk0Y05mR1EtQ0dGc3I2aFRTOWV6MG54eGhlTHVWN2FUWnRXdkI3aGM5VHRjcWtjQmhMUDBRTEoyZzZ4REVYVFZsOHpwSUVieUNLYWpTMjZ5QThHdk8yeTNjRElCOHVzMURsTUpWMmdFZ2Vpd3VsNk45d21IUGVDUEY0c1VQUUNySjdzVi1lR1J1T25jZXpieG5rSUh1NEcyRjIyaTNTNktiU3hPZXJMbUpLOENtT2V1SXZzbGFuOXA3ajdtQ1BCVUJzOFZLSEZmS0RCaXVfRUpNbk5UT0tfSXdIZERZ?oc=5",
@@ -495,12 +501,6 @@
      "link": "https://www.cna.com.tw/news/afe/202612280241.aspx",
      "time": "2026-12-28 18:29",
      "source": "中央社・財經"
-    },
-    {
-     "title": "台股一度失守3萬5000點！消費者信心指數連3降至65.13點！ - JUKSY 街星",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HWmxqdkJLUUNMOHZXbW9BaGhUQWJXdmR5MWhqX2N5dzBUSm9fQXBsckFXZHRIV2hoOTF2aGltNjJIRU96UVNSS3dDZ0k?oc=5",
-     "time": "2026-12-28 18:24",
-     "source": "JUKSY 街星"
     }
    ],
    "國際與總經": [
@@ -556,7 +556,7 @@
      "title": "華爾街樂觀看2027年日股 分享三大投資主軸",
      "link": "https://news.cnyes.com/news/id/6706435",
      "time": "2026-12-28 17:10",
-     "source": "鉅亨網・頭條"
+     "source": "鉅亨網・國際股"
     },
     {
      "title": "川普：美國預計不會對古巴發動進一步打擊  盧比歐正與古巴領導階層溝通",
