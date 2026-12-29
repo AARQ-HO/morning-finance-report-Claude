@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
  "mode": "close",
- "generated_at": "2026-12-29 23:44",
+ "generated_at": "2026-12-29 23:50",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
@@ -424,12 +424,12 @@
     39084
    ],
    "last": [
-    "2026-12-29 23:45:00+08:00",
-    38917
+    "2026-12-29 23:51:00+08:00",
+    38882
    ],
    "high": 39297,
    "low": 38793,
-   "points": 523
+   "points": 529
   },
   "prev": 39079
  },
@@ -437,14 +437,26 @@
   "groups": {
    "台股": [
     {
+     "title": "37檔台股 ETF 表現優於大盤 科技高息型商品 漲相佳 | 基金天地 | 理財 - 經濟日報",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMVVlRDlEcGJybUNKdUtJLVJQTEhmaXliVXJDWm12eWRNbEhmaHZGd1A2NExIeEVfUjFEMW5ZZkVNVnk1RGFpcDd3RUJscEpqQ0ZKd0tLcm1ZTzlWa3R1SERCdGFfa21nWkNrQWNybWJyOGYwRXBSSVVuNGtfRlV0Tg?oc=5",
+     "time": "2026-12-29 23:44",
+     "source": "經濟日報"
+    },
+    {
+     "title": "五檔 ETF 新兵 元月開募 - 經濟日報",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZFViUk1DWEh5cGh4eG5BWGI3eXN5Ny1HZ1h0SHFXRl9vSG5sUjloYTJ6dFNvc0NLa0ZyQ2ZiUlAtdlZSZ1E2WXl1cnhHNmxfcWNTRko3c2xBRUZ5R3J6UlRiRjA1UTI4UERZY3hVbTV4RDE1dEw5dG5KdnR2UWdxbtIBX0FVX3lxTE5FcGp1azdvYXEtcWZaTVNRV3JZblpQMHR2X19YUEN6eGZKMDNEWFRFUXpqTHVCcXAyVXpJeVBib0V2aFlydnRfZW5rSlZmUHNYSW9rOE5zam9ndFNhREtn?oc=5",
+     "time": "2026-12-29 23:42",
+     "source": "經濟日報"
+    },
+    {
      "title": "國人 ETF 持有率冠全球 - 經濟日報",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTDJMYUJxeGhMN096WW54TXgyd0xkb3J4LTkwal84aVpUTWk5em5lSUlYSVlGWEFOYURQWEt6a09yZVVpZ3VVVXVtRzNjNHEwYnpEQUhqSGNhRGFadEtMcFNxdGF2LTFOYTBVdHZua2RpaTIyTlhvVUE5akdaWFY0eNIBX0FVX3lxTE85bEVtcEpmMEVoTUR3Tks4MXdnMENzSnBRVVZKNC1MMkh2aFBkckZYeEVVUmg5TDhOQnprbTVzeHd2ci0xLXVPZE1ia0tGTGZ5UE8tVE9EVWdkY1kzaVRj?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMmxIOHJUMkQ0cTZMM2J5aEJfUHl4c0FoUlBKYXZQb0NaSDBZLVFWN3RYcVFzdEM0R3lfY3BBdTdXQ2FHdEtUUWs5UDlUbG9DX0g1ZFg1aWIyMTlYMGhvQVd1dTlmVWQ5cnc0ZXdvbFNkcW1yOF9CWVkzaXlJMFNkUlFNNjHSAV9BVV95cUxPOWxFbXBKZjBFaE1Ed05LODF3ZzBDc0pwUVVWSjQtTDJIdmhQZHJGWHhFVVJoOUw4TkJ6a201c3h3dnItMS11T2RNYmtLRkxmeVBPLVRPRFVnZGNZM2lUYw?oc=5",
      "time": "2026-12-29 23:39",
      "source": "經濟日報"
     },
     {
-     "title": "川湖目標價 外資調降 - 經濟日報",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS2U0bGlwcWhSN1Azb1ZaTGFwZUNRd2dycGpfRTEzN05feWdTY0lHTkRlZUcxZXdPM2JkRUVFWVZadmo1X0NadkxPTXFDNnd6THpORE1GbWFnTzBFZFB0UU5QUlVrZjdWUmJDNllma1BSTk9lRW9ZVEJXWFhxTjFGdENpQ1dRQTQ5WHk4TG8tQ1DSAV9BVV95cUxNcEJrUHpPQl9ncmJabnF3MzZxNHVmSnBXaVJhc3ZtdzYzSzNzSUplTkR0c1h4MWE3TGdId0hUMDRFcWdsTjhQZjNHY1ZEV2NNTlVGaTlTcGZwLW9LXzMyaw?oc=5",
+     "title": "川湖目標價 外資調降 | 市場焦點 | 證券 - 經濟日報",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05MFljZjJ6T0dELXdJYzB1ZDg2bnIwYWxfT2tsTkQ2Tjl6OU0xcWxQWGM2Uk81dzVOWWd4RjlxSkp6QlhLRWl2cURLMkwzRFJQWXR4dGNTT2w1UQ?oc=5",
      "time": "2026-12-29 23:37",
      "source": "經濟日報"
     },
@@ -453,6 +465,12 @@
      "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPZGlNRHFtU3dPUDAwS2toRFROYzYzc2V1NDFweWo1c09pNFRxZEx1WkR1MFBPaEdlUEpvZnBmUk1EdHZOUzB1TjZHRzlIX2lQZnQ1YVRYanhwODN5dWJtVnIxSE1vVVFuZ1liMUIxcFZzUHdCbDFJVkNEZkZHVzBqM2VZWllub2llc2xpajd3SFFtci1mUVZlREVqM3M4TEIwMEFuY3RocENKSl9rZU5mQ0phS3NQTzlUbmh0QXpFSFVoMkkyUkF1YmEyUVBPQjc4aV94YVlBV2VJUlRXTlNWTjVuZjlaalV5MkhlYUNHSkppbV9DZk9jTTlXai1sR1p5MGdaUGNZckJBZEhrVi1aeHFyNHJLSW5rOHRuN1hWTnNSdmpxZWFIaDFZY2Nyd1o5NE5uMUN6MzQ5QWFLOFZ4Z2UzMGc0NS1yNE9pSERPNVZUSFJCUl84VWljWXI2bms3ZTVwdDFZUHdFeXB0RVFMOUNES2ZuR2JpSzVHYXE5SW1fSkdMd2VMZ19lQ0R0QkpyeVg2V0RYbHo1cmVXWThRVWVHbEpZZw?oc=5",
      "time": "2026-12-29 23:36",
      "source": "Yahoo股市"
+    },
+    {
+     "title": "台股封關倒數！半導體先狂吸41萬人 這2檔3年報酬逾150％ - Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPNUw0ZXFtam9WbWJSdDZLLTNYWkdFeFRJVkpnX3VOXzdud3VXcG5IdVJNbGV5SWlLTTAwRy1BWUhxaDN4dDZ6anVnX2VYNEs2bzdSSmdQRXRVVy04ZHp6TjhLbE1yNHQ5bV9VRzRjcmVDUWxnc0o0SjZDUS11eHc4MDM1MXd5emNmZ1VKSHlPWkYzckhJOXlrSkhLdTJNOWNpUHFKVV9teU52SzZBc2c3dDN0ZjBOT2ItNFMxRFE0VmE1ejhsUDBrMXpLNXlNNHZ1OWlVd1FfTVFlQWdmQjVVWDNla2toTmF6TjBseGVfMkxrTjZtSlB5bnI2SXhSR094Q3ZzSGtCN2lnNzBibEVDSGZiSEZsRVNjcldtbU5mMy1FOGtQaTJ0OHAtc1Y5cnk0WnFXVnJXVU8zeEJiVVVwUnF1aTg0Ty1nNE9jZGdmRQ?oc=5",
+     "time": "2026-12-29 23:35",
+     "source": "Yahoo新聞"
     },
     {
      "title": "創新板法說 業者秀肌肉 - 經濟日報",
@@ -507,24 +525,6 @@
      "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxORHBCeVZIQmpSd2J3UEJuM3Y1ckU2UW5pNXlIaVlnNjhGMlpFYXFqenFwRFlJNXVZXzBfUV9famNOR2FNWXdlazNNRjU0b2o2UFZLdmFxN1NUYk92VlllSVVKMWpJTm9yV0hSZWllTTFaYnRiM25qVzZXeVhEZE5CSHJHOW5ybnZrNEtCS21LRVZ1SkVoNkVBanhkYkJyYXFyemgzLThrRFMyWVdTSU9GVnYweXpIWHMzVGswUVZDdTFGelhyaFY2SVNvNjMyNUtpYWw0UzdxSkNLb2pqMjk3Q0FJcXVrWXY1dVV5M3BleVFnUmJvX3VfTG1kdEo3VEdFUy1WSmVLSjh2LU9hX1kwMkJJTklNYzA5OEhLQUsxWDdPempxby1KM040YkhzVXQ1a3lKSDVndElIMklJQTkwNlZPQ21sUHZHelJiVFIwamxPWFFXYl9vMllIekNhclZUNDV3bl9fanNYNnFXWDNxSmVOQkpBVXNHZEg0T2dFUXlnbWRBV0h5bVc4WFNoTVhIOHhIdXFfSGRLNXhhaTVVTFFlZTNEZjlYTXV3Tw?oc=5",
      "time": "2026-12-29 21:14",
      "source": "永豐金證券"
-    },
-    {
-     "title": "台股情緒指標結算成績單：股友+1日6/6全命中 - vocus.cc",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkc2JJcnpOTDVWRzhLa1dwa3NFcmZnU3NYcWpjbUVjamw3M2Ruc3NLcVowYURGSmhWSzRFZ3lIMG93Umo3Q0dwdDhrTDFsbEVuMjd6TmFLTjJHbDhpS0hrNEZUajhoVjIzc2NHdVNvRmYxeC03Qm5LNNIBeEFVX3lxTFBkc2JJcnpOTDVWRzhLa1dwa3NFcmZnU3NYcWpjbUVjamw3M2Ruc3NLcVowYURGSmhWSzRFZ3lIMG93Umo3Q0dwdDhrTDFsbEVuMjd6TmFLTjJHbDhpS0hrNEZUajhoVjIzc2NHdVNvRmYxeC03Qm5LNA?oc=5",
-     "time": "2026-12-29 21:11",
-     "source": "vocus.cc"
-    },
-    {
-     "title": "最後幾天也逃不過！台股這7檔遭處置到明年 「這檔」禁閉到1／8最久 - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxON3NYRDlyOEJRc2ZqaGV0TEl0ZlBKSjN5TFVudVRUX3JLMndsRzgzNF9RMUZpdDRacWF1Z21HOXNuRVhQV01KUzFIeXA1X0J0all3UzE1THBfcEdBQzU4U2FDSHhqazZKNnNsR0ExMERETDFZWVh2T09ZZ05zTFUza1V2MzFnNnZndU02elB0alFyeFhqc2xfak16ZmV1S3pVT2h1clNIMkw3Zk9yOC12VW9LaTVkMEp4aHRBWnR6cU14MUJYQTVnNEs1VUFXVHpzWGZIN1B2Q0xnVHNZQVhFbF91bmtGNVprTHgwcE94WlBiVkhHWXdQRnZBbzlfbGJES0NzdzRGbkZBd0RMTnRGYi1LUGdiUzBUZHlSd2hBcXB3WW5qeUVZUEttMk5vc2pWWlJHeDRNbEhuaXJuQ0lmeGlQbnozZjA3eHg0dDVURU9zSGxRSlpONTRZbS1JcnpJMTNubUlrSzNLWk5oOFhUQWI5OVJpQ3YtOURGY0dpSmxrMTNuMFhLalRXdnYya0V0?oc=5",
-     "time": "2026-12-29 20:55",
-     "source": "Yahoo股市"
-    },
-    {
-     "title": "外資浪子回頭？連4天買超近600億、台股回血904點 葉育碩揭「這矛盾」：是報恩還是誘多 - FTNN 新聞網",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsbWZUOXYwWEM0SkJWN2MwaXlEYlM3VFBLX0dpRnAxU2xJSG9HdGtseXM0NXJHb1NkYmg0ZHVsLXM2LV9JLTlkdTc2SQ?oc=5",
-     "time": "2026-12-29 20:54",
-     "source": "FTNN 新聞網"
     }
    ],
    "國際與總經": [
@@ -603,20 +603,20 @@
    ],
    "其他財經": [
     {
-     "title": "三大電子次族群點火 法人建議操作量力而為 | 市場焦點 | 證券 - 經濟日報",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56SjFzWGZIc2xodUZBX2pMQWtURDhHb01RYkx0cXBXbjh3QVlPaFJlZGFJX2NCWktsMzBYWjZnMDVNdjlGVW1tSmxsalVNOE84eVBkdUpoMlFPbmZlV3hWOFZVLW44WXBDV2EtdTB1OG9GdVhKbGc?oc=5",
-     "time": "2026-12-29 23:37",
+     "title": "高股息商品 資金追捧 - 經濟日報",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN3gxVlVhRFJiU2FCM0tvVHdyS19XTUVDamdhYUVvOHZVeTdYWmhoc3MyOUpURFR6TkNuZkdJUkRaZDBibzlWTWtOc29TTGhvVkg3UGtjOFh2THlkSW5VNi1HdVdnVnMyMGpod0pNOE5OaTZuRnRCYlBLSEN1MUFZRdIBX0FVX3lxTFBOQlFnU1FSTHVEcmN5ZVNfRW5KQkxHa0ZUX0hCai1IdXE4M1BoNGJES0Q5cnpYRnp5VlhGUE80SUpFXzVTaVc3Z0VKQ20tWEtmQ0FkM2VrZHdvMHhiY2c0?oc=5",
+     "time": "2026-12-29 23:45",
      "source": "經濟日報"
     },
     {
-     "title": "精英揪新樂飛攻無人機 - 經濟日報",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yaXEtLUtaUXhTQkMzbzdyV0czQ3p2QTBJMnVlV0J2bkJVdDgwYlEyamFpd1pFTmtDbnRuZy0xVHBjNkJSOTBpZ1pCR2ZsM2xOd2gxd3FPalkwY2x4dURKbE04OW83VU11bzYyUDVqUnlXRkct0gFfQVVfeXFMT2Z5bjFNYWd5UVFFSzJOVGlFLVp4OFplWHo4eE45cnhXRU5BdzBjZWNaYUs4U0tmYVJfWkVoUXlLV3c4ZWxlcWpGeVRSVmdReFFSMkJ0aEdralg4TjRXOXM?oc=5",
-     "time": "2026-12-29 23:30",
+     "title": "富坦科技基金 績效亮眼 - 經濟日報",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTHNNUGdkc2lNWjY1d2hTeDAwRE9xMThMcXdSVTFIZ0pOOXZqOXNKZDlFR1JwdmFtS2p1WGE4UWloYUh6Si1HRGlQTWUyZUdkbjNlelotRDZOb3g4VExHeGFkbDZWQ1hIcC01d0VUWW90SldMeXFCejdvS2RBSjZmV9IBX0FVX3lxTE9rM3p2RENMTWIwX2JPVVNTdFVOcWxtdlcxb0JrQ0ttTi1WSEs3anFPTnowTlNHV2NhbGZCNDZfSUZCWUwxSnczM0RYamg1RWdWVFduQkF4WUxXQkNSUGZr?oc=5",
+     "time": "2026-12-29 23:42",
      "source": "經濟日報"
     },
     {
      "title": "弘裕三管齊下接洽訂單 - 經濟日報",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcF9NcmpRS1lOQ0luTVJWVnJKQ2hWekhMU0dRSXRsZHFhQXg3MlhDZDh4VjZCTnU5QTl4LXdNNWlnN0d2dkM1OHFoVnV2aDFULXNGV09FazhhY2pPSWtaaFo3RUZwTUU3cVVUT0ZVdzlSNllheTViTmVaWTU0akVzc9IBX0FVX3lxTE1VMmh6dXNyejFGekFkWWtoUU5IUVNBQUVCazFfcWNlcVFEZWFMTkRMeDU0UFo5ZWZ5bzZ6Tm1BMk8xbTJWVlY4aTV1bEx4YVRad1Zfc3hxVlFIMHZIdTh3?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUVVg4T2x5ZDJieGdBeXlybkVwYXJ2LVljbl9rcnNnMlN3azJMVlVOWERUTGVMdUdiaFRERWJXQXB1OFB6cHAzVmdrY3Zvd0VSdU1uY1VRQnFGQdIBX0FVX3lxTE1VMmh6dXNyejFGekFkWWtoUU5IUVNBQUVCazFfcWNlcVFEZWFMTkRMeDU0UFo5ZWZ5bzZ6Tm1BMk8xbTJWVlY4aTV1bEx4YVRad1Zfc3hxVlFIMHZIdTh3?oc=5",
      "time": "2026-12-29 23:29",
      "source": "經濟日報"
     },
