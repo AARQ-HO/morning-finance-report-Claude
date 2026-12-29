@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
  "mode": "close",
- "generated_at": "2026-12-29 19:43",
+ "generated_at": "2026-12-29 19:49",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
@@ -424,12 +424,12 @@
     39084
    ],
    "last": [
-    "2026-12-29 19:44:00+08:00",
-    38895
+    "2026-12-29 19:50:00+08:00",
+    38874
    ],
    "high": 39297,
-   "low": 38868,
-   "points": 283
+   "low": 38865,
+   "points": 289
   },
   "prev": 39079
  },
@@ -453,12 +453,6 @@
      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQcUJVNEd4SE5YYWRKWXB1VWFidFRaTGhuLTNRYjNuYi1lUVc5Mi1kVU9ybDcyeWRFUVNLZGpXd3pzYWJqVUtOSHVJQ3FwWlRkMFlEdGZwUjQwZ2FxdDlFT2c3Q2lVc2VBdTVHbFBLeWdrd0dSNWEwNmRISk1OeTNOZS05Ynlqd256TVZqbG5KX3BuQXZ2VWk4NWRoVVQydjNjcTkydDBQVXhGMzJfTFJqeVIzUmVPWVREdFBUUWlyY2NVYTR2bnVmSFd4TkRPaGVUcUlmT3N2Qnlqak8ySnJCMmVyMmlKWHRpUkhFbmZkWGtGU0Y1c19aZjY3NGw5VjVSRmw2MElRZWtXWlY0RHRtZGRXU1Etd3NwYkhXbVk4aWQ3MUVjenRFU3lkYzdJOFM3ak04Q2IzUi14Ynh2MHRj?oc=5",
      "time": "2026-12-29 19:17",
      "source": "Yahoo新聞"
-    },
-    {
-     "title": "台股遇亂流凱基金控7.2億股現增案喊卡- 其他 - 旺得富理財網",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pZnBiUlk1Q25Hd2R6OXphRlVJLUttUnJwN3dYeGU2WHlkTmhHNEQ4eXl5WFBRZDhlXzc2bzJZdnoyTkt2ZU15UXhwckJpVUFqNVlMSDFSZFZPOWRfUGE1b2pBT09INEEwaUE?oc=5",
-     "time": "2026-12-29 19:15",
-     "source": "旺得富理財網"
     },
     {
      "title": "台股封關倒數 5檔台股『受益人追捧型』ETF夯 - Yahoo新聞",
@@ -515,19 +509,31 @@
      "source": "鉅亨網・台股"
     },
     {
-     "title": "外資連4買加碼台股224億　買超ETF與電子股 - 經濟日報",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UbGRPVmgwdHFmU2hRejRGN3VncG9xV3pjSi1zUVhjYklZRXZxbndVTG84RzBpLVliaVNMTHJaUk45WjlxTTdOd1dsaU1HQklGVEVtTzh3cFA1Y25TU2RJ0gFfQVVfeXFMT1RsZE9WaDB0cWZTaFF6NEY3dWdwb3FXemNKLXNRWGNiSVlFdnFud1VMbzhHMGktWWJpU0xMclpSTjlaOXFNN053V2xpTUdCSUZURW1POHdwUDVjblNTZEk?oc=5",
-     "time": "2026-12-29 17:54",
-     "source": "經濟日報"
-    },
-    {
      "title": "台股站回38K同步收復月線！川湖、創意攻漲停 投顧推估封關前走勢 - Yahoo新聞",
      "link": "https://news.google.com/rss/articles/CBMikwNBVV95cUxQbHdtVmgzUDQ5b2k5dlVqbmptTTJMTllUOTFIMEI5dEgySTBKWHZCWmpHYnZkdTZaT3pKbzRaZHo2T0p4QVd1Tl9WYnpWeVBYTGVhcGRDV01ZZWJ5VWdxNHlBeTZteDlweGZwZjVSay01OGV4T2FyTTN3dGdleGZNZ2xPQ3hvX0ZpZzA0d2M4bjdvMGRvWFh4N3J4SlY4Z2s0S0lfTm9jWVlHNElxMUs1MWstS2RRTHZoZklsQUpwOUlBOXdhb3g1bm44YWFsdXc2S2JEel9JMFh6NkNwb05qWDA3blVpa01lMEdDMzc1WjJJMU1jRWhBcHI0OUwzWFpNaXFXYjZfd2x6cUt5Wl90LXJJekowWTFkQklxZVJzQ0lBbEJ3VjNVWkxkckN0bXlnR0I0eVpRUWlsYURUUFV1MkxlQmlCU2hpcFNEQjNHbzRNSmhUYUdFM3hGYTk2NXh1RVB3UmQ3TGdiTFlIT2dQX2tzZXhsdXZaX3JSVFVpUDRhTndkaWlnRTVsZkJYOXY0a3Jj?oc=5",
      "time": "2026-12-29 17:49",
      "source": "Yahoo新聞"
+    },
+    {
+     "title": "台股要拚年漲萬點 中研院：明年經濟「漲勢猶存」 - 東森新聞",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yMTJYOXBtVFhYSFI5UUMzQzVOVW9KN3BQLWY4MWNLejhka1lGLU9XQUxOZkxvb0hwTzhoeFZYWGE1emlPRmNDWkZlRjJ5NkhmbFM4Q1BmZw?oc=5",
+     "time": "2026-12-29 17:47",
+     "source": "東森新聞"
+    },
+    {
+     "title": "【即時新聞】川湖強勢攻上漲停板！台股大漲帶動高價股齊揚，最新技術面解析 - CMoney投資網誌",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU0lsendIcW5zbVFSbkxPUnNBRFpFVzUtblQ5dXNJbFFPUzJPMDA0azFGYnBjTUdsNnhwQjhOQklrWWNQb3ExU19sdzZuRVhBeUFELVVhNkEwcHBNSFc4V0NxWnpVMU4ySEZZM190dlAtbXBjVFMydzJpWVNTdG50c0d3Ui1Hb0MwWTNxNU1NWks?oc=5",
+     "time": "2026-12-29 17:43",
+     "source": "CMoney投資網誌"
     }
    ],
    "國際與總經": [
+    {
+     "title": "2027年保單借款紓困元旦開跑 最高可借10萬元、利率2.335%",
+     "link": "https://news.cnyes.com/news/id/6708184",
+     "time": "2026-12-29 19:48",
+     "source": "鉅亨網・頭條"
+    },
     {
      "title": "因程序瑕疵移出「中國軍事企業名單」 傑富瑞預估長鑫存儲2027年將重回",
      "link": "https://news.cnyes.com/news/id/6708151",
@@ -593,15 +599,15 @@
      "link": "https://news.cnyes.com/news/id/6707582",
      "time": "2026-12-29 16:40",
      "source": "鉅亨網・國際股"
-    },
-    {
-     "title": "數兆美元機遇浮現！黑石發布2027投資展望　看好AI、電力等五大領域",
-     "link": "https://news.cnyes.com/news/id/6707754",
-     "time": "2026-12-29 15:30",
-     "source": "鉅亨網・國際股"
     }
    ],
    "其他財經": [
+    {
+     "title": "存132張00406A、2個月虧近30萬！達人揭「月配息0.138元」藏3大地雷血淚勸世：不要像我盲目追息 - 今周刊",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY0Q1eWhTczMyTS1SSGVYczBTODFYTDZZeFNxVGhpRmZ1VHFGRXEtUzd1SG0tQzMzTFRCbjFpUlBJWjBQb3pTNFhiN0FwaTB1ZW1XVFRKaDA2cUEzSlNrQkJYbzQwalRhQjU1d2hkak0yMUNWVmxvdU00Mm54R01RXw?oc=5",
+     "time": "2026-12-29 19:43",
+     "source": "今周刊"
+    },
     {
      "title": "伊拉克靠卡車運油繞過荷姆茲海峽！從敘利亞裝船出口 裝滿一艘油輪需逾5,000車次",
      "link": "https://news.cnyes.com/news/id/6707892",
@@ -643,12 +649,6 @@
      "link": "https://news.cnyes.com/news/id/6707889",
      "time": "2026-12-29 19:00",
      "source": "鉅亨網・頭條"
-    },
-    {
-     "title": "東元攜手氫谷動能及產業夥伴簽署MOU 推動氫能巴士及關鍵零組件國產化",
-     "link": "https://news.cnyes.com/news/id/6708153",
-     "time": "2026-12-29 18:59",
-     "source": "鉅亨網・台股"
     }
    ]
   },
@@ -670,14 +670,14 @@
    },
    {
     "name": "投信",
-    "buy": 29818717967.0,
-    "sell": 21764212306.0,
-    "net": 8054505661.0
+    "buy": 30369705159.0,
+    "sell": 22047122456.0,
+    "net": 8322582703.0
    },
    {
     "name": "外資及陸資(不含外資自營商)",
-    "buy": 206123856268.0,
-    "sell": 183679595625.0,
+    "buy": 209715692940.0,
+    "sell": 187271432297.0,
     "net": 22444260643.0
    },
    {
@@ -688,9 +688,9 @@
    },
    {
     "name": "合計",
-    "buy": 247590520705.0,
-    "sell": 209748994327.0,
-    "net": 37841526378.0
+    "buy": 251733344569.0,
+    "sell": 213623741149.0,
+    "net": 38109603420.0
    }
   ]
  },
