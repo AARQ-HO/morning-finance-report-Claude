@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
  "mode": "close",
- "generated_at": "2026-12-29 17:24",
+ "generated_at": "2026-12-29 17:40",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
@@ -424,18 +424,24 @@
     39084
    ],
    "last": [
-    "2026-12-29 17:25:00+08:00",
-    39020
+    "2026-12-29 17:41:00+08:00",
+    38959
    ],
    "high": 39297,
-   "low": 39003,
-   "points": 145
+   "low": 38944,
+   "points": 161
   },
   "prev": 39079
  },
  "tw_news": {
   "groups": {
    "台股": [
+    {
+     "title": "台股大漲外資買超224億！連4天狂掃近600億 專家：小心這「矛盾訊號」 - 三立新聞",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYMkwtR216WmJyVHhwWXJGa2NUUmZ2OHQzU2YxSWxKOWU1NVB0bi00R01yci1DTEotTVZhWmlQdFJ3LUxsaHdyU3Q4SQ?oc=5",
+     "time": "2026-12-29 17:36",
+     "source": "三立新聞"
+    },
     {
      "title": "美國CES展1/6登場！2027人形機器人拚量產 日股機器人ETF迎資金浪潮",
      "link": "https://news.cnyes.com/news/id/6707974",
@@ -449,8 +455,8 @@
      "source": "鉅亨網・台股"
     },
     {
-     "title": "多頭引爆18檔三大族群漲停潮台股封關最後兩天全攻略| 股市要聞| 股市 - UDN",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1dW1yNTRjY0RxV1NYeWItNmNEU1RaNXBZNy1YUHdGSGVpQTZoRUs2bkdjMWQ3S0xsMEkybG5GNlA3SzRVZU9odEh2M0I1WUdD?oc=5",
+     "title": "多頭引爆18檔三大族群漲停潮 台股封關最後兩天全攻略 - UDN",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1dW1yNTRjY0RxV1NYeWItNmNEU1RaNXBZNy1YUHdGSGVpQTZoRUs2bkdjMWQ3S0xsMEkybG5GNlA3SzRVZU9odEh2M0I1WUdD0gFWQVVfeXFMUEhfV1ZycnN5ZndDRGg5WU1EZEtFWEdOUTd4MHF0Y003OEJqckhicVVtVmpSZFh0NkZRa0JOT0JiU2ZDelRobnUtSWRuRmJ4V3l1WmJTaVE?oc=5",
      "time": "2026-12-29 17:13",
      "source": "UDN"
     },
@@ -461,12 +467,6 @@
      "source": "非凡新聞台"
     },
     {
-     "title": "《台股盤後》量縮收漲904點、重返月線，外資連四買 - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOV2ZZT0RPZ0ZacU50N05HZkt1bzVjUHZWclY1ZDNpVXp3WS15M1ItOEJiSXlKMVVBUE9pd0p1S0tyNHlRR2R2X055eUFzZy1hU1VuRjVVQXhiQ3NxSGlsenlkdUtTRlZYMnJ4Q2dTdndVUFNaY1VOb3FwcGVMNWNhd1BlM3lUQlozYXVkYzZxMUt0aFdfODRtWlluX1dadkU5QWhSWERVdGtpeTRvOUNkUUJGRVFJV1JoMUxtSjhPYVZOYnBYTDJFZGRHZjVFd3pJaVE0RUxXdTBiU1FYTGg2c2VWUURHMGJDWDNGbm1ENEIzUGNzbFlpYjBGc0F5Q2dzdmN5TFN1dVRFUXZ0YTRoM2tRa2lBNXFtellmbEVXY0EwZG94VWtqVzlrT3BwWWw2U3hld3hXLWVXUUU?oc=5",
-     "time": "2026-12-29 17:07",
-     "source": "Yahoo股市"
-    },
-    {
      "title": "台股逐洞賽｜大盤收復月線PCB與載板族群領軍反攻- 證券 - 工商時報",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TOTM2SXRzYkszaU42a0poUzFscjZEV0dVX2Q1N1NJWmxqX3gwYlIyYW1sd3NQOGZLOE1UeXJlSC0ycjQtNElLMUh4QzBET3dMb3RNLUpXOXJHQTE4QkVZ?oc=5",
      "time": "2026-12-29 17:07",
@@ -474,7 +474,7 @@
     },
     {
      "title": "【台股盤後】加權大漲904點，砷化鎵強攻漲停-CMoney研究員發文 - CMoney投資網誌",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbkRVR3NpQU0zV3JURzdxeHR5ZG5oUGljVTZCcmlMS3ZreW56VkwxQVF0X3VoR25kdV9RS0dpbWJwUjhyenkxN3NveUdJTWttTVlRdy13anFzc2p5WUFiUk5PWElpWFNxcnBzbW5kN0FBeEtKUzQ4cUdFQ0NMemRaUDB5NXNCTFA3NXc?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT2luRlU4bXJCUEpEaDU4SU5ZUGxhcTZ1Qk9iMmVjZmtjVUgxZnhoZ2YxVW9KTEo1M3M1TU9ZR1BPUVYySS1Sb2Q0LU1VYlpSWVhoZlZqeGhwMUY4RF9IUDBZd2N2Ymp2cWpOemFueXZ6Y2EydkFVeHZTSTBuUmc5aVNBTzkyeFI1SThGTTJRZ3Q0dXZQSlg4cm42SWtlZnY1N1dDVkhNbFlCeHVxeU1LUGs5ZW04LU5mc2RLZUZWSXhYbkMyRlc0bWVBaw?oc=5",
      "time": "2026-12-29 17:00",
      "source": "CMoney投資網誌"
     },
@@ -529,6 +529,12 @@
    ],
    "國際與總經": [
     {
+     "title": "台塑新智能電池切入市區氫巴供應鏈 董座王瑞瑜：讓國產電池隨走向國際化",
+     "link": "https://news.cnyes.com/news/id/6707978",
+     "time": "2026-12-29 17:25",
+     "source": "鉅亨網・台股"
+    },
+    {
      "title": "通膨與升息警訊交織 民生「可負擔性」恐成川普2027年執政致命弱點",
      "link": "https://news.cnyes.com/news/id/6707756",
      "time": "2026-12-29 17:10",
@@ -577,12 +583,6 @@
      "source": "中央社・財經"
     },
     {
-     "title": "因擔心美國AI晶片管制引發中國報復 黃豆等農產品價格暴跌",
-     "link": "https://news.cnyes.com/news/id/6707696",
-     "time": "2026-12-29 14:20",
-     "source": "鉅亨網・頭條"
-    },
-    {
      "title": "台灣CPI重返2.5%警戒線！外食族荷包再縮水，該如何應戰？",
      "link": "https://news.cnyes.com/news/id/6707740",
      "time": "2026-12-29 14:11",
@@ -603,10 +603,34 @@
    ],
    "其他財經": [
     {
+     "title": "達里歐示警！人類親手打造「新物種」AI智慧與力量恐超越人類",
+     "link": "https://news.cnyes.com/news/id/6707705",
+     "time": "2026-12-29 17:40",
+     "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "台系Micro LED光通訊商用倒數 北美客戶最快明年下半年投產",
+     "link": "https://news.cnyes.com/news/id/6707992",
+     "time": "2026-12-29 17:37",
+     "source": "鉅亨網・台股"
+    },
+    {
+     "title": "封關前夕狂飆904點！凌華⊕、欣興⊕、立端大漲、AI股反攻",
+     "link": "https://news.cnyes.com/news/id/6707982",
+     "time": "2026-12-29 17:30",
+     "source": "鉅亨網・台股"
+    },
+    {
      "title": "盤點2026年「聰明錢」神級交易！有人靠烏龍翻百倍、有人靠內線賺百萬",
      "link": "https://news.cnyes.com/news/id/6707741",
      "time": "2026-12-29 17:20",
      "source": "鉅亨網・頭條"
+    },
+    {
+     "title": "又傳資安攻擊！數發部運營MyData疑洩近46萬戶個資 數發部致歉 - UDN",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jeWNlQ2d4TUlEZ2ROalc4Sm9yQnE0bTBKWXNzYk9MOE1pZWlpVi1xOE1oc1pqcXVYUWRWZWxMSXYzTVZkQTQxcElueTJmVWRh0gFWQVVfeXFMTXExRktOYkg0NXpET0hzbWJSUmVOdnBOeWdYbGMxYW9mRFE5UWFieHh3Vkh0eW5UaDQ2U3ZXMGR3Z2RHSGt4UFB1eHgzQkJWTUpSUVM3LWc?oc=5",
+     "time": "2026-12-29 17:14",
+     "source": "UDN"
     },
     {
      "title": "兩大因素影響 研調估明年首季DRAM漲幅收斂、NAND Flash轉跌",
@@ -624,30 +648,6 @@
      "title": "王品品牌活化 西堤首開地中海風格店插旗商場",
      "link": "https://news.cnyes.com/news/id/6707931",
      "time": "2026-12-29 16:59",
-     "source": "鉅亨網・台股"
-    },
-    {
-     "title": "台灣福興接班傳承案浮上檯面 林瑞章長子林子軒明年1/1接任總經理",
-     "link": "https://news.cnyes.com/news/id/6707929",
-     "time": "2026-12-29 16:52",
-     "source": "鉅亨網・台股"
-    },
-    {
-     "title": "台灣大MyVideo TV頻道數擴增至50個以上 愛爾達加入攻體育轉播商機",
-     "link": "https://news.cnyes.com/news/id/6707895",
-     "time": "2026-12-29 16:43",
-     "source": "鉅亨網・台股"
-    },
-    {
-     "title": "存132張00406A、2個月虧近30萬！達人揭「月配息0.138元」藏3大地雷血淚勸世：不要像我盲目追息 - 今周刊",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY0Q1eWhTczMyTS1SSGVYczBTODFYTDZZeFNxVGhpRmZ1VHFGRXEtUzd1SG0tQzMzTFRCbjFpUlBJWjBQb3pTNFhiN0FwaTB1ZW1XVFRKaDA2cUEzSlNrQkJYbzQwalRhQjU1d2hkak0yMUNWVmxvdU00Mm54R01RXw?oc=5",
-     "time": "2026-12-29 16:43",
-     "source": "今周刊"
-    },
-    {
-     "title": "商總：現金改發消費券常態化獲卓揆認可 缺工產業若用罄、研議加開額度",
-     "link": "https://news.cnyes.com/news/id/6707904",
-     "time": "2026-12-29 16:39",
      "source": "鉅亨網・台股"
     }
    ]
