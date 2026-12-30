@@ -1,22 +1,22 @@
 {
  "stats": {
   "all": {
-   "n": 5,
-   "hit": 3,
-   "in_range": 5,
-   "always_up_hit": 3
+   "n": 7,
+   "hit": 5,
+   "in_range": 7,
+   "always_up_hit": 5
   },
   "day1": {
+   "n": 4,
+   "hit": 3,
+   "in_range": 4,
+   "always_up_hit": 3
+  },
+  "day2": {
    "n": 3,
    "hit": 2,
    "in_range": 3,
    "always_up_hit": 2
-  },
-  "day2": {
-   "n": 2,
-   "hit": 1,
-   "in_range": 2,
-   "always_up_hit": 1
   }
  },
  "results": [
@@ -90,6 +90,36 @@
    "high": 39750,
    "close": 38774.44,
    "pct": 2.39,
+   "actual": "up",
+   "hit": true,
+   "in_range": true,
+   "always_up_hit": true
+  },
+  {
+   "made_on": "2026-12-28",
+   "horizon": 2,
+   "target": "2026-12-30",
+   "call": "up",
+   "prob": 45,
+   "low": 36100,
+   "high": 40400,
+   "close": 39075.91,
+   "pct": 0.78,
+   "actual": "up",
+   "hit": true,
+   "in_range": true,
+   "always_up_hit": true
+  },
+  {
+   "made_on": "2026-12-29",
+   "horizon": 1,
+   "target": "2026-12-30",
+   "call": "up",
+   "prob": 47,
+   "low": 37200,
+   "high": 40350,
+   "close": 39075.91,
+   "pct": 0.78,
    "actual": "up",
    "hit": true,
    "in_range": true,
