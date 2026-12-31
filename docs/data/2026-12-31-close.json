@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
  "mode": "close",
- "generated_at": "2026-12-31 19:39",
+ "generated_at": "2026-12-31 19:44",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
@@ -436,12 +436,12 @@
     38765
    ],
    "last": [
-    "2027-01-03 19:40:00+08:00",
-    38884
+    "2027-01-03 19:44:00+08:00",
+    38885
    ],
    "high": 38956,
    "low": 38671,
-   "points": 276
+   "points": 280
   },
   "prev": 38875
  },
@@ -479,8 +479,8 @@
      "source": "UDN"
     },
     {
-     "title": "台股ETF年度績效十強出爐半導體包辦前五名、主動式全軍覆沒| 存股族愛ETF | 股市 - UDN",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zTDRRY3NwODJNUUFWZ2lhbUR5ZWFzRlVaRmdrZG9tT3FfM0NjVDBrTjdPcXRIbXJtZElmMVBrZGhRZW1OWjF2OTVFMEVhVEduU2pF?oc=5",
+     "title": "台股ETF年度績效十強出爐 半導體包辦前五名、主動式全軍覆沒 - UDN",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zTDRRY3NwODJNUUFWZ2lhbUR5ZWFzRlVaRmdrZG9tT3FfM0NjVDBrTjdPcXRIbXJtZElmMVBrZGhRZW1OWjF2OTVFMEVhVEduU2pF0gFYQVVfeXFMTWt5OWJNMGlLODd1Z0Z5ZENtSW1YbUxPT3FaTTBrVmVuUnNKa0ZXdTcxSkNqSzN2YXhFdXNvN2lua19sc1cxWXRnR2xUaUg0NWFKNUNYZHFKRA?oc=5",
      "time": "2026-12-31 18:45",
      "source": "UDN"
     },
@@ -577,12 +577,6 @@
      "source": "鉅亨網・頭條"
     },
     {
-     "title": "特朗普簽署法律禁止中國電動車進口美國15年 - BBC",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03aG9hd2M2U2FSVTlGU0piTFVTSDZvMEppbVhUdVUtT3J2WDZlLXA4SGVXNzlmV1pRVVhfN1o3a2pkOVllUG9tRDBjZl8tRHk1Qm5sekV6NzctTENTbGdwRGFoVlVNbjDSAWxBVV95cUxOeHowcnNMekJSLU5faWZiVGhjUE05Y0pPQjdydUc0cEQ4dHlIaDFoOHVPdkxRRGYtVzhNZlBTNG8xMlBvbkR4Q1k1djV5ajZmWVg1SFIzVHlzT2o3ZmJ5R0NoVUpyS3ptUjFCcmY?oc=5",
-     "time": "2026-12-31 16:39",
-     "source": "BBC"
-    },
-    {
      "title": "〈陸股盤後〉市場不甩中國製造業活動連三個月萎縮 三大指數走高",
      "link": "https://news.cnyes.com/news/id/6709317",
      "time": "2026-12-31 16:30",
@@ -593,6 +587,12 @@
      "link": "https://news.cnyes.com/news/id/6710280",
      "time": "2026-12-31 16:01",
      "source": "鉅亨網・國際股"
+    },
+    {
+     "title": "紐時揭黃仁勳婚外情下集！兩人最後在北京會面 川普曾想看黃樂照片 - UDN",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YN0Fobm1CQkdNb1IwMHpHd2VuME5qZURxWnRoWVJ4ZUJVOG5aUzFyR3dteURGeG5GcGRJQ1c5NjRQTHBYZWdZTUoxd1ZocTRO0gFWQVVfeXFMTXZKMV9mWVBublN4R3N0U19JOC1WTjJESmxSS1hqTE9iUW9iRUxoeVFudURiU2UtLXdJbDl3Q2tPa3ZjQldsMFRLV3lqa3JNbEh4Z1VXTlE?oc=5",
+     "time": "2026-12-31 15:56",
+     "source": "UDN"
     },
     {
      "title": "農產品漲9%五年最大！2027年食品通膨警報拉響　聖嬰現象等三大供給危機來襲",
@@ -614,6 +614,12 @@
     }
    ],
    "其他財經": [
+    {
+     "title": "演算法非言論保障！美聯邦法官裁定加州保護青少年新法如期生效",
+     "link": "https://news.cnyes.com/news/id/6710522",
+     "time": "2026-12-31 19:40",
+     "source": "鉅亨網・頭條"
+    },
     {
      "title": "〈2026封關〉南亞受惠AI電子材料需求強勁 年漲2倍為傳產表現最佳",
      "link": "https://news.cnyes.com/news/id/6710629",
@@ -654,12 +660,6 @@
      "title": "〈2026封關〉AI ASIC需求爆發 創意飆逾220%登股后 聯發科大漲逾1.6倍",
      "link": "https://news.cnyes.com/news/id/6710492",
      "time": "2026-12-31 18:50",
-     "source": "鉅亨網・台股"
-    },
-    {
-     "title": "新光銀董座賴進淵感性道別：獲利創高畫句點 合併不是終點、是璀璨職涯新起點",
-     "link": "https://news.cnyes.com/news/id/6710574",
-     "time": "2026-12-31 18:48",
      "source": "鉅亨網・台股"
     }
    ]
