@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
  "mode": "close",
- "generated_at": "2026-12-31 17:16",
+ "generated_at": "2026-12-31 17:29",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
@@ -436,18 +436,36 @@
     38765
    ],
    "last": [
-    "2027-01-03 17:17:00+08:00",
-    38752
+    "2027-01-03 17:30:00+08:00",
+    38744
    ],
    "high": 38834,
    "low": 38671,
-   "points": 136
+   "points": 149
   },
   "prev": 38875
  },
  "tw_news": {
   "groups": {
    "台股": [
+    {
+     "title": "6檔台股 ETF 換股壓軸登場 鴻海、聯電、中華資安等入列 - 經濟日報",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XVWFzZ1BVWTFTYTd6SzF2cGJ3eUFXc0V2Ym1ZNm9UMWEzb2d3VFRncUtyRE9hTHFBdW43ai1kei0zOFk4eHd2dGVlOFRpUTFiblNIVmNSMURtOHNSRlp1OFpmSjRSLVpCWGJnTnE0Vl9WN3pQWS0w0gFfQVVfeXFMTWJQOVkwQkozb2ZsaC03NzBoVEFsMkRlbnBRMFdNUWtjeVFyZG1mazBHaTYwUHVBU1BJTFRZS1hYbHVmUUNwQjY4cmR2WDBZX3U2dnUwWklUQWRmNEJGRGc?oc=5",
+     "time": "2026-12-31 17:23",
+     "source": "經濟日報"
+    },
+    {
+     "title": "〈2026封關〉日月光投控年漲逾1倍 先進封裝營收明年拚再翻倍 京元電跌逾3成",
+     "link": "https://news.cnyes.com/news/id/6710386",
+     "time": "2026-12-31 17:20",
+     "source": "鉅亨網・台股"
+    },
+    {
+     "title": "外資全年狠砍3.5兆創紀錄 台股2026年仍大漲近萬點、漲幅稱霸亞洲 - Newtalk新聞",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MWDMxdC04bnUzSG1uNmp6amx3dDViNWh4WVExQ0hoR3FXOFczeHQ3b0NwMHJ2UEF1S296UDBFTDg1NEhfQUk5N1FiRDRpVkNncVh1V3hySTlVbVE?oc=5",
+     "time": "2026-12-31 17:19",
+     "source": "Newtalk新聞"
+    },
     {
      "title": "《台股盤後》收跌240點/失守39K；季K終止連六紅/全年漲34% - Yahoo股市",
      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPaTE0MFpNQXp5aXc5RVl0UFdtbzlhWVBITFFZaVlJWEZXaVU0MldENjhSdnZVelZndEdXQlRmYjF6QWdxQmg4VEtmVGtGVWc0cG4xeVA2YnY0QkpDdDNaZE9zUEtPMmFJaXJTOUZBN29rQUczeFJpdVBHYmlPUERnUUlvNC1hZmRtdHYtbGhGZUd2US1SWllOaUxUSnNTbGFhUWJUaXh6eERQdENVOVRnb2tNLTY1VjZqSzdFNlBGQzlLT1Vtd2NpQ1FwblRZZkdwV1E2OFR5UFE3cUlwU29hNk1rYTB3a2kzZXpPdWVVUkQzMW5iNldnbjNkRTd0YUVOLTY1c2xUZFNodGV0WDRhQUVpNGtXZ0RvaTV4QjVjVW5yRGxxMW1oMnFBUU5JYWROQWk4V3dIUjhvOElWLXJTb3VBOGo?oc=5",
@@ -509,34 +527,16 @@
      "source": "UDN"
     },
     {
+     "title": "台股千金股今年增6檔至33檔 創意大漲220%最強 - 中央社 CNA",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ydkRpVFFWcVJOZC0zTF8xQ1F3YkotVUZDdGZCUHh3Q19hTC1KVHp6SENyQjFmV1RCenpSYU00bVpDU0lfUTBRWEgzV0xKUGJQakxOcGRLYkJoZnQ2WlE?oc=5",
+     "time": "2026-12-31 16:40",
+     "source": "中央社 CNA"
+    },
+    {
      "title": "台股2026封關無緣4萬點！平均每戶帳面「增逾222萬」全年仍大漲34％ 台積電持續承壓 - FTNN 新聞網",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DMnRjd1dfRzBRbVRiWUE1ckNFQVZMM1BkUnpleG1hQWtSdWVRVXUwbUlhS2JfdVM1LXdDd2Vxbm9rT29QcDBmRjR4Zw?oc=5",
      "time": "2026-12-31 16:40",
      "source": "FTNN 新聞網"
-    },
-    {
-     "title": "台股全年累計上漲逾9871點 漲幅34.08％ - Yahoo新聞",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaHhtZ1Uxam5hQXJGMF9kcjh1Y1VYNWFlZ3lSQUdXY0FZbzFWWlpWUVE2cjlHam1yTkFIbVBoa1Njdmdpc1VONDBueXNVb293SW1raG5YeDhpTUpjUmVRVFJTMlhVQWhqNFhyMkhqQUQxVi1oZVY3ZnYtQ1cxTVhoSlhXMkRoRWk2MXlZSXpyRm5MYW01dXdNRlgweEZOaXliTVhONjlFZnEtWVZjZ09Zb3BqTEU1a0F2RjZGYXI2Z0xFb3NBZmk0NmdnSGJFdVBSNnp4MjVCckV6RHZFZ1pvUmZpUlFDU21CUUtqQXlycFI?oc=5",
-     "time": "2026-12-31 16:39",
-     "source": "Yahoo新聞"
-    },
-    {
-     "title": "2026年台股成績單出爐！市值增加逾34兆元 股民資產均增122萬元 - 自由財經",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0eEZ1aldPQ2pBRVRCRmlTbWdlTGVHSDN4LWxpZldPOUxLMUZ4bEFkRFAzc2pzV2RueEl0VkJOWGpDUFQwcHBBWVg2UnhJVXVycTVacm1ydzhxNFJFYzRB0gFkQVVfeXFMT2hzLUNTeGo4b0NNSUhqd2wxTm9qNVdsSTY3UGV6elQxdDJib3dfazhHSnd0cmp6Y3hUeXZ0TDRMZkh5X0szUjgyeDBCa0lRandNaXI2VFlKRmo1RTEwSENOT0EwOQ?oc=5",
-     "time": "2026-12-31 16:32",
-     "source": "自由財經"
-    },
-    {
-     "title": "台股封關日下跌240點收38835點全年大漲近萬點創紀錄| 證券 - 中央社 CNA",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCa2tPRkFLWHp1dkFHWVBNX2pMTGxNTWhaWHF1U3Q4aFlURWFfQ0ZRMTJsNmVfZ0NqRFRxTlp1V2g2MldXODVQUVhiR1k3VVI5TlVHSTlJcnZvRy1TaEE?oc=5",
-     "time": "2026-12-31 16:32",
-     "source": "中央社 CNA"
-    },
-    {
-     "title": "2026最強台股ETF》半導體霸榜！這檔「科技50」年賺57% 8檔高股息逆襲搶進前20強 - Newtalk新聞",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01bmRSaUs4dEpWTU9QYUV5MmZVMDY0c0c4Zkl0RklMZXp1dUp3SzJHbFo4Q3R2bV95WWttVThwTThsbmJhUEs3S1RyR2I3TTVFQmlHTkdxeFM3YTA?oc=5",
-     "time": "2026-12-31 16:31",
-     "source": "Newtalk新聞"
     }
    ],
    "國際與總經": [
@@ -598,7 +598,7 @@
      "title": "斯里蘭卡將開放空中計程車載客觀光！億航最快2027年6月營運 中國反而還沒上路",
      "link": "https://news.cnyes.com/news/id/6709789",
      "time": "2026-12-31 14:50",
-     "source": "鉅亨網・頭條"
+     "source": "鉅亨網・國際股"
     },
     {
      "title": "中國晶片業遭美「鎖喉」恐停機？中芯維修商遭爆靠拆二手機台自救 - 自由財經",
