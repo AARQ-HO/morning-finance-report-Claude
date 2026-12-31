@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
  "mode": "close",
- "generated_at": "2026-12-31 23:14",
+ "generated_at": "2026-12-31 23:23",
  "timezone": "Asia/Taipei",
  "morning_optimism": {
   "market": {
@@ -436,18 +436,24 @@
     38765
    ],
    "last": [
-    "2027-01-03 23:15:00+08:00",
-    38738
+    "2027-01-03 23:24:00+08:00",
+    38615
    ],
    "high": 38982,
    "low": 38582,
-   "points": 490
+   "points": 499
   },
   "prev": 38875
  },
  "tw_news": {
   "groups": {
    "台股": [
+    {
+     "title": "盤中速報 - Leverage Shares 1X Short Anthropic Daily ETF(ANSS-US)大漲5.04%，報8.24美元",
+     "link": "https://news.cnyes.com/news/id/6710792",
+     "time": "2026-12-31 23:21",
+     "source": "鉅亨網・國際股"
+    },
     {
      "title": "台股半年跌17.4%、航運股卻逆勢漲近14%，還能進場？先看懂一利空三利多 | 個人理財 | 理財 - 經濟日報",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmeEwyallpT1BmUmdNbDJycUt6N2JsbTJkcV9yazB3cWFpRkRVUXFyeEFoX2dCSl9rVWdqREctU1lwNTJjT1VnWjdBSUNpOUdsekJJcUl0bGdRVTA?oc=5",
@@ -459,12 +465,6 @@
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NWS1Eb0x0bkRjOGMzd29PNWxaZF9OR1NUVmhNRV91UTdRUFA0MFhGN1dYbVozeW1zRVZXRXVyTUt0ZUlNYU80c1pabkxCU2t6UGFGM1JtLW5iaHM?oc=5",
      "time": "2026-12-31 22:59",
      "source": "經濟日報"
-    },
-    {
-     "title": "快訊／美股封關日賣壓湧現！恐慌指數跳漲逾4%、三大指數全黑 台積電ADR逆勢上漲 - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxOTXVUbjMtUnRaTVNMTlNiaDZoS2E5SzhVSjBoWHVNQ1dXN3BMZTJmXzJQeDg1Rmt5Tk1TblR1Sk9FNjU5amN1a2pQcUo5cW9uZ2kwWGlvdGNSZnN6dEVKQktuWk54YzBFN052dTl0SEdhWWxPS2oxQ0NPQm5JNWxuNVNTLWVadjIzRVFDaHNYdVNycG5nNkhtZkFFR3hlQUpWRmxKN1ZKYmw5Mk9kQkwyUnI1ZnI3VFUwR2NxWnI3NmNQMGdCcDlHSnljZXlDMGdROHA4LVRjeVlJaHNUUHZNMVNIVlFfNlRpUEdXNjN1alJYUGRwQU9UTUZLOHBxYTlMSGtjTEt0X3JIMWJuUmVVQ3NwcGRYMUx1WDF0Tnhtc0NRODFseXY4QzBTS3VnM1ZnYzl6cTAyaGg5ajZOTWZVZ3dSdWQ1VGhjeDlTaks0a0dDWG9rZ1BTejRteUZ4UEMzQUsyNmoyQTBCMUJLTzQtTVV4M0kxMU1xZVhiMmxJVzNoVzFEVkhsWV9Od3N6WGNhVVhOU1AzQTJEUlk5cHE4a3RPREVCVVFuMTlsRlJxNW1YZ0tDM3cxU2p6STBwV3l6aG02S09ZWk9PMzRpNVdmTTR0bjhwanU1Znc?oc=5",
-     "time": "2026-12-31 22:40",
-     "source": "Yahoo股市"
     },
     {
      "title": "台股抽籤先別急著衝！「這3檔」現價全跌破承銷價 中籤恐倒貼 - Yahoo新聞",
@@ -491,10 +491,22 @@
      "source": "自由財經"
     },
     {
+     "title": "台股交投熱絡 券商增資744億元創新高 - Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOeENIdWh3dGhDbWdhN0NJXzlvcVN1ajA1dWtqZGYxZkFaaWNSMEE3Zkl0S0gwaFAxaVBhVjhISVlCbkVnbE9SZms0d3Zqb19LbkhJakFEMGdTeDRZaEEzb1FJTHZ6aXh1elFxSlJyb3B1SFItcTBWQXZhazdpMTVUXzdvbUgtbmhVSFBrWDF1TE5IaGZDZGY4S1EtQXQ5YnppSFdvbzZVeGZBQkxZSGxkVTB5djUxM2RtUnFSTFJrTEt4V0w5SFZZTHZ2QmF4V3lUR0RibnpXN3BrdGpfc2NiS3Z0eGd2N0pmSVI3XzJHdkpva01RbzJZUlV1dThURzRQQ0xGTVpBSUZzWXdf?oc=5",
+     "time": "2026-12-31 21:32",
+     "source": "Yahoo新聞"
+    },
+    {
      "title": "台股11月大跌壽險業連2月虧損　前11月獲利同期次高",
      "link": "https://www.cna.com.tw/news/afe/202612310306.aspx",
      "time": "2026-12-31 21:23",
      "source": "中央社・財經"
+    },
+    {
+     "title": "台股封關日下跌240點收38835點 全年大漲近萬點創紀錄 - 大紀元",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuU2JsWk41UXhud19vSmUzUkxRUG5QTDNwMTBMelJMWFF6ODJJRVk0U0FGOGs3bTdvci14MDk5eWFoYnhxOUo2UWd6VFJoeUdsa29FTkttSjdCMWY3T1hiVkR30gFnQVVfeXFMUEFQSnRHX3ZJUzRpak5KUURRbFhHVTFfZm5KeGFySG5jUFRsLVhMTVl4MERhdF96ZV80bXVuSGxCS2t4a0M4NlpMVUFnU1NLYVlub3Q4TUZ6X2l6TmkxR0VLVHI0VjhiZw?oc=5",
+     "time": "2026-12-31 21:21",
+     "source": "大紀元"
     },
     {
      "title": "2026年台股成績單1》亞洲漲幅第一狂飆34.1％！市值突破127兆、企業獲利暴增八成 - 財訊",
@@ -525,18 +537,6 @@
      "link": "https://news.cnyes.com/news/id/6710708",
      "time": "2026-12-31 20:49",
      "source": "鉅亨網・台股"
-    },
-    {
-     "title": "台股封關！一度距5萬點僅差32點 阮慕驊點破「體感天差地別」關鍵 - Yahoo新聞",
-     "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQX2dCUzI5czloX1NLTkxKQ2dkX2tydGU0YzR5MGdGcjBITXllaWd4TGFqSzBMZ3BXM3ZFX1VONEVjTHE0YTN2V1NfS2VHYjQ5VTQ0VHk5cEdIcC1qRUt5eG1iT3g0ZFlWb25ZbEZjRVBVWU1PUlNXenBiUTFmU2hMQnNCZXdlSWw5aVZUdlJoTU44d2lPMjNIaFpaZlhkTEN6TkhDeE5Hc2xSRHdDUXhDYnVxZ284N0hQVVVkU01KR0E0aTMycEFOS2Z6dXZPU29HdkZfWjYzYmtKMEZuNVpzYXpDZ3h6a2JUSnkyTVNSazZQT3N5S21vMlNGOFJYRWxhcjhmeHcxdklEREpncGJhZDUyWXd0aEdCbl9uUmlIaWZPb1daQzU4M1c2YmVUdjFHOW5mNFNnQy0tQkxUb2ZwM0VURE45QjgxUTU5am1YR0ZKdU52Q3puYWlKc1FyTXBaYUJfNnlMeHRMSkFhT01kWkpMa0FlVHpTUENNVQ?oc=5",
-     "time": "2026-12-31 20:49",
-     "source": "Yahoo新聞"
-    },
-    {
-     "title": "台股封關收黑 全年仍漲9871點 - Yahoo新聞",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNT2REQkhZYmVBNGVfQ3N0NjJmMC1uWXlPZlc2TXBMYktWVjNDS3l1T3BtVU1lUi1lWTBralN0S1Y0SWhkbmhFZHhuMGo0ZmkwQWdjRVYwaG5SVE5EUlc2OV9neDFTZkFsdkt3cVd6YnVHWDJERFBSZlB4cWE1dzZoN1RKRWFkZGpyRjFmQWFCbE1hMFBJTGd2UkE5X1VES1MwOC1WUGhieV9tcTFMNGtTX0VhU3RSalZlb0l5NjY3X3NDSzNKanVZVjNBazNxaTdyZnlNTEt2aThxSFYxbnc?oc=5",
-     "time": "2026-12-31 20:44",
-     "source": "Yahoo新聞"
     }
    ],
    "國際與總經": [
@@ -603,6 +603,12 @@
    ],
    "其他財經": [
     {
+     "title": "明明是營利公司 裝什麼實驗室？馬斯克開砲：別再自稱研究員",
+     "link": "https://news.cnyes.com/news/id/6710736",
+     "time": "2026-12-31 23:15",
+     "source": "鉅亨網・頭條"
+    },
+    {
      "title": "仲恩競拍價 平均135.98元 - 經濟日報",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14UEppZ0g5U3JuTEdJcjlkTldUZ1BvTURMU3VZTl9fRHltRVVzUmhzd1J4LWdIUmpxQXpvMzRDSE90TlpVb1pVUGowbU95bGpmWmxlYzN3d2tUZ9IBX0FVX3lxTFAwQUNXQ2RSQWtjZy1RMjFZTFpDRm5EMHZfdnBmVU5KejQ4ZV9ZMlM4dmhEcmQybldMYmp3WjNIYTdockh3Q0dWYXlLdHEtWmxWN3VOTkk4aUp3T0NnQ1dr?oc=5",
      "time": "2026-12-31 23:00",
@@ -643,12 +649,6 @@
      "link": "https://news.cnyes.com/news/id/6710711",
      "time": "2026-12-31 20:58",
      "source": "鉅亨網・台股"
-    },
-    {
-     "title": "威力彩第115105期開獎",
-     "link": "https://www.cna.com.tw/news/ahel/202612310303.aspx",
-     "time": "2026-12-31 20:52",
-     "source": "中央社・財經"
     }
    ]
   },
